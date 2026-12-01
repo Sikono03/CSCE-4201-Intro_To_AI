@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 import mediapipe as mp
 
-SEQ_LENGTH = 40
+SEQ_LEN = 40
 N_LANDMARKS = 33 + 21 + 21
 FEATURES = N_LANDMARKS * 3
 
