@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/wlasl_extracted/
+data/webcam/
