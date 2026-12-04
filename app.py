@@ -15,8 +15,8 @@ from PySide6.QtWidgets import (
 from dataset import load_labels
 from nlp_interface import load_refiner
 from sentence_rules import english_glosses, guarded, refine
-from studio_worker import CaptureThread
-from unified_recognition import ROOT, SignDraft, letter, open_recognizer
+from studio_worker import CaptureThread, open_desktop_recognizer
+from unified_recognition import ROOT, SignDraft, letter
 
 
 def button(text, callback, primary=False):
@@ -99,7 +99,7 @@ class RefinementThread(QThread):
 
 
 class Studio(QMainWindow):
-    def __init__(self, camera=0, refiner=None, loader=open_recognizer):
+    def __init__(self, camera=0, refiner=None, loader=open_desktop_recognizer):
         super().__init__()
         self.camera_index, self.refiner, self.loader = camera, refiner, loader
         self.draft = SignDraft()

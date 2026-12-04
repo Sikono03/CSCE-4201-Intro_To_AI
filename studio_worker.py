@@ -1,6 +1,7 @@
 """Keep frame capture, MediaPipe, and inference off the Qt GUI thread."""
 
 from dataclasses import dataclass
+import json
 from queue import Empty, SimpleQueue
 from threading import Event, Lock
 
@@ -9,6 +10,8 @@ from PySide6.QtCore import QThread, Signal
 from PySide6.QtGui import QImage
 
 from landmarks import make_holistic, mp_drawing, mp_holistic, process_frame
+from paused_data import camera_input
+from paused_recognition import ADAPT, PROFILE, PausedRecognition, PausedStream, load_adaptation, open_paused
 from unified_recognition import SignStream, open_recognizer
 
 
@@ -46,13 +49,20 @@ def image_for(frame, landmarks, mirror):
     return QImage(rgb.data, width, height, rgb.strides[0], QImage.Format.Format_RGB888).copy()
 
 
+def open_desktop_recognizer():
+    adapted = ADAPT / "profile.json"
+    if adapted.exists() and json.loads(adapted.read_text(encoding="utf-8"))["deploy"]:
+        return load_adaptation()
+    return open_paused() if PROFILE.exists() else open_recognizer()
+
+
 class CaptureThread(QThread):
     opened = Signal(str)
     failure = Signal(str)
     token = Signal(int, str)
     labels = Signal(object)
 
-    def __init__(self, source, generation, manual, landmarks, *, loader=open_recognizer, parent=None):
+    def __init__(self, source, generation, manual, landmarks, *, loader=open_desktop_recognizer, parent=None):
         super().__init__(parent)
         self.source = source
         self.generation = generation
@@ -100,7 +110,10 @@ class CaptureThread(QThread):
             self.labels.emit(recognizer.labels)
             if self.stopping.is_set():
                 return
-            stream = SignStream(recognizer, **{key: value for key, value in settings.items() if key != "cutoff"})
+            if isinstance(recognizer, PausedRecognition):
+                stream = PausedStream(recognizer, **settings)
+            else:
+                stream = SignStream(recognizer, **{key: value for key, value in settings.items() if key != "cutoff"})
             capture = cv2.VideoCapture(self.source)
             if not capture.isOpened():
                 raise RuntimeError("Could not open the camera or recording.")
@@ -120,7 +133,7 @@ class CaptureThread(QThread):
                         self.opened.emit(f"{'Live camera' if mirror else 'Video replay'} · {width} × {height}")
                     seen += 1
                     self._receive(stream)
-                    results, features = process_frame(downscale(frame, 640), tracker)
+                    results, features = process_frame(camera_input(frame), tracker)
                     self._accept(stream.update(features, self.manual))
                     picture = image_for(frame, results if self.landmarks else None, mirror)
                     update = Preview(picture, stream.status, stream.current.candidate, stream.current.confidence, stream.ready)

@@ -40,14 +40,14 @@ def legacy_letters(split):
     return x[keep], tokens[keep]
 
 
-def train(output):
+def train(output, *, words_only=False):
     output.mkdir(parents=True)
     tf.config.threading.set_intra_op_parallelism_threads(2)
     tf.config.threading.set_inter_op_parallelism_threads(1)
     tf.config.experimental.enable_op_determinism()
     keras.utils.set_random_seed(4201)
     word_x, word_y = words("train")
-    letter_x, letter_y = legacy_letters("train")
+    letter_x, letter_y = (word_x[:0], word_y[:0]) if words_only else legacy_letters("train")
     train_tokens = np.concatenate((word_y, letter_y))
     labels = sorted(set(train_tokens))
     indices = {token: i for i, token in enumerate(labels)}
@@ -78,5 +78,8 @@ def train(output):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", type=Path, default=JOINT)
-    train(parser.parse_args().out)
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--words-only", action="store_true", help="train the 22-word challenger without course letters")
+    args = parser.parse_args()
+    output = args.out or (DATA / "paused_word_challenger" if args.words_only else JOINT)
+    train(output, words_only=args.words_only)
