@@ -32,7 +32,7 @@ def parse_args(argv=None):
     check.add_argument("--check-camera", action="store_true", help="read one camera frame without displaying or saving it")
     parser.add_argument("--threshold", type=float, help="override the confidence acceptance threshold")
     parser.add_argument("--smoothing", type=int, help="number of matching predictions required")
-    parser.add_argument("--stride", type=int, default=5)
+    parser.add_argument("--stride", type=int, help="override the number of frames between predictions")
     refinement = parser.add_mutually_exclusive_group()
     refinement.add_argument("--refiner", help="optional module:function receiving a list of glosses")
     refinement.add_argument("--raw", action="store_true", help="show raw glosses without English refinement")
@@ -96,13 +96,10 @@ def main():
         @lru_cache(maxsize=3)
         def load(preset_name, run=None):
             preset = resolve_preset(preset_name, run)
-            return Predictor.load(preset.checkpoint, preset.labels), preset.title, {
-                "threshold": preset.threshold if preset.threshold is not None else 0.65,
-                "agreement": preset.agreement if preset.agreement is not None else 2,
-            }
+            return Predictor.load(preset.checkpoint, preset.labels), preset.title, preset.segment_settings
 
         predictor = None
-        defaults = {"threshold": 0.65, "agreement": 2}
+        defaults = {}
         if args.preset:
             predictor, title, defaults = load(args.preset, args.run_dir)
         elif args.model:
@@ -128,7 +125,9 @@ def main():
                 refiner = guarded(english_glosses(refiner))
             elif not args.raw:
                 refiner = refine
-            settings = {"stride": args.stride, "manual": args.manual_confirm}
+            settings = {"manual": args.manual_confirm}
+            if args.stride is not None:
+                settings["stride"] = args.stride
             if args.threshold is not None:
                 settings["threshold"] = args.threshold
             if args.smoothing is not None:
@@ -137,7 +136,8 @@ def main():
         else:
             threshold = args.threshold if args.threshold is not None else 0.65
             smoothing = args.smoothing if args.smoothing is not None else 3
-            live = LiveRecognition(predictor, threshold, smoothing, args.stride)
+            stride = args.stride if args.stride is not None else 5
+            live = LiveRecognition(predictor, threshold, smoothing, stride)
     except (OSError, ValueError, RuntimeError, ImportError, AttributeError) as error:
         parser.exit(1, f"{error}\n")
 

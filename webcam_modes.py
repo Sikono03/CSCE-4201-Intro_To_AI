@@ -41,14 +41,14 @@ class ModeSession:
         try:
             output = self.transcript.finalize(self.refiner if self.mode == "sentence" else None)
         except Exception as error:
-            self.message = "English unavailable; raw glosses retained"
+            self.message = "English unavailable. Raw glosses retained."
             print(f"Refiner error: {error}", flush=True)
             return
         if output:
             self.message = ""
             print(f"Final output: {output}", flush=True)
         elif self.mode == "sentence" and self.transcript.raw:
-            self.message = "No English refinement; raw glosses retained"
+            self.message = "No English refinement. Raw glosses retained."
 
     def key(self, key):
         desired = {ord("a"): "alphabet", ord("w"): "vocabulary", ord("s"): "sentence"}.get(key)

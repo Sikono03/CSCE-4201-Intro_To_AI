@@ -1,6 +1,6 @@
-"""Resolve the two local webcam profiles and check checkpoint provenance."""
+"""Resolve local webcam presets and check checkpoint provenance."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from hashlib import file_digest
 import json
 from pathlib import Path
@@ -20,8 +20,7 @@ class DemoModel:
     title: str
     checkpoint: Path
     labels: Path
-    threshold: float | None = None
-    agreement: int | None = None
+    segment_settings: dict = field(default_factory=dict)
 
 
 def sha256(path):
@@ -61,6 +60,9 @@ def resolve_preset(preset, run_dir=None):
         operating = json.loads(operating_point.read_text(encoding="utf-8"))
         if operating.get("model_sha256") != selection["model_sha256"]:
             raise ValueError("The operating point does not match the selected checkpoint")
-        settings = operating["winner"]["settings"]
-        return DemoModel(title, checkpoint, labels, settings["threshold"], settings["agreement"])
+        selected = operating.get("winner")
+        settings = selected.get("settings") if isinstance(selected, dict) else None
+        if not isinstance(settings, dict) or set(settings) - {"threshold", "agreement", "min_frames", "stride"}:
+            raise ValueError("The expanded operating point contains invalid settings")
+        return DemoModel(title, checkpoint, labels, settings)
     return DemoModel(title, checkpoint, labels)

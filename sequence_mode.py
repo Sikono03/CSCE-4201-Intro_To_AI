@@ -95,7 +95,7 @@ class SegmentRecognizer:
         if not self.frames:
             self.reset()
             self.phase = Phase.SIGNING
-        if len(self.frames) == self.max_frames:
+        if len(self.frames) >= self.max_frames:
             self.frames.clear()
             self.evidence.clear()
             self.prediction = None

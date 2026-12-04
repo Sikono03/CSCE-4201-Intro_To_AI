@@ -47,6 +47,25 @@ def test_improved_preset_has_actionable_missing_run_error(tmp_path):
         demo_models.resolve_preset("improved", tmp_path)
 
 
+def test_expanded_preset_loads_its_frozen_operating_point(tmp_path, monkeypatch):
+    run, checkpoint = research_run(tmp_path, monkeypatch)
+    labels = tmp_path / "research" / "labels_vocabulary.json"
+    labels.write_text('["ME", "WANT1", "WATER"]')
+    checkpoint.with_suffix(".labels.json").write_bytes(labels.read_bytes())
+    model_digest = demo_models.sha256(checkpoint)
+    (run / "selection.json").write_text(json.dumps({
+        "winner": checkpoint.stem, "model_sha256": model_digest, "labels_sha256": demo_models.sha256(labels),
+    }))
+    operating = run / "operating_point.json"
+    settings = {"threshold": 0.95, "agreement": 2, "min_frames": 6, "stride": 2}
+    operating.write_text(json.dumps({"model_sha256": model_digest, "winner": {"settings": settings}}))
+    profile = demo_models.resolve_preset("expanded", run)
+    assert profile.labels == labels and profile.segment_settings == settings
+    operating.write_text(json.dumps({"model_sha256": "another model", "winner": {"settings": settings}}))
+    with pytest.raises(ValueError, match="does not match"):
+        demo_models.resolve_preset("expanded", run)
+
+
 @pytest.mark.parametrize("arguments", [
     ["--preset", "improved", "--labels", "data/labels.json"],
     ["--preset", "original", "--model", "model.keras"],
