@@ -8,6 +8,7 @@ data/webcam/
 .pytest_cache/
 .DS_Store
 data/recording_split/
+data/research/
 recordings/
 .env
 .env.*
