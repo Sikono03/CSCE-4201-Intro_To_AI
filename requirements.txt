@@ -1,3 +1,11 @@
-mediapipe==0.10.14
-numpy<2
-pytest
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+protobuf==4.25.9
+jax==0.4.38
+jaxlib==0.4.38
+tensorflow==2.19.1
+keras==3.11.3
+scikit-learn==1.6.1
+matplotlib==3.10.6
+pytest==8.4.2

@@ -5,3 +5,11 @@ __pycache__/
 data/raw/
 data/wlasl_extracted/
 data/webcam/
+.pytest_cache/
+.DS_Store
+data/recording_split/
+recordings/
+.env
+.env.*
+*.keras
+!/model.keras
