@@ -1,12 +1,76 @@
 # CSCE-4201-Intro_To_AI
 
+## AI-Based Sign Language Recognition
+
+The prototype classifies 14 isolated ASL signs with MediaPipe and a Keras LSTM. Sikono Williams Shonibare prepared the clips and landmark extractor. Bahar Ozer developed the LSTM, evaluation, and recognition integration. Colton Moore is responsible for English text refinement.
+
+```text
+Video or webcam → MediaPipe Holistic → normalized landmarks → Keras LSTM
+    → confidence-filtered glosses → raw signs and optional English refinement
+```
+
+The frozen LSTM classified **5 of 13** held-out recordings correctly (38.46% accuracy, 0.3095 macro F1). The nearest-centroid baseline also classified 5 correctly (0.2738 macro F1). Each tested class has one recording. Signer and background identities are unavailable. See the [technical report](docs/bahar_lstm_evaluation_report.md) and [demo guide](docs/demo_guide.md).
+
+### Install
+
+Use Python 3.12 in a fresh virtual environment. The recorded run used Python 3.12.13 on an Apple M2 CPU.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+On Windows, activate with `.venv\Scripts\activate`. Use a 64-bit Python build. The project runs on CPU and requires no CUDA, Metal plug-in, or cloud service. The pinned MediaPipe 0.10.21 wheel preserves the shared Holistic API and is available for the tested Python 3.12 arm64 installation.
+
+### Prepare, train, and evaluate
+
+```bash
+python dataset.py audit --inherited --data data/processed --report results/inherited_audit.json
+python dataset.py prepare --report results/recording_audit.json
+python train_model.py
+python evaluate_model.py
+python -m pytest test.py tests
+```
+
+`dataset.py prepare` uses the original project archive and writes a new `data/recording_split/` directory. Specify a fresh `--data` directory to rerun preparation, then pass that path to training and evaluation. It extracts entire clips through `landmarks.py`, with one new MediaPipe tracker per recording. Every array is shaped `(N, 30, 225)` and uses pose, left hand, then right hand in xyz order. Missing groups are zeros. The pose shoulder midpoint and width determine coordinate centering and scaling. The label indices follow the positions in `data/labels.json`.
+
+The experiment keeps clip 1 for training and clip 2 for testing. The duplicate `H_clip2.avi` is excluded from testing. The independent training and test totals are 14 and 13 recordings. The saved weights use a fixed 70-epoch schedule because a complete recording-disjoint validation split is unavailable. The trainer enables validation-based checkpoints, early stopping, and learning-rate reduction when given a prepared split with a disjoint `val` partition and matching manifest. Use `python train_model.py --help` for hyperparameters.
+
+Evaluation writes aggregate and per-class metrics, a confusion matrix, scores for each test clip, an error CSV, training curves, and class and performance plots under [results/](results/). Beside `model.keras`, `model.labels.json` records the exact label order. The compact model ships with the branch. For inference alone, extraction and training can be skipped.
+
+### Run the model
+
+```bash
+python webcam.py --model model.keras
+python predict.py --landmarks data/recording_split/test_X.npy
+python predict.py --video /path/to/isolated-sign.avi
+```
+
+Position the upper body and hands in frame. Pause with hands lowered between signs to rearm repeat recognition. The webcam shows the current sign, confidence, and recent sequence. Press `c` to clear, `q` to quit, and `r` to save a landmark sample locally if the buffer is full. A threshold of 0.65 is an uncalibrated demonstration setting. The model recognizes isolated clips and a small vocabulary. Its webcam window does not solve sign segmentation, unrestricted fingerspelling, or continuous ASL translation.
+
+### English refinement
+
+The webcam can receive `--refiner module:function`. The function takes a copy of the accepted gloss list and returns a nonempty English string. Raw glosses remain available alongside the refined text. If no refiner is installed, the webcam displays the raw gloss list. No Colton implementation was present in the fetched branches, so the actual rule-based/T5 integration and meaning-preservation evaluation remain pending.
+
+### Troubleshooting
+
+- If MediaPipe reports a graphics-service error on macOS, run in a normal terminal with a desktop session. MediaPipe Holistic initializes a graphics context even when processing landmarks on its CPU delegate.
+- For a camera-open error, allow camera access for your terminal under macOS Privacy & Security and try `--camera 1`. Use prerecorded inference if a camera is unavailable.
+- If evaluation reports a manifest or model hash mismatch, evaluate the bundled model with its original generated inputs, or rerun preparation, training and evaluation in order. Different MediaPipe/platform builds can produce slightly different landmarks.
+- Runtime imports, extraction and inference passed on arm64 even though `pip check` flagged MediaPipe’s universal2 wheel as unsupported. The test run emitted dependency deprecation warnings.
+
+## Original dataset and MediaPipe workflow
+
+The original commands below remain available for reproducing the inherited split. That split is retained for auditing and teammate compatibility. Use the full-recording workflow above for the LSTM experiment.
+
 ## Part 1: Dataset & MediaPipe
 
 Prepares the ASL clip dataset for the LSTM model: sign selection,
 train/val/test split, MediaPipe landmark extraction, and a webcam demo.
 
 ### Dataset
-`archive_fastzip.zip` contains 28 clips (`<SIGN>_clipN.avi`), 2 per sign,
+`archive_fastzip.zip` contains 28 named clips (`<SIGN>_clipN.avi`), 2 per sign,
 for 14 signs: A, B, C, D, E, F, G, H, I, HELLO, NO, SORRY, THANKYOU, YES.
 
 Split (only 2 clips per sign, so clip2 is cut in half by time):
@@ -20,8 +84,7 @@ Val and test come from the same recording, so accuracy on them will look
 better than it would on new signers.
 
 ### Setup
-MediaPipe 0.10.14 needs Python 3.9-3.12 (not 3.13 or newer). It is pinned
-because newer releases removed the `mp.solutions` API used here.
+Use the installation instructions above. The extractor uses `mp.solutions`.
 
     python -m venv venv
     venv\Scripts\activate          # Mac/Linux: source venv/bin/activate
