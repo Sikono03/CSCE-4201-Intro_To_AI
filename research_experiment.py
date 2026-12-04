@@ -170,21 +170,26 @@ def evaluate(data, run, report):
     }
     report.mkdir(parents=True)
     centroid_metrics = score(test_y, baseline, labels)
-    original_metrics = original_baseline(test_x, test_y, labels)
+    old_labels = load_labels(Path("data/labels.json"))
+    original_metrics = original_baseline(test_x, test_y, labels) if set(labels) <= set(old_labels) else None
     write_json(report / "dataset.json", aggregate(manifest))
     # Only aggregates go in the report. Clip and participant identifiers remain local.
-    write_json(report / "metrics.json", {
+    comparison = {
         "winner": winner, "selected": metrics, "nearest_centroid": centroid_metrics,
-        "original_projected_to_benchmark_classes": original_metrics,
-    })
+    }
+    if original_metrics is not None:
+        comparison["original_projected_to_benchmark_classes"] = original_metrics
+    write_json(report / "metrics.json", comparison)
     write_json(report / "validation.json", {
         key: value for key, value in selection.items() if not key.endswith("_sha256")
     })
     history = read_json(run / f"{winner}_history.json")
     write_json(report / "selected_history.json", history)
     save_figures(report, history, metrics, train_y, test_y, labels)
-    compare_confusion(report, labels, (("Validation winner", metrics), ("Nearest centroid", centroid_metrics),
-                                      ("Original model, restricted labels", original_metrics)))
+    panels = [("Validation winner", metrics), ("Nearest centroid", centroid_metrics)]
+    if original_metrics is not None:
+        panels.append(("Original model, restricted labels", original_metrics))
+    compare_confusion(report, labels, panels)
     fig, ax = plt.subplots(figsize=(9, 4), layout="constrained")
     names = [row["name"] for row in selection["comparison"]]
     ax.barh(names, [row["val_macro_f1"] for row in selection["comparison"]], color="#366b88")

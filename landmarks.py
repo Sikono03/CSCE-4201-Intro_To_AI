@@ -70,19 +70,28 @@ def process_frame(frame, holistic):
     return results, normalize(results_to_raw(results))
 
 
-def extract_video(path, holistic, seq_len=SEQ_LEN):
+def extract_video(path, holistic, seq_len=SEQ_LEN, tracking_frames=None):
     """Video file -> (seq_len, 225) array, or None if no frames."""
     cap = cv2.VideoCapture(str(path))
     frames = []
-    while True:
-        ok, frame = cap.read()
-        if not ok:
-            break
-        _, vec = process_frame(frame, holistic)
-        if vec.shape != (FEATURES,):
-            vec = np.zeros(FEATURES, dtype=np.float32)
-        frames.append(vec)
-    cap.release()
+    try:
+        total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT)) if tracking_frames else 0
+        selected = None
+        if tracking_frames and total > tracking_frames:
+            selected = set(np.linspace(0, total - 1, tracking_frames).round().astype(int))
+        index = 0
+        while True:
+            ok, frame = cap.read()
+            if not ok:
+                break
+            if selected is None or index in selected:
+                _, vec = process_frame(frame, holistic)
+                if vec.shape != (FEATURES,):
+                    vec = np.zeros(FEATURES, dtype=np.float32)
+                frames.append(vec)
+            index += 1
+    finally:
+        cap.release()
     if not frames:
         return None
     return resample(np.stack(frames), seq_len).astype(np.float32)

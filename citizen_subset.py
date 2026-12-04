@@ -123,9 +123,9 @@ def select_rows(by_split, glosses=GLOSSES, limits=PER_CLASS, seed=SEED):
     return selected
 
 
-def fetch_subset(archive, destination, by_split):
+def fetch_subset(archive, destination, by_split, *, glosses=GLOSSES, limits=PER_CLASS):
     destination = Path(destination)
-    selection = select_rows(by_split)
+    selection = select_rows(by_split, glosses=glosses, limits=limits)
     manifest = destination / "manifest.json"
     plan = {"source": "ASL Citizen v1.0", "seed": SEED, "splits": selection}
     if manifest.exists() and json.loads(manifest.read_text()) != plan:

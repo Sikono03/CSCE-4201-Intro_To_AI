@@ -2,6 +2,9 @@
 
 import argparse
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
+from contextlib import nullcontext
+from functools import partial
 import hashlib
 import json
 from pathlib import Path
@@ -40,7 +43,12 @@ def validate_groups(splits, *, require_signers=True):
             raise ValueError(f"Duplicate {key} in the experiment")
 
 
-def prepare(manifest_path, labels_path, destination):
+def extract_recording(path, tracking_frames=None):
+    with make_holistic(static=False) as tracker:
+        return extract_video(path, tracker, tracking_frames=tracking_frames)
+
+
+def prepare(manifest_path, labels_path, destination, *, workers=1, tracking_frames=None):
     manifest_path, destination = Path(manifest_path), Path(destination)
     labels = load_labels(labels_path)
     source = json.loads(manifest_path.read_text())
@@ -48,10 +56,15 @@ def prepare(manifest_path, labels_path, destination):
     if destination.exists():
         raise FileExistsError(f"Use a new output directory: {destination}")
     destination.parent.mkdir(parents=True, exist_ok=True)
-    with TemporaryDirectory(dir=destination.parent) as staging:
+    if workers < 1 or tracking_frames is not None and tracking_frames < 2:
+        raise ValueError("Use at least one worker and two tracking frames")
+    pool = ProcessPoolExecutor(max_workers=workers) if workers > 1 else nullcontext()
+    with TemporaryDirectory(dir=destination.parent) as staging, pool as executor:
         work = Path(staging) / "prepared"
         work.mkdir()
         prepared = {"source": source["source"], "splits": {}, "exclusions": []}
+        if tracking_frames:
+            prepared["tracking_frames_per_clip_at_most"] = tracking_frames
         plan = {split: [] for split in SPLITS}
         for split, rows in source["splits"].items():
             for row in rows:
@@ -67,10 +80,10 @@ def prepare(manifest_path, labels_path, destination):
 
         for split in SPLITS:
             sequences, targets, kept = [], [], []
-            for i, row in enumerate(plan[split], 1):
-                path = manifest_path.parent / row["path"]
-                with make_holistic(static=False) as tracker:
-                    sequence = extract_video(path, tracker)
+            paths = (manifest_path.parent / row["path"] for row in plan[split])
+            extract = partial(extract_recording, tracking_frames=tracking_frames)
+            outputs = executor.map(extract, paths) if executor else map(extract, paths)
+            for i, (row, sequence) in enumerate(zip(plan[split], outputs), 1):
                 if sequence is None or not np.isfinite(sequence).all() or not np.any(sequence[:, 99:]):
                     prepared["exclusions"].append({"split": split, "label": row["label"],
                                                    "reason": "unreadable_or_no_usable_hand_landmarks"})
@@ -122,8 +135,10 @@ def main():
     parser.add_argument("--manifest", default="data/research/citizen/manifest.json")
     parser.add_argument("--labels", default="research/labels_citizen.json")
     parser.add_argument("--out", default="data/research/citizen_landmarks")
+    parser.add_argument("--workers", type=int, default=1)
+    parser.add_argument("--tracking-frames", type=int, help="track uniformly sampled source frames per clip")
     args = parser.parse_args()
-    prepare(args.manifest, args.labels, args.out)
+    prepare(args.manifest, args.labels, args.out, workers=args.workers, tracking_frames=args.tracking_frames)
     print(json.dumps(aggregate(json.loads((Path(args.out) / "manifest.json").read_text())), indent=2))
 
 
