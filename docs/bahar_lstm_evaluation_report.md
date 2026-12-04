@@ -1,5 +1,7 @@
 # LSTM Sign Recognition, Evaluation, and Integration
 
+This document preserves the original 14-class experiment. The [signer-disjoint follow-up](signer_disjoint_experiment.md) reports the independently evaluated five-sign model, the SignAlphaSet provenance audit, and the remaining full-vocabulary data gap.
+
 ## Introduction and individual contribution
 
 I developed and evaluated the recurrent classifier for our AI-Based Sign Language Recognition prototype. My work covered dataset auditing, preparation of a recording-level holdout, model training and packaging, comparison with a baseline, error analysis, and integration with Sikono's MediaPipe webcam code. I provided a text-refinement interface for Colton's component. The experiment measures recognition of isolated clips in the available project archive.

@@ -1,0 +1,39 @@
+{
+  "source": "ASL Citizen v1.0",
+  "splits": {
+    "train": {
+      "samples": 76,
+      "signers": 25,
+      "classes": {
+        "HELLO": 14,
+        "NO": 16,
+        "SORRY": 15,
+        "THANKYOU": 16,
+        "YES": 15
+      }
+    },
+    "val": {
+      "samples": 18,
+      "signers": 4,
+      "classes": {
+        "HELLO": 4,
+        "NO": 3,
+        "SORRY": 3,
+        "THANKYOU": 3,
+        "YES": 5
+      }
+    },
+    "test": {
+      "samples": 59,
+      "signers": 11,
+      "classes": {
+        "HELLO": 14,
+        "NO": 11,
+        "SORRY": 12,
+        "THANKYOU": 12,
+        "YES": 10
+      }
+    }
+  },
+  "exclusions": []
+}

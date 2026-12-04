@@ -1,0 +1,280 @@
+{
+  "winner": "hand_bilstm",
+  "selected": {
+    "samples": 59,
+    "correct": 56,
+    "accuracy": 0.9491525423728814,
+    "macro_precision": 0.9444444444444444,
+    "macro_recall": 0.9418181818181818,
+    "macro_f1": 0.9423340961098396,
+    "supported_classes_macro_f1": 0.9423340961098396,
+    "label_order": [
+      "HELLO",
+      "NO",
+      "SORRY",
+      "THANKYOU",
+      "YES"
+    ],
+    "confusion_matrix": [
+      [
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        8
+      ]
+    ],
+    "per_class": {
+      "HELLO": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 14
+      },
+      "NO": {
+        "precision": 0.8333333333333334,
+        "recall": 0.9090909090909091,
+        "f1": 0.8695652173913043,
+        "support": 11
+      },
+      "SORRY": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      "THANKYOU": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      "YES": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1": 0.8421052631578947,
+        "support": 10
+      }
+    },
+    "threshold_0.65": {
+      "accepted": 57,
+      "correct": 56
+    },
+    "accuracy_counting_extraction_failures_as_incorrect": 0.9491525423728814,
+    "signer_bootstrap": {
+      "replicates": 2000,
+      "signers": 11,
+      "accuracy_interval_95": [
+        0.9,
+        0.9841269841269841
+      ],
+      "accuracy_difference_vs_centroid_interval_95": [
+        0.4838709677419355,
+        0.6724137931034483
+      ]
+    },
+    "mean_hand_frames_by_correctness": {
+      "correct": 12.803571428571429,
+      "incorrect": 15.333333333333334
+    }
+  },
+  "nearest_centroid": {
+    "samples": 59,
+    "correct": 22,
+    "accuracy": 0.3728813559322034,
+    "macro_precision": 0.4696969696969697,
+    "macro_recall": 0.37272727272727274,
+    "macro_f1": 0.3778438228438229,
+    "supported_classes_macro_f1": 0.3778438228438229,
+    "label_order": [
+      "HELLO",
+      "NO",
+      "SORRY",
+      "THANKYOU",
+      "YES"
+    ],
+    "confusion_matrix": [
+      [
+        7,
+        3,
+        0,
+        0,
+        4
+      ],
+      [
+        4,
+        4,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        6,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        4,
+        1,
+        3,
+        3
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        5
+      ]
+    ],
+    "per_class": {
+      "HELLO": {
+        "precision": 0.5833333333333334,
+        "recall": 0.5,
+        "f1": 0.5384615384615384,
+        "support": 14
+      },
+      "NO": {
+        "precision": 0.18181818181818182,
+        "recall": 0.36363636363636365,
+        "f1": 0.24242424242424243,
+        "support": 11
+      },
+      "SORRY": {
+        "precision": 0.75,
+        "recall": 0.25,
+        "f1": 0.375,
+        "support": 12
+      },
+      "THANKYOU": {
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333333333333333,
+        "support": 12
+      },
+      "YES": {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1": 0.4,
+        "support": 10
+      }
+    }
+  },
+  "original_projected_to_benchmark_classes": {
+    "samples": 59,
+    "correct": 9,
+    "accuracy": 0.15254237288135594,
+    "macro_precision": 0.06679841897233202,
+    "macro_recall": 0.1733333333333333,
+    "macro_f1": 0.08478260869565217,
+    "supported_classes_macro_f1": 0.08478260869565217,
+    "label_order": [
+      "HELLO",
+      "NO",
+      "SORRY",
+      "THANKYOU",
+      "YES"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        1,
+        0,
+        2,
+        11
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        10
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        1,
+        0,
+        2,
+        7
+      ]
+    ],
+    "per_class": {
+      "HELLO": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 14
+      },
+      "NO": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 11
+      },
+      "SORRY": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 12
+      },
+      "THANKYOU": {
+        "precision": 0.18181818181818182,
+        "recall": 0.16666666666666666,
+        "f1": 0.17391304347826086,
+        "support": 12
+      },
+      "YES": {
+        "precision": 0.15217391304347827,
+        "recall": 0.7,
+        "f1": 0.25,
+        "support": 10
+      }
+    },
+    "unrestricted_correct": 6
+  }
+}

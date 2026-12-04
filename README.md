@@ -11,6 +11,30 @@ Video or webcam → MediaPipe Holistic → normalized landmarks → Keras LSTM
 
 The frozen LSTM classified **5 of 13** held-out recordings correctly (38.46% accuracy, 0.3095 macro F1). The nearest-centroid baseline also classified 5 correctly (0.2738 macro F1). Each tested class has one recording. Signer and background identities are unavailable. See the [technical report](docs/bahar_lstm_evaluation_report.md) and [demo guide](docs/demo_guide.md).
 
+### Signer-disjoint follow-up
+
+The validation-selected BiLSTM reached **56/59 correct (94.92% accuracy, 0.9423 macro F1)** on 11 held-out ASL Citizen signers across five signs. On the same test clips, nearest centroid reached 37.29% and the frozen original model reached 15.25% when restricted to the five benchmark labels. The original `model.keras` still serves the 14-class demo. No new 14-class accuracy estimate is available. The [follow-up report](docs/signer_disjoint_experiment.md) explains the data and remaining errors.
+
+Videos, participant identifiers, landmark arrays, and experiment weights are stored only under the ignored `data/research/` directory. Git contains aggregate [metrics and figures](results/citizen).
+
+```bash
+python citizen_subset.py fetch
+python research_data.py
+python research_experiment.py tune
+python research_experiment.py evaluate
+```
+
+The download reads selected byte ranges of the publisher's ZIP. Review the [ASL Citizen research terms](https://www.microsoft.com/en-us/research/project/asl-citizen/dataset-license/) before use. The two experiment commands separate validation-based checkpoint selection from final test scoring. Use new run and report paths for a new experiment.
+
+To try the selected five-sign checkpoint locally, pass the matching label file.
+
+```bash
+python webcam.py --model data/research/citizen_run/hand_bilstm.keras \
+  --labels research/labels_citizen.json
+```
+
+Add `--video /path/to/clip.mp4 --headless` to replay a clip through the same live input loop without a camera or preview window. For an independent test covering all 14 classes, use the [recording plan](docs/recording_plan.md).
+
 ### Install
 
 Use Python 3.12 in a fresh virtual environment. The recorded run used Python 3.12.13 on an Apple M2 CPU.
