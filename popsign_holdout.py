@@ -34,7 +34,7 @@ def signer_key(value):
     return value.removeprefix("gtsignstudy")
 
 
-def inventory(split, gloss, max_clip=MAX_CLIP, members=MEMBER_LIMIT):
+def inventory(split, gloss, max_clip=MAX_CLIP, members=MEMBER_LIMIT, prefixed_only=False):
     try:
         reader = RangeReader(url(split, gloss))
     except HTTPError as error:
@@ -47,6 +47,8 @@ def inventory(split, gloss, max_clip=MAX_CLIP, members=MEMBER_LIMIT):
             if not member.isfile() or not 0 < member.size <= max_clip:
                 continue
             name = Path(member.name).name
+            if prefixed_only and not name.startswith("gtsignstudy"):
+                continue
             label = re.escape(gloss)
             match = re.fullmatch(rf"((?:gtsignstudy)?\w+\.\d+)-{label}-[\d_.-]+\.mp4", name)
             if not match:
@@ -87,7 +89,8 @@ def download(root, split, gloss, rows):
     print(f"{gloss}: {len(rows)} clips", flush=True)
 
 
-def acquire(root, *, split="test", limit=SIGNER_LIMIT, exclude=(), compact=False, unseen_negatives=False):
+def acquire(root, *, split="test", limit=SIGNER_LIMIT, exclude=(), compact=False,
+            unseen_negatives=False, prefixed_only=False):
     glosses = (*GLOSSES, "cat", "dog") if unseen_negatives else GLOSSES
     path = root / "manifest.json"
     if path.is_file():
@@ -100,8 +103,8 @@ def acquire(root, *, split="test", limit=SIGNER_LIMIT, exclude=(), compact=False
         max_clip = 5 * 1024 * 1024 if compact else MAX_CLIP
         members = 100 if unseen_negatives else MEMBER_LIMIT
         with ThreadPoolExecutor(max_workers=5) as pool:
-            selected = choose_groups(dict(pool.map(lambda gloss: inventory(split, gloss, max_clip, members), glosses)),
-                                     limit, exclude)
+            files = pool.map(lambda gloss: inventory(split, gloss, max_clip, members, prefixed_only), glosses)
+            selected = choose_groups(dict(files), limit, exclude)
         manifest = {"source": f"{SOURCE}/{split}", "license": "CC BY 4.0", "selection": "at most 1 clip per signer and sign",
                     "clips": [row for rows in selected.values() for row in sorted(rows, key=lambda r: r["signer"])]}
         (root / "videos").mkdir(parents=True, exist_ok=True)
@@ -119,9 +122,10 @@ if __name__ == "__main__":
     parser.add_argument("--exclude", type=Path, action="append", default=[])
     parser.add_argument("--compact", action="store_true", help="cap individual videos for the adaptation experiment")
     parser.add_argument("--unseen-negatives", action="store_true", help="include two additional unsupported animal signs")
+    parser.add_argument("--prefixed-only", action="store_true", help="replicate the prefixed files used in the first acquisition")
     args = parser.parse_args()
     if args.out == DESTINATION and (args.split != "test" or args.exclude or args.compact or args.unseen_negatives):
         parser.error("Use a separate destination for additional splits")
     exclusions = {signer_key(row["signer"]) for path in args.exclude for row in json.loads(path.read_text())["clips"]}
     acquire(args.out, split=args.split, limit=args.signers, exclude=exclusions, compact=args.compact,
-            unseen_negatives=args.unseen_negatives)
+            unseen_negatives=args.unseen_negatives, prefixed_only=args.prefixed_only)

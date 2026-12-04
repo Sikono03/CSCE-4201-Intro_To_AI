@@ -4,7 +4,7 @@
 
 Run `python app.py` from the activated project environment. Choose **Start camera** or **Replay video**. The preview keeps its text controls in an adjacent panel. After signing, inspect the accepted raw sequence, undo any incorrect token, and click **Finalize**. Use **Supported signs** to review the alphabet and word groups. The final result can be copied or spoken using macOS speech.
 
-The automatic desktop route recognized C on a course replay. On the joined YOU HUNGRY replay, it accepted YOU and omitted HUNGRY. For the previously verified complete **“You are hungry.”** demonstration, use the separate OpenCV expanded preset below. State which pipeline is shown if you switch during the presentation. [Desktop controls and new benchmark](unified_recognition.md).
+The selected domain-adapted desktop backend recognized YOU HUNGRY on the joined validation replay and rendered **“You are hungry.”** Let the hands leave the view briefly between signs and wait for each accepted gloss. Use manual confirmation to inspect uncertain candidates. The OpenCV expanded preset remains available. [Current desktop replay results](paused_recognition.md#verified-desktop-rehearsals) · [Desktop controls and original routing benchmark](unified_recognition.md).
 
 ## Expanded recognition modes
 

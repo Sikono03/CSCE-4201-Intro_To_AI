@@ -14,6 +14,8 @@ Click **Start camera**. The desktop app automatically routes supported letters a
 
 The desktop comparison used a new cross-source benchmark. The hybrid routed more annotated signs correctly than the single joint model, while both missed most signs in connected signing. Use the desktop app as a paused-sign prototype. [Launch and reproduction guide](docs/unified_recognition.md) · [Held-out results](results/unified/benchmark.json) · [Desktop preview](results/unified/studio.png).
 
+The pause-first backend waits for a finished gesture before it scores the whole sign. On a second PopSign holdout of four untouched signers, domain-adapted training improved from 9/41 to 24/41 correct isolated signs, and from 0/21 to 8/21 exact assembled paused sequences. Word error rate fell from 80.33% to 34.43% against the pause-first specialists on the same cohort. The app loads the validated adapted checkpoint when installed. These results cover paused word signs from a limited vocabulary. [Recognition reliability report and reproduction instructions](docs/paused_recognition.md).
+
 ### Paused alphabet, word, and sentence modes
 
 ```bash

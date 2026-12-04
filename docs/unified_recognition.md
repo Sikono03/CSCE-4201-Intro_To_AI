@@ -1,5 +1,7 @@
 # Automatic ASL recognition desktop application
 
+The desktop now has a pause-first backend. The comparison below preserves the original Qt experiment. See the [recognition reliability follow-up](paused_recognition.md) for the new decoder, replay results, and fresh PopSign evaluation.
+
 ## Run the application
 
 From the checkout, activate the existing Python 3.12 environment and install the Qt Widgets runtime once. On another machine, use the [base environment and artifact setup](#reproduce-the-model-and-router).
