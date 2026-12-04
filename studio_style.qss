@@ -1,0 +1,46 @@
+QMainWindow, QWidget#root, QDialog {
+    background: #11161d; color: #eef3f9;
+}
+QLabel, QCheckBox { color: #eef3f9; }
+QLabel#title { font-size: 27px; font-weight: 700; }
+QLabel#status { color: #8de3d1; font-size: 13px; font-weight: 600; }
+QLabel#muted, QLabel#score { color: #adc0cf; font-size: 13px; }
+QLabel#section { color: #eef3f9; font-size: 13px; font-weight: 650; }
+QLabel#candidate { font-size: 28px; font-weight: 700; }
+QLabel#placeholder { color: #adc0cf; font-size: 17px; font-weight: 500; }
+QFrame#panel {
+    background: #19212b; border: 1px solid #2b3947; border-radius: 16px;
+}
+QFrame#cameraView {
+    background: #0b1016; border: 1px solid #26333f; border-radius: 16px;
+}
+QPlainTextEdit {
+    background: #111922; border: 1px solid #30404d; border-radius: 9px;
+    padding: 8px; color: #eef3f9; selection-background-color: #246858;
+}
+QPlainTextEdit#english { font-size: 16px; }
+QPlainTextEdit#sequence { color: #b9dddc; }
+QPlainTextEdit:focus { border-color: #75dcc4; }
+QPushButton {
+    background: #252f3d; border: 1px solid #394958; border-radius: 9px;
+    padding: 7px 11px; color: #eef3f9; font-weight: 600; min-height: 22px;
+}
+QPushButton:hover { background: #354657; }
+QPushButton:focus { border: 1px solid #85e8d0; }
+QPushButton#primary { background: #85e8d0; color: #0e241e; border-color: #85e8d0; }
+QPushButton#primary:hover { background: #a2f2df; }
+QPushButton:disabled, QPushButton#primary:disabled {
+    color: #8191a1; background: #222b35; border-color: #2e3b49;
+}
+QCheckBox { spacing: 7px; min-height: 22px; }
+QCheckBox::indicator {
+    width: 15px; height: 15px; border: 1px solid #596d7e; border-radius: 4px; background: #141c24;
+}
+QCheckBox::indicator:checked { background: #75dcc4; border-color: #75dcc4; }
+QProgressBar {
+    min-height: 5px; max-height: 5px; background: #303d4b; border: none; border-radius: 2px;
+}
+QProgressBar::chunk { background: #7ae0c9; border-radius: 2px; }
+QScrollBar:vertical { background: #18212a; width: 8px; }
+QScrollBar::handle:vertical { background: #455566; border-radius: 4px; min-height: 18px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
