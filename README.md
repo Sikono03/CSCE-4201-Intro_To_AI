@@ -2,10 +2,10 @@
 
 ## AI-Based Sign Language Recognition
 
-The prototype classifies 14 isolated ASL signs with MediaPipe and a Keras LSTM. Sikono Williams Shonibare prepared the clips and landmark extractor. Bahar Ozer developed the LSTM, evaluation, and recognition integration. Colton Moore is responsible for English text refinement.
+The prototype recognizes isolated ASL signs with MediaPipe and two selectable Keras models. The original LSTM covers 14 signs. The ASL Citizen BiLSTM covers HELLO, NO, SORRY, THANKYOU, and YES. Sikono Williams Shonibare prepared the clips and landmark extractor. Bahar Ozer developed the LSTM, evaluation, and recognition integration. Colton Moore is responsible for English text refinement.
 
 ```text
-Video or webcam → MediaPipe Holistic → normalized landmarks → Keras LSTM
+Video or webcam → MediaPipe Holistic → normalized landmarks → selected Keras model
     → confidence-filtered glosses → raw signs and optional English refinement
 ```
 
@@ -15,25 +15,18 @@ The frozen LSTM classified **5 of 13** held-out recordings correctly (38.46% acc
 
 The validation-selected BiLSTM reached **56/59 correct (94.92% accuracy, 0.9423 macro F1)** on 11 held-out ASL Citizen signers across five signs. On the same test clips, nearest centroid reached 37.29% and the frozen original model reached 15.25% when restricted to the five benchmark labels. The original `model.keras` still serves the 14-class demo. No new 14-class accuracy estimate is available. The [follow-up report](docs/signer_disjoint_experiment.md) explains the data and remaining errors.
 
-Videos, participant identifiers, landmark arrays, and experiment weights are stored only under the ignored `data/research/` directory. Git contains aggregate [metrics and figures](results/citizen).
+Videos, participant identifiers, landmark arrays, and five-class experiment weights stay in the ignored `data/research/` directory. The branch contains the original 14-class checkpoint and aggregate [five-class results](results/citizen). Each teammate can review the dataset terms and generate the five-class checkpoint locally with the steps below.
 
 ```bash
 python citizen_subset.py fetch
 python research_data.py
-python research_experiment.py tune
-python research_experiment.py evaluate
+python research_experiment.py tune --run data/research/citizen_run
+python research_experiment.py evaluate --run data/research/citizen_run \
+  --report data/research/citizen_teammate_report
+python webcam.py --preset improved --check-model
 ```
 
-The download reads selected byte ranges of the publisher's ZIP. Review the [ASL Citizen research terms](https://www.microsoft.com/en-us/research/project/asl-citizen/dataset-license/) before use. The two experiment commands separate validation-based checkpoint selection from final test scoring. Use new run and report paths for a new experiment.
-
-To try the selected five-sign checkpoint locally, pass the matching label file.
-
-```bash
-python webcam.py --model data/research/citizen_run/hand_bilstm.keras \
-  --labels research/labels_citizen.json
-```
-
-Add `--video /path/to/clip.mp4 --headless` to replay a clip through the same live input loop without a camera or preview window. For an independent test covering all 14 classes, use the [recording plan](docs/recording_plan.md).
+The download reads selected byte ranges of the publisher's ZIP. Review the [ASL Citizen research terms](https://www.microsoft.com/en-us/research/project/asl-citizen/dataset-license/) before use. The two experiment commands separate validation-based selection from test scoring. Use fresh run and report paths to reproduce an existing experiment, and pass the alternate run path to webcam with `--run-dir`. See the [reproduction guide](docs/demo_guide.md#reproduce-the-five-class-checkpoint) for checkpoint access and verification, and the [recording plan](docs/recording_plan.md) for the full-vocabulary benchmark.
 
 ### Install
 
@@ -66,16 +59,24 @@ Evaluation writes aggregate and per-class metrics, a confusion matrix, scores fo
 ### Run the model
 
 ```bash
-python webcam.py --model model.keras
+python webcam.py --preset original --check-model
+python webcam.py --preset improved --check-model
+python webcam.py --check-camera
+python webcam.py --preset original
+python webcam.py --preset improved
 python predict.py --landmarks data/recording_split/test_X.npy
 python predict.py --video /path/to/isolated-sign.avi
 ```
+
+The model checks print the input shape and ordered labels without opening a camera. The improved preset loads the validation-selected checkpoint and verifies the run hashes and label order. The original `--model model.keras` command also works. See the [macOS setup and live demo](docs/demo_guide.md#run-the-live-demo) for camera permissions. Add `--video /path/to/clip.mp4 --headless` to a preset command to use the same recognition loop with a local recording.
 
 Position the upper body and hands in frame. Pause with hands lowered between signs to rearm repeat recognition. The webcam shows the current sign, confidence, and recent sequence. Press `c` to clear, `q` to quit, and `r` to save a landmark sample locally if the buffer is full. A threshold of 0.65 is an uncalibrated demonstration setting. The model recognizes isolated clips and a small vocabulary. Its webcam window does not solve sign segmentation, unrestricted fingerspelling, or continuous ASL translation.
 
 ### English refinement
 
 The webcam can receive `--refiner module:function`. The function takes a copy of the accepted gloss list and returns a nonempty English string. Raw glosses remain available alongside the refined text. If no refiner is installed, the webcam displays the raw gloss list. No Colton implementation was present in the fetched branches, so the actual rule-based/T5 integration and meaning-preservation evaluation remain pending.
+
+See the [integration steps](docs/demo_guide.md#connect-coltons-english-refiner) and the [contribution slides and figures](docs/demo_guide.md#slides-for-bahars-contribution).
 
 ### Troubleshooting
 

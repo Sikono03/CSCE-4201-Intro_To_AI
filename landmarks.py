@@ -64,6 +64,12 @@ def resample(seq, target_len=SEQ_LEN):
     return seq[idx]
 
 
+def process_frame(frame, holistic):
+    """Use the same color conversion, ordering, and normalization in both paths."""
+    results = holistic.process(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))
+    return results, normalize(results_to_raw(results))
+
+
 def extract_video(path, holistic, seq_len=SEQ_LEN):
     """Video file -> (seq_len, 225) array, or None if no frames."""
     cap = cv2.VideoCapture(str(path))
@@ -72,8 +78,7 @@ def extract_video(path, holistic, seq_len=SEQ_LEN):
         ok, frame = cap.read()
         if not ok:
             break
-        res = holistic.process(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))
-        vec = normalize(results_to_raw(res))
+        _, vec = process_frame(frame, holistic)
         if vec.shape != (FEATURES,):
             vec = np.zeros(FEATURES, dtype=np.float32)
         frames.append(vec)

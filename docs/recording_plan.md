@@ -2,6 +2,22 @@
 
 The ASL Citizen experiment covers five words. Collect a separate cohort to measure the full vocabulary, especially the nine letter handshapes with no suitable external test cohort.
 
+## Full-vocabulary decision for submission
+
+Keep the original 14-class LSTM available for the demo and report the BiLSTM result on its five validated classes. No reviewed dataset supplies verified independent recordings for all 14 target classes within the current submission work.
+
+| Source | Coverage and independence check |
+|---|---|
+| ASL Citizen | The published signer-disjoint partitions support the five words. The annotation catalog has no exact entries for standalone A–I. |
+| WLASL | The v0.3 catalog has 13 exact gloss matches and lacks C. A full benchmark would still require an independent source for C and verification of downloaded clips and signer IDs. |
+| SignAlphaSet v3 | All 28 course clips matched the source archive byte for byte. The remaining 100 distinct additional target-class files lack the signer and source-recording provenance needed for independent splits. |
+| MS-ASL | The downloaded class and synonym annotations include `hello`, `no`, `sorry`, `yes`, and `thanks` with synonym `thank you`. They lack a C entry. The gloss `i` does not establish isolated letter-I coverage. |
+| Boston University ASLLVD | The catalog describes one to six signers per gloss with multiple synchronized views. Full target coverage and sufficient signers per split remain unverified. Any views from one take must stay together. |
+
+Sources for the added checks are the [MS-ASL annotation release](https://www.microsoft.com/en-us/download/details.aspx?id=100121), [Microsoft MS-ASL class and synonym catalog](https://microsoft.github.io/data-for-society/dataset?d=MS-ASL-American-Sign-Language-Dataset), and [BU ASLLVD overview and access terms](https://www.bu.edu/asllrp/av/dai-asllvd.html). Earlier checks are in the [five-class technical report](signer_disjoint_experiment.md#scope-and-data-sources).
+
+The local training workflow is already in place. The remaining work is collecting or verifying signer-independent recordings for every target class and protecting a fresh final test group. If that cohort is unavailable before submission, present the existing two experiments and use the schedule below for the follow-up.
+
 ## Schedule and capture
 
 1. Recruit 12 consenting adult ASL signers and ask a fluent ASL reviewer to confirm the prompts and acceptable sign variants. Assign seven signers to training, two to validation, and three to a final test before recording. An organizer should keep the final videos and labels private while the model is being developed.
