@@ -10,7 +10,9 @@ from dataset import load_labels
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_RUN = ROOT / "data/research/citizen_run"
-PRESETS = ("original", "improved")
+VOCABULARY_RUN = ROOT / "data/research/vocabulary_run"
+PRESETS = ("original", "improved", "alphabet", "vocabulary", "expanded")
+MODE_PRESETS = {"alphabet": "alphabet", "vocabulary": "vocabulary", "sentence": "vocabulary"}
 
 
 @dataclass(frozen=True)
@@ -18,6 +20,8 @@ class DemoModel:
     title: str
     checkpoint: Path
     labels: Path
+    threshold: float | None = None
+    agreement: int | None = None
 
 
 def sha256(path):
@@ -26,12 +30,14 @@ def sha256(path):
 
 
 def resolve_preset(preset, run_dir=None):
-    if preset == "original":
-        return DemoModel("Original LSTM (14 classes)", ROOT / "model.keras", ROOT / "data/labels.json")
-    if preset != "improved":
+    if preset in {"original", "alphabet"}:
+        title = "Original LSTM (14 classes)" if preset == "original" else "Original LSTM (letters A-I)"
+        return DemoModel(title, ROOT / "model.keras", ROOT / "data/labels.json")
+    if preset not in {"improved", "vocabulary", "expanded"}:
         raise ValueError(f"Unknown webcam preset {preset!r}")
 
-    run_dir = Path(run_dir) if run_dir is not None else DEFAULT_RUN
+    expanded = preset != "improved"
+    run_dir = Path(run_dir) if run_dir is not None else VOCABULARY_RUN if expanded else DEFAULT_RUN
     selection_file = run_dir / "selection.json"
     if not selection_file.is_file():
         raise FileNotFoundError(f"Missing {selection_file}. Reproduce the local run using docs/demo_guide.md.")
@@ -40,12 +46,21 @@ def resolve_preset(preset, run_dir=None):
     if not isinstance(winner, str) or not winner.isascii() or not winner.isidentifier():
         raise ValueError("The run selection has an invalid checkpoint name")
     checkpoint = run_dir / f"{winner}.keras"
-    labels = ROOT / "research/labels_citizen.json"
+    labels = ROOT / ("research/labels_vocabulary.json" if expanded else "research/labels_citizen.json")
     for path, key in ((checkpoint, "model_sha256"), (labels, "labels_sha256")):
         if sha256(path) != selection.get(key):
             raise ValueError(f"{path.name} does not match the run selection's SHA-256")
     sidecar = checkpoint.with_suffix(".labels.json")
-    if load_labels(sidecar) != load_labels(labels):
-        raise ValueError("The checkpoint label order differs from the five-class preset")
+    label_names = load_labels(labels)
+    if load_labels(sidecar) != label_names:
+        raise ValueError("The checkpoint label order differs from the preset")
     architecture = "BiLSTM" if winner.startswith("hand_bilstm") else "LSTM"
-    return DemoModel(f"ASL Citizen {architecture} (5 classes)", checkpoint, labels)
+    title = f"ASL Citizen {architecture} ({len(label_names)} classes)"
+    operating_point = run_dir / "operating_point.json"
+    if expanded and operating_point.is_file():
+        operating = json.loads(operating_point.read_text(encoding="utf-8"))
+        if operating.get("model_sha256") != selection["model_sha256"]:
+            raise ValueError("The operating point does not match the selected checkpoint")
+        settings = operating["winner"]["settings"]
+        return DemoModel(title, checkpoint, labels, settings["threshold"], settings["agreement"])
+    return DemoModel(title, checkpoint, labels)
