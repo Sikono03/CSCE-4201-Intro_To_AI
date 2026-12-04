@@ -2,7 +2,20 @@
 
 ## AI-Based Sign Language Recognition
 
-The prototype recognizes isolated ASL signs with MediaPipe and two selectable Keras models. The original LSTM covers 14 signs. The ASL Citizen BiLSTM covers HELLO, NO, SORRY, THANKYOU, and YES. Sikono Williams Shonibare prepared the clips and landmark extractor. Bahar Ozer developed the LSTM, evaluation, and recognition integration. Colton Moore is responsible for English text refinement.
+### Paused alphabet, word, and sentence modes
+
+```bash
+python webcam.py --check-camera
+python webcam.py --preset alphabet
+python webcam.py --preset vocabulary
+python webcam.py --preset expanded --mode sentence
+```
+
+Alphabet mode uses the original model's A–I outputs. Vocabulary and sentence mode use a separate 17-class word model. In sentence mode, lower your hands out of view between signs, then press Enter to finalize. The screen keeps the accepted glosses alongside the output of the local English grammar. Use `--manual-confirm` to confirm stable tokens with F and `--raw` for glosses alone. The local model files can be reproduced from the publisher's data. [Expanded experiment and class coverage](docs/expanded_recognition.md) · [Expanded webcam walkthrough](docs/demo_guide.md#expanded-recognition-modes).
+
+The expanded LSTM reached **83.17%** isolated-sign accuracy and **0.8325** macro F1 on 208 usable clips from 11 held-out signers. The pause-and-accept workflow produced **15/97** exact sequences on joined held-out clips. Its local validation video rehearsal recognized `YOU HUNGRY` and rendered “You are hungry.” [Benchmark protocols and results](docs/expanded_recognition.md#held-out-sequence-and-english-results).
+
+The project retains two earlier experiments alongside the 17-class vocabulary model. The original LSTM covers 14 signs. The frozen five-class BiLSTM covers HELLO, NO, SORRY, THANKYOU, and YES. Sikono Williams Shonibare prepared the clips and landmark extractor. Bahar Ozer developed the recurrent models, evaluation, and recognition integration. Colton Moore is responsible for the team's English text refiner.
 
 ```text
 Video or webcam → MediaPipe Holistic → normalized landmarks → selected Keras model

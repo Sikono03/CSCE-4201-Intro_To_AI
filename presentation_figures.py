@@ -1,5 +1,6 @@
 """Export editable vector artwork and high-resolution figures for the talk."""
 
+import argparse
 import json
 from pathlib import Path
 
@@ -16,8 +17,7 @@ PALE = "#e8f4f0"
 LINE = "#a9bbc2"
 
 
-def export(fig, name):
-    output = ROOT / "results/presentation"
+def export(fig, name, output=ROOT / "results/presentation"):
     output.mkdir(parents=True, exist_ok=True)
     svg = output / f"{name}.svg"
     fig.savefig(svg, metadata={"Date": None})
@@ -143,9 +143,65 @@ def training_curves():
     export(fig, "bilstm_learning_curves")
 
 
+def expanded_pipeline():
+    fig, ax = canvas(height=4.25)
+    ax.text(0, 4.02, "From a paused sign to English", fontsize=23, color=INK, fontweight="bold")
+    ax.text(0, 3.64, "The recognizer accepts one token per hand-visible segment.", fontsize=12, color=INK)
+    stages = (
+        (0.0, 2.10, "MediaPipe", "Pose and both hands"),
+        (2.42, 2.10, "Segment", "Collect landmarks\nClose on a pause"),
+        (4.85, 2.10, "Classify", "Check confidence\nand agreement"),
+        (7.28, 2.10, "Edit tokens", "Keep the raw order\nand intentional repeats"),
+        (9.70, 2.26, "Refine", "Local English grammar\nor teammate refiner"),
+    )
+    for index, (x, width, name, detail) in enumerate(stages):
+        box(ax, x, 1.4, width, 1.23, name, detail, emphasis=index == 2)
+        if index < len(stages) - 1:
+            arrow(ax, (x + width, 2.01), (stages[index + 1][0], 2.01))
+    ax.text(0, 0.52, "Alphabet mode edits spelling. Sentence mode refines the accepted words on Enter.",
+            fontsize=11, color=INK)
+    export(fig, "paused_sentence_pipeline", ROOT / "results/vocabulary")
+
+
+def expanded_comparison():
+    root = ROOT / "results/vocabulary"
+    metrics = json.loads((root / "metrics.json").read_text())
+    rows = [("Validation-selected model", metrics["selected"], ACCENT),
+            ("Nearest centroid", metrics["nearest_centroid"], "#587282")]
+    fig, ax = plt.subplots(figsize=(9, 3.4))
+    fig.subplots_adjust(left=0.35, right=0.95, bottom=0.18, top=0.62)
+    count = rows[0][1]["samples"]
+    fig.text(0.03, 0.89, "Expanded vocabulary on the same held-out clips", fontsize=18, color=INK, weight="bold")
+    fig.text(0.03, 0.76, f"17 ASL Citizen classes, {count} usable recordings", fontsize=11, color=INK)
+    ax.barh(range(len(rows)), [100 * row["accuracy"] for _, row, _ in rows], height=0.5,
+            color=[color for _, _, color in rows])
+    ax.invert_yaxis()
+    ax.set(xlim=(0, 100), yticks=range(len(rows)), yticklabels=[name for name, _, _ in rows],
+           xticks=range(0, 101, 20), xticklabels=[f"{tick}%" for tick in range(0, 101, 20)])
+    for index, (_, row, _) in enumerate(rows):
+        value = 100 * row["accuracy"]
+        inside = value > 76
+        ax.text(value - 2 if inside else value + 2, index,
+                f"{value:.1f}% ({row['correct']}/{row['samples']})", va="center",
+                ha="right" if inside else "left", color="white" if inside else INK, weight="bold")
+    for spine in ax.spines.values():
+        spine.set_visible(False)
+    ax.tick_params(length=0, colors=INK)
+    ax.set_axisbelow(True)
+    ax.grid(axis="x", alpha=0.2)
+    export(fig, "vocabulary_accuracy", root)
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--expanded", action="store_true", help="export only the expanded sentence figures")
+    args = parser.parse_args()
     plt.rcParams.update({"svg.fonttype": "none", "svg.hashsalt": "csce4201", "font.family": "DejaVu Sans"})
-    live_pipeline()
-    bilstm_architecture()
-    accuracy_chart()
-    training_curves()
+    if args.expanded:
+        expanded_pipeline()
+        expanded_comparison()
+    else:
+        live_pipeline()
+        bilstm_architecture()
+        accuracy_chart()
+        training_curves()

@@ -52,6 +52,8 @@ Figures and data are in [results/citizen/](../results/citizen), including the [c
 
 ## Webcam and next steps
 
+The [expanded report](expanded_recognition.md) documents a separate 17-class experiment and the new webcam modes. The five-class scores on this page apply to the frozen five-sign model.
+
 The improved webcam preset validates the selected checkpoint and ordered label map, then uses the same MediaPipe normalization as offline extraction. The selected model accepted HELLO when a 54-frame validation clip was played through the webcam loop. The original preset accepted HELLO on a course clip. The development process could not read a physical camera frame, so use the [macOS camera check](demo_guide.md#run-the-live-demo) for the on-device rehearsal. The raw-gloss and optional refiner output contract was tested with a callable that received the accepted HELLO gloss and returned English. Colton's actual refiner still requires an end-to-end project test.
 
 The [reproduction guide](demo_guide.md#reproduce-the-five-class-checkpoint) gives teammates a way to build and verify the local checkpoint. A rerun from the prepared landmarks on the same M2 selected the same epoch and produced byte-identical aggregate metrics and training history. The [contribution figures](demo_guide.md#slides-for-bahars-contribution) use the frozen reports.

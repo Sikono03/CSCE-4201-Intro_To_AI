@@ -1,5 +1,33 @@
 # Video Demo Guide and Speaking Notes
 
+## Expanded recognition modes
+
+Open Terminal on the Mac, change to the checkout, and run `source .venv/bin/activate`. Run `python webcam.py --check-camera`. Both Bahar's Terminal and the latest development check returned a 1920 × 1080 frame. The [camera setup below](#run-the-live-demo) applies to other machines.
+
+| Start command | Model and controls |
+|---|---|
+| `python webcam.py --preset alphabet` | The original model provides letters A–I. Pause with hands out of view between letters, including repeated letters. Space adds a word boundary. Enter finalizes the spelling. |
+| `python webcam.py --preset vocabulary` | The local 17-class model scores isolated words. The status line shows the top prediction and confidence. |
+| `python webcam.py --preset expanded --mode sentence` | The 17-class model fills the raw sentence buffer. Enter runs the local English grammar. |
+| `python webcam.py --preset improved --mode vocabulary` | The existing five-class checkpoint provides HELLO, NO, SORRY, THANKYOU, and YES in the word interface. |
+
+Use A, W, or S to change mode. Backspace removes the latest accepted token, R or C clears the active draft, and Q quits. Use F to manually confirm a stable candidate. You can also use Space to confirm in vocabulary or sentence mode. Use `--manual-confirm` to make confirmation mandatory. Watch for the recognized token to appear in the transcript before performing the next sign. For a low-confidence result, clear your hands from the frame and try the sign again.
+
+In Sentence Mode, try YOU, then HUNGRY, with hands out of view during the pause. Press Enter after both glosses appear to see “You are hungry.” For the harder rehearsal, perform ME, WANT1, and WATER. The recognizer must accept all three for the local grammar to produce “I want water.” Use `--manual-confirm` if you prefer to approve each stable candidate. The screen reports `ME (I/ME)` as a word candidate. In alphabet mode `I` is the letter. Review the sign choice and rendition with a fluent signer before recording the presentation.
+
+To use Colton's component once available, add `--refiner colton_module:refine`. Sentence mode passes a copy of the accepted gloss list, adapting an initial ME to I and WANT1 to WANT for the English interface. Raw labels stay visible for correction. The local grammar handles a limited set of clauses and leaves the raw display available for unsupported syntax. Use `--raw` to skip English refinement.
+
+For a prerecorded exercise, add `--video /path/to/consented-paused-signs.mp4 --headless`. If you have downloaded the validation clips for local research use, the following builds an explicitly joined rehearsal with neutral frames between the authentic isolated recordings. Keep the resulting video local.
+
+```bash
+python vocabulary_replay.py YOU HUNGRY --out data/research/rehearsal_you_hungry.mp4
+python webcam.py --preset expanded --video data/research/rehearsal_you_hungry.mp4 --headless
+```
+
+The verified rehearsal accepted `YOU HUNGRY` and emitted “You are hungry.” If the replay file already exists, run the second command directly.
+
+For startup checks, use `python webcam.py --preset expanded --check-model` or `python webcam.py --preset alphabet --check-model`. See the [expanded results and presentation outline](expanded_recognition.md).
+
 ## Run the live demo
 
 1. On macOS, open **Finder → Applications → Utilities → Terminal**. Change to your checkout and activate the Python 3.12 environment. The path below is for Bahar's Mac. On another Mac, use its checkout path and follow the [installation steps](../README.md#install).
@@ -37,7 +65,7 @@ unzip -j archive_fastzip.zip HELLO_clip2.avi -d "$demo_dir"
 python webcam.py --preset original --video "$demo_dir/HELLO_clip2.avi" --headless
 ```
 
-Both presets accepted HELLO in local replay. The improved replay used 54 frames from a validation clip. The physical camera check could not read a frame in the development session. Verify permission and rehearse on the Mac you will present from.
+Both presets accepted HELLO in local replay. The improved replay used 54 frames from a validation clip. A later development check confirmed that the Mac returns a physical camera frame. Verify access on the machine you will present from.
 
 ## Reproduce the five-class checkpoint
 

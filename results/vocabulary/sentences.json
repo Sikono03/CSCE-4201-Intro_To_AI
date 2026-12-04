@@ -1,0 +1,2361 @@
+{
+  "protocol": "Synthetic paused streams of independently recorded clips; clips can recur across prompts",
+  "operating_point": {
+    "settings": {
+      "threshold": 0.95,
+      "agreement": 2,
+      "min_frames": 6,
+      "stride": 2
+    },
+    "validation": {
+      "known": 67,
+      "known_correct": 48,
+      "known_accepted": 48,
+      "unknown": 22,
+      "unknown_rejected": 15
+    },
+    "objective": 0.6991180461329715
+  },
+  "validation_candidates": [
+    {
+      "settings": {
+        "threshold": 0.55,
+        "agreement": 1,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 33,
+        "known_accepted": 34,
+        "unknown": 22,
+        "unknown_rejected": 7
+      },
+      "objective": 0.405359565807327
+    },
+    {
+      "settings": {
+        "threshold": 0.55,
+        "agreement": 1,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 55,
+        "known_accepted": 58,
+        "unknown": 22,
+        "unknown_rejected": 4
+      },
+      "objective": 0.5013568521031208
+    },
+    {
+      "settings": {
+        "threshold": 0.55,
+        "agreement": 1,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 57,
+        "known_accepted": 60,
+        "unknown": 22,
+        "unknown_rejected": 2
+      },
+      "objective": 0.4708276797829037
+    },
+    {
+      "settings": {
+        "threshold": 0.55,
+        "agreement": 2,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 6,
+        "known_accepted": 6,
+        "unknown": 22,
+        "unknown_rejected": 18
+      },
+      "objective": 0.4538670284938942
+    },
+    {
+      "settings": {
+        "threshold": 0.55,
+        "agreement": 2,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 39,
+        "known_accepted": 41,
+        "unknown": 22,
+        "unknown_rejected": 10
+      },
+      "objective": 0.5183175033921302
+    },
+    {
+      "settings": {
+        "threshold": 0.55,
+        "agreement": 2,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 55,
+        "known_accepted": 57,
+        "unknown": 22,
+        "unknown_rejected": 7
+      },
+      "objective": 0.569538670284939
+    },
+    {
+      "settings": {
+        "threshold": 0.65,
+        "agreement": 1,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 32,
+        "known_accepted": 33,
+        "unknown": 22,
+        "unknown_rejected": 9
+      },
+      "objective": 0.4433514246947083
+    },
+    {
+      "settings": {
+        "threshold": 0.65,
+        "agreement": 1,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 55,
+        "known_accepted": 57,
+        "unknown": 22,
+        "unknown_rejected": 6
+      },
+      "objective": 0.5468113975576663
+    },
+    {
+      "settings": {
+        "threshold": 0.65,
+        "agreement": 1,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 57,
+        "known_accepted": 59,
+        "unknown": 22,
+        "unknown_rejected": 3
+      },
+      "objective": 0.4935549525101764
+    },
+    {
+      "settings": {
+        "threshold": 0.65,
+        "agreement": 2,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 6,
+        "known_accepted": 6,
+        "unknown": 22,
+        "unknown_rejected": 18
+      },
+      "objective": 0.4538670284938942
+    },
+    {
+      "settings": {
+        "threshold": 0.65,
+        "agreement": 2,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 39,
+        "known_accepted": 41,
+        "unknown": 22,
+        "unknown_rejected": 11
+      },
+      "objective": 0.541044776119403
+    },
+    {
+      "settings": {
+        "threshold": 0.65,
+        "agreement": 2,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 55,
+        "known_accepted": 57,
+        "unknown": 22,
+        "unknown_rejected": 8
+      },
+      "objective": 0.5922659430122117
+    },
+    {
+      "settings": {
+        "threshold": 0.75,
+        "agreement": 1,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 31,
+        "known_accepted": 32,
+        "unknown": 22,
+        "unknown_rejected": 10
+      },
+      "objective": 0.45861601085481685
+    },
+    {
+      "settings": {
+        "threshold": 0.75,
+        "agreement": 1,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 54,
+        "known_accepted": 55,
+        "unknown": 22,
+        "unknown_rejected": 9
+      },
+      "objective": 0.6075305291723202
+    },
+    {
+      "settings": {
+        "threshold": 0.75,
+        "agreement": 1,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 57,
+        "known_accepted": 58,
+        "unknown": 22,
+        "unknown_rejected": 5
+      },
+      "objective": 0.5390094979647219
+    },
+    {
+      "settings": {
+        "threshold": 0.75,
+        "agreement": 2,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 6,
+        "known_accepted": 6,
+        "unknown": 22,
+        "unknown_rejected": 19
+      },
+      "objective": 0.4765943012211669
+    },
+    {
+      "settings": {
+        "threshold": 0.75,
+        "agreement": 2,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 38,
+        "known_accepted": 39,
+        "unknown": 22,
+        "unknown_rejected": 13
+      },
+      "objective": 0.5790366350067843
+    },
+    {
+      "settings": {
+        "threshold": 0.75,
+        "agreement": 2,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 53,
+        "known_accepted": 54,
+        "unknown": 22,
+        "unknown_rejected": 10
+      },
+      "objective": 0.6227951153324287
+    },
+    {
+      "settings": {
+        "threshold": 0.85,
+        "agreement": 1,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 31,
+        "known_accepted": 32,
+        "unknown": 22,
+        "unknown_rejected": 11
+      },
+      "objective": 0.48134328358208955
+    },
+    {
+      "settings": {
+        "threshold": 0.85,
+        "agreement": 1,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 53,
+        "known_accepted": 54,
+        "unknown": 22,
+        "unknown_rejected": 10
+      },
+      "objective": 0.6227951153324287
+    },
+    {
+      "settings": {
+        "threshold": 0.85,
+        "agreement": 1,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 55,
+        "known_accepted": 56,
+        "unknown": 22,
+        "unknown_rejected": 7
+      },
+      "objective": 0.569538670284939
+    },
+    {
+      "settings": {
+        "threshold": 0.85,
+        "agreement": 2,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 5,
+        "known_accepted": 5,
+        "unknown": 22,
+        "unknown_rejected": 19
+      },
+      "objective": 0.4691316146540027
+    },
+    {
+      "settings": {
+        "threshold": 0.85,
+        "agreement": 2,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 36,
+        "known_accepted": 37,
+        "unknown": 22,
+        "unknown_rejected": 14
+      },
+      "objective": 0.5868385345997287
+    },
+    {
+      "settings": {
+        "threshold": 0.85,
+        "agreement": 2,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 52,
+        "known_accepted": 53,
+        "unknown": 22,
+        "unknown_rejected": 12
+      },
+      "objective": 0.66078697421981
+    },
+    {
+      "settings": {
+        "threshold": 0.95,
+        "agreement": 1,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 29,
+        "known_accepted": 29,
+        "unknown": 22,
+        "unknown_rejected": 15
+      },
+      "objective": 0.5573270013568521
+    },
+    {
+      "settings": {
+        "threshold": 0.95,
+        "agreement": 1,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 50,
+        "known_accepted": 50,
+        "unknown": 22,
+        "unknown_rejected": 14
+      },
+      "objective": 0.6913161465400272
+    },
+    {
+      "settings": {
+        "threshold": 0.95,
+        "agreement": 1,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 52,
+        "known_accepted": 52,
+        "unknown": 22,
+        "unknown_rejected": 12
+      },
+      "objective": 0.66078697421981
+    },
+    {
+      "settings": {
+        "threshold": 0.95,
+        "agreement": 2,
+        "min_frames": 12,
+        "stride": 5
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 5,
+        "known_accepted": 5,
+        "unknown": 22,
+        "unknown_rejected": 20
+      },
+      "objective": 0.4918588873812754
+    },
+    {
+      "settings": {
+        "threshold": 0.95,
+        "agreement": 2,
+        "min_frames": 8,
+        "stride": 3
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 32,
+        "known_accepted": 32,
+        "unknown": 22,
+        "unknown_rejected": 16
+      },
+      "objective": 0.6024423337856174
+    },
+    {
+      "settings": {
+        "threshold": 0.95,
+        "agreement": 2,
+        "min_frames": 6,
+        "stride": 2
+      },
+      "validation": {
+        "known": 67,
+        "known_correct": 48,
+        "known_accepted": 48,
+        "unknown": 22,
+        "unknown_rejected": 15
+      },
+      "objective": 0.6991180461329715
+    }
+  ],
+  "isolated_segment_test": {
+    "known": 208,
+    "known_correct": 109,
+    "known_accepted": 117,
+    "unknown": 30,
+    "unknown_rejected": 17
+  },
+  "sequence_test": {
+    "streams": 97,
+    "reference_tokens": 260,
+    "exact_matches": 15,
+    "word_error_rate": 0.5,
+    "word_accuracy": 0.5,
+    "edits": {
+      "substitutions": 12,
+      "deletions": 118,
+      "insertions": 0
+    }
+  },
+  "english_target_matches": 15,
+  "english_outputs": 22,
+  "prompts": [
+    {
+      "target": "I want water.",
+      "reference": [
+        "ME",
+        "WANT1",
+        "WATER"
+      ],
+      "english_target": "I want water.",
+      "missing_labels": [],
+      "attempts": [
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "LOVE",
+            "WANT1"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 565.9886249923147
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "english": "I want water.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 500.5907079903409
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "english": "I want water.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 577.6619579992257
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "english": "I want water.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 586.1975830048323
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "WANT1",
+            "WATER"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 539.3411669647321
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "WANT1",
+            "WATER"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 368.14558296464384
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "WANT1",
+            "WATER"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 520.3579170047306
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "WANT1",
+            "WATER"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 477.5649589719251
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "WANT1"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 372.7265839697793
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "ME",
+            "WANT1"
+          ],
+          "english": "I want.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 542.6472499966621
+        },
+        {
+          "reference": [
+            "ME",
+            "WANT1",
+            "WATER"
+          ],
+          "actual": [
+            "WANT1",
+            "WATER"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 299.7617920045741
+        }
+      ]
+    },
+    {
+      "target": "I need help.",
+      "reference": [
+        "ME",
+        "NEED",
+        "HELP"
+      ],
+      "english_target": "I need help.",
+      "missing_labels": [],
+      "attempts": [
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "LOVE"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 576.4759160229005
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "ME",
+            "NEED"
+          ],
+          "english": "I need.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 679.593125008978
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "english": "I need help.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 702.6475419988856
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "ME",
+            "HELP"
+          ],
+          "english": "I help.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 515.3324580169283
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "NEED"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 472.2250420018099
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "NEED",
+            "HELP"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 390.9354999777861
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "HELP"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 806.795249984134
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "HELP"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 605.4134169826284
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 3,
+            "insertions": 0
+          },
+          "compute_ms": 185.72079204022884
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "english": "I need help.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 514.5863749785349
+        },
+        {
+          "reference": [
+            "ME",
+            "NEED",
+            "HELP"
+          ],
+          "actual": [
+            "NEED",
+            "HELP"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 437.65970796812326
+        }
+      ]
+    },
+    {
+      "target": "I love you.",
+      "reference": [
+        "ME",
+        "LOVE",
+        "YOU"
+      ],
+      "english_target": "I love you.",
+      "missing_labels": [],
+      "attempts": [
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [
+            "LOVE"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 613.673166022636
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [
+            "ME",
+            "YOU"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 496.98595801601186
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "english": "I love you.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 477.02674998436123
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [
+            "ME",
+            "YOU"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 453.65558296907693
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [
+            "LOVE",
+            "NOT"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 527.0717500243336
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [
+            "YOU"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 214.60062498226762
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [
+            "LOVE",
+            "YOU"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 564.9458749685436
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [
+            "LOVE"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 432.8978750272654
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 3,
+            "insertions": 0
+          },
+          "compute_ms": 145.63408301910385
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [
+            "ME",
+            "LOVE",
+            "WATER"
+          ],
+          "english": "I love water.",
+          "edits": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 524.926207959652
+        },
+        {
+          "reference": [
+            "ME",
+            "LOVE",
+            "YOU"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 3,
+            "insertions": 0
+          },
+          "compute_ms": 374.71158301923424
+        }
+      ]
+    },
+    {
+      "target": "I am hungry.",
+      "reference": [
+        "ME",
+        "HUNGRY"
+      ],
+      "english_target": "I am hungry.",
+      "missing_labels": [],
+      "attempts": [
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [
+            "LOVE",
+            "HUNGRY"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 266.94445800967515
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 170.22441601147875
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 250.43458299478516
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [
+            "ME",
+            "HUNGRY"
+          ],
+          "english": "I am hungry.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 285.3674999787472
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [
+            "HUNGRY"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 318.5657080030069
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 68.38224997045472
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [
+            "HUNGRY"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 393.1164579698816
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 357.875875022728
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 146.82691695634276
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 443.8502499833703
+        },
+        {
+          "reference": [
+            "ME",
+            "HUNGRY"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 214.05266702640802
+        }
+      ]
+    },
+    {
+      "target": "I am thirsty.",
+      "reference": [
+        "ME",
+        "THIRSTY"
+      ],
+      "english_target": "I am thirsty.",
+      "missing_labels": [],
+      "attempts": [
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 215.859875024762
+        },
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 145.4970829654485
+        },
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [
+            "ME",
+            "THIRSTY"
+          ],
+          "english": "I am thirsty.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 292.9829159984365
+        },
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 429.001749958843
+        },
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 0.31462498009204865
+        },
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [
+            "HUNGRY"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 596.4064589934424
+        },
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [
+            "THIRSTY"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 476.52983298758045
+        },
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 103.22804102906957
+        },
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 440.7947500003502
+        },
+        {
+          "reference": [
+            "ME",
+            "THIRSTY"
+          ],
+          "actual": [
+            "LOVE"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 146.86679205624387
+        }
+      ]
+    },
+    {
+      "target": "I like food.",
+      "reference": [
+        "ME",
+        "LIKE",
+        "FOOD"
+      ],
+      "english_target": "I like food.",
+      "missing_labels": [
+        "FOOD"
+      ],
+      "attempts": []
+    },
+    {
+      "target": "I am going home.",
+      "reference": [
+        "ME",
+        "GO",
+        "HOME"
+      ],
+      "english_target": "I go home.",
+      "missing_labels": [],
+      "attempts": [
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "LOVE",
+            "GO",
+            "HOME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 771.4759160298854
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "english": "I go home.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 480.07250000955537
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 640.1507079717703
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "english": "I go home.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 466.0015419940464
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "GO",
+            "HOME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 530.2880830131471
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "GO",
+            "HOME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 412.12275001453236
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "GO"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 522.5902500096709
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "HOME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 390.3348330059089
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "GO",
+            "HOME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 246.12124997656792
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [
+            "ME",
+            "HOME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 480.0544580211863
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "HOME"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 3,
+            "insertions": 0
+          },
+          "compute_ms": 347.46137500042096
+        }
+      ]
+    },
+    {
+      "target": "I am going to school.",
+      "reference": [
+        "ME",
+        "GO",
+        "SCHOOL"
+      ],
+      "english_target": "I go to school.",
+      "missing_labels": [],
+      "attempts": [
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [
+            "LOVE",
+            "GO",
+            "SCHOOL"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 549.3753750342876
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [
+            "ME",
+            "GO"
+          ],
+          "english": "I go.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 478.0475830193609
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [
+            "ME",
+            "SCHOOL"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 626.724666042719
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "english": "I go to school.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 454.6175000141375
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [
+            "GO"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 555.7600840111263
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [
+            "GO",
+            "SCHOOL"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 320.65862498711795
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [
+            "GO",
+            "SCHOOL"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 397.1962499781512
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 3,
+            "insertions": 0
+          },
+          "compute_ms": 397.73562498157844
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [
+            "GO"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 92.56691701011732
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 571.9192089745775
+        },
+        {
+          "reference": [
+            "ME",
+            "GO",
+            "SCHOOL"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 3,
+            "insertions": 0
+          },
+          "compute_ms": 263.25854199239984
+        }
+      ]
+    },
+    {
+      "target": "Please help me.",
+      "reference": [
+        "PLEASE",
+        "HELP",
+        "ME"
+      ],
+      "english_target": "Please help me.",
+      "missing_labels": [],
+      "attempts": [
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "PLEASE",
+            "LOVE"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 730.2247080369852
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 872.9087500250898
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "english": "Please help me.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 693.1245420128107
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "english": "Please help me.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 431.8432920263149
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "PLEASE"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 583.2131250062957
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "PLEASE",
+            "HELP"
+          ],
+          "english": "Please help.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 314.58350003231317
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "HUNGRY",
+            "HELP"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 524.5952080003917
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "PLEASE",
+            "HELP"
+          ],
+          "english": "Please help.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 438.39074997231364
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "PLEASE"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 328.1431659706868
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "english": "Please help me.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 478.52508298819885
+        },
+        {
+          "reference": [
+            "PLEASE",
+            "HELP",
+            "ME"
+          ],
+          "actual": [
+            "HELP"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 502.79266701545566
+        }
+      ]
+    },
+    {
+      "target": "I don't understand.",
+      "reference": [
+        "ME",
+        "NOTUNDERSTAND"
+      ],
+      "english_target": "I do not understand.",
+      "missing_labels": [],
+      "attempts": [
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [
+            "LOVE",
+            "NOTUNDERSTAND"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 472.4797920207493
+        },
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 274.2912080138922
+        },
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [
+            "ME"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 123.03470895858482
+        },
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "english": "I do not understand.",
+          "edits": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "compute_ms": 217.43624994996935
+        },
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 254.29279200034216
+        },
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 0.5505410372279584
+        },
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [
+            "NOTUNDERSTAND"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 279.8295419779606
+        },
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [
+            "NOTUNDERSTAND"
+          ],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "compute_ms": 315.2989999507554
+        },
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 32.630041998345405
+        },
+        {
+          "reference": [
+            "ME",
+            "NOTUNDERSTAND"
+          ],
+          "actual": [],
+          "english": null,
+          "edits": {
+            "substitutions": 0,
+            "deletions": 2,
+            "insertions": 0
+          },
+          "compute_ms": 0.27183297788724303
+        }
+      ]
+    },
+    {
+      "target": "Where is my home?",
+      "reference": [
+        "WHERE",
+        "MY",
+        "HOME"
+      ],
+      "english_target": "Where is my home?",
+      "missing_labels": [
+        "MY",
+        "WHERE"
+      ],
+      "attempts": []
+    },
+    {
+      "target": "I am happy.",
+      "reference": [
+        "ME",
+        "HAPPY"
+      ],
+      "english_target": "I am happy.",
+      "missing_labels": [
+        "HAPPY"
+      ],
+      "attempts": []
+    },
+    {
+      "target": "Thank you for your help.",
+      "reference": [
+        "THANKYOU",
+        "YOUR",
+        "HELP"
+      ],
+      "english_target": "Thank you for your help.",
+      "missing_labels": [
+        "THANKYOU",
+        "YOUR"
+      ],
+      "attempts": []
+    },
+    {
+      "target": "Hello, how are you?",
+      "reference": [
+        "HELLO",
+        "HOW",
+        "YOU"
+      ],
+      "english_target": "Hello, how are you?",
+      "missing_labels": [
+        "HELLO",
+        "HOW"
+      ],
+      "attempts": []
+    },
+    {
+      "target": "I need food.",
+      "reference": [
+        "ME",
+        "NEED",
+        "FOOD"
+      ],
+      "english_target": "I need food.",
+      "missing_labels": [
+        "FOOD"
+      ],
+      "attempts": []
+    }
+  ],
+  "model_bytes": 353878,
+  "cpu_model_ms": {
+    "median": 32.82977099297568,
+    "p95": 37.46710831183009
+  },
+  "paused_stream_compute_ms_median": 438.39074997231364
+}

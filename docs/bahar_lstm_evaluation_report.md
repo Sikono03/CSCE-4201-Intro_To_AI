@@ -1,6 +1,6 @@
 # LSTM Sign Recognition, Evaluation, and Integration
 
-This document preserves the original 14-class experiment. The [signer-disjoint follow-up](signer_disjoint_experiment.md) reports the independently evaluated five-sign model, the SignAlphaSet provenance audit, and the remaining full-vocabulary data gap.
+This document preserves the original 14-class experiment. The [signer-disjoint follow-up](signer_disjoint_experiment.md) covers the five-sign model and the SignAlphaSet provenance audit. The [expanded report](expanded_recognition.md) covers the separate 17-class vocabulary model, paused sentence modes, and independent sequence evaluation.
 
 ## Introduction and individual contribution
 
