@@ -192,12 +192,59 @@ def expanded_comparison():
     export(fig, "vocabulary_accuracy", root)
 
 
+def unified_figures():
+    root = ROOT / "results/unified"
+    fig, ax = canvas(height=4.2)
+    ax.text(0, 3.95, "Automatic routing in the desktop application", fontsize=22, color=INK, fontweight="bold")
+    for x, width, title, detail, highlight in (
+        (0, 2.15, "Camera worker", "MediaPipe and\nrolling landmark windows", False),
+        (2.45, 2.18, "Experts", "A–I, 17 words,\nand five word signs", False),
+        (4.94, 2.20, "Routing", "Hand movement, scores,\nand disagreement", True),
+        (7.45, 2.08, "Acceptance", "Stable predictions,\npauses or confirmation", False),
+        (9.84, 2.16, "Transcript", "Letters, words,\nand English refinement", False),
+    ):
+        box(ax, x, 1.4, width, 1.25, title, detail, emphasis=highlight)
+    for start, end in ((2.15, 2.45), (4.63, 4.94), (7.14, 7.45), (9.53, 9.84)):
+        arrow(ax, (start, 2.025), (end, 2.025))
+    ax.text(0, .55, "The Qt main thread draws the latest preview and receives accepted tokens in order.",
+            fontsize=11, color=INK)
+    export(fig, "routing_pipeline", root)
+
+    benchmark = json.loads((root / "benchmark.json").read_text())
+    names = [("Hybrid experts", "hybrid", ACCENT), ("Joint neural model", "joint", "#587282")]
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4), layout="constrained")
+    fig.suptitle("Two architectures on the same new signers", weight="bold", color=INK, fontsize=20)
+    titles = ("Correct annotated signs", "Uncut token errors")
+    for column, axis in enumerate(axes):
+        for i, (name, key, color) in enumerate(names):
+            report = benchmark["architectures"][key]["test"]
+            segments = report["annotated_segments"]
+            if column == 0:
+                count, denominator = segments["supported_correct"], segments["supported_segments"]
+            else:
+                count, denominator = sum(report["uncut"]["edits"].values()), report["uncut"]["reference_tokens"]
+            axis.barh(i, count, color=color, height=0.52)
+            axis.text(count + 1, i, f"{count}/{denominator}", va="center", color=INK, weight="bold")
+        axis.set(xlim=(0, 62), yticks=range(len(names)), yticklabels=[row[0] for row in names],
+                 title=titles[column], xlabel="Tokens")
+        axis.invert_yaxis()
+        axis.set_axisbelow(True)
+        axis.grid(axis="x", alpha=.2)
+        axis.spines[["top", "right", "left"]].set_visible(False)
+        axis.tick_params(length=0, colors=INK)
+    export(fig, "heldout_comparison", root)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--expanded", action="store_true", help="export only the expanded sentence figures")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--expanded", action="store_true", help="export only the expanded sentence figures")
+    group.add_argument("--unified", action="store_true", help="export only the desktop routing figures")
     args = parser.parse_args()
     plt.rcParams.update({"svg.fonttype": "none", "svg.hashsalt": "csce4201", "font.family": "DejaVu Sans"})
-    if args.expanded:
+    if args.unified:
+        unified_figures()
+    elif args.expanded:
         expanded_pipeline()
         expanded_comparison()
     else:

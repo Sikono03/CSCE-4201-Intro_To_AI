@@ -1,0 +1,1625 @@
+{
+  "selected_before_test": "hybrid",
+  "test_clips": 24,
+  "test_source_signers": 3,
+  "protocol": "\u00c9p\u00e9e v0.4 held-out streams and paused concatenations of timed segments",
+  "revision": "9037c3f0278a900ac26eb4ba065a44d791d28f98",
+  "architectures": {
+    "hybrid": {
+      "settings": {
+        "cutoff": 0.5,
+        "window": 26,
+        "step": 6,
+        "agreement": 2,
+        "transitions": false
+      },
+      "development": {
+        "uncut": {
+          "streams": 23,
+          "reference_tokens": 46,
+          "exact_matches": 0,
+          "word_error_rate": 0.9347826086956522,
+          "word_accuracy": 0.06521739130434778,
+          "edits": {
+            "substitutions": 2,
+            "deletions": 41,
+            "insertions": 0
+          }
+        },
+        "paused": {
+          "streams": 23,
+          "reference_tokens": 46,
+          "exact_matches": 0,
+          "word_error_rate": 0.9565217391304348,
+          "word_accuracy": 0.04347826086956519,
+          "edits": {
+            "substitutions": 3,
+            "deletions": 41,
+            "insertions": 0
+          }
+        }
+      },
+      "test": {
+        "uncut": {
+          "streams": 24,
+          "reference_tokens": 57,
+          "exact_matches": 0,
+          "word_error_rate": 0.9122807017543859,
+          "word_accuracy": 0.08771929824561409,
+          "edits": {
+            "substitutions": 6,
+            "deletions": 46,
+            "insertions": 0
+          },
+          "attempts": [
+            {
+              "reference": [
+                "YOU",
+                "NEED",
+                "HELP"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "LIKE"
+              ],
+              "actual": [
+                "GO"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "PLEASE",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "LOVE"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "GO"
+              ],
+              "actual": [
+                "GO"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "THANKYOU",
+                "HELP"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "NEED"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "HELP",
+                "YOU",
+                "NEED"
+              ],
+              "actual": [
+                "NEED"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "PLEASE",
+                "ME"
+              ],
+              "actual": [
+                "WATER"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "YOU",
+                "GO"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "SORRY",
+                "ME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "NEED",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [
+                "ME"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "ME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "NEED",
+                "ME"
+              ],
+              "actual": [
+                "ME"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "NEED",
+                "SORRY"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "HUNGRY",
+                "THIRSTY"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "HELLO",
+                "THANKYOU"
+              ],
+              "actual": [
+                "HOME"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [
+                "HELP"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "HOME"
+              ],
+              "actual": [
+                "WANT1"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "PLEASE"
+              ],
+              "actual": [
+                "HELP"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "WATER",
+                "THIRSTY"
+              ],
+              "actual": [
+                "WATER"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "ME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            }
+          ]
+        },
+        "paused": {
+          "streams": 24,
+          "reference_tokens": 57,
+          "exact_matches": 0,
+          "word_error_rate": 0.9122807017543859,
+          "word_accuracy": 0.08771929824561409,
+          "edits": {
+            "substitutions": 11,
+            "deletions": 41,
+            "insertions": 0
+          },
+          "attempts": [
+            {
+              "reference": [
+                "YOU",
+                "NEED",
+                "HELP"
+              ],
+              "actual": [
+                "HELP",
+                "HELP"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "LIKE"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "PLEASE",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "LOVE"
+              ],
+              "actual": [
+                "GO"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "GO"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "THANKYOU",
+                "HELP"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "NEED"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "HELP",
+                "YOU",
+                "NEED"
+              ],
+              "actual": [
+                "NEED"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "PLEASE",
+                "ME"
+              ],
+              "actual": [
+                "WATER"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "YOU",
+                "GO"
+              ],
+              "actual": [
+                "HOME"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "SORRY",
+                "ME"
+              ],
+              "actual": [
+                "NEED"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "NEED",
+                "YOU"
+              ],
+              "actual": [
+                "NEED"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [
+                "ME"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "ME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "NEED",
+                "ME"
+              ],
+              "actual": [
+                "ME",
+                "ME",
+                "WATER"
+              ],
+              "edits": {
+                "substitutions": 2,
+                "deletions": 0,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "NEED",
+                "SORRY"
+              ],
+              "actual": [
+                "HOME"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "HUNGRY",
+                "THIRSTY"
+              ],
+              "actual": [
+                "YES"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "HELLO",
+                "THANKYOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "HOME"
+              ],
+              "actual": [
+                "WANT1"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "PLEASE"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "WATER",
+                "THIRSTY"
+              ],
+              "actual": [
+                "THANKYOU"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "ME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            }
+          ]
+        },
+        "annotated_segments": {
+          "supported_segments": 57,
+          "other_segments": 117,
+          "other_rejected": 107,
+          "supported_correct": 7,
+          "supported_accepted": 8,
+          "per_class": {
+            "YOU": {
+              "annotated": 13,
+              "correct": 0,
+              "accepted": 0
+            },
+            "NEED": {
+              "annotated": 6,
+              "correct": 3,
+              "accepted": 3
+            },
+            "HELP": {
+              "annotated": 3,
+              "correct": 0,
+              "accepted": 0
+            },
+            "ME": {
+              "annotated": 18,
+              "correct": 4,
+              "accepted": 5
+            },
+            "LIKE": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "PLEASE": {
+              "annotated": 3,
+              "correct": 0,
+              "accepted": 0
+            },
+            "LOVE": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "GO": {
+              "annotated": 2,
+              "correct": 0,
+              "accepted": 0
+            },
+            "THANKYOU": {
+              "annotated": 2,
+              "correct": 0,
+              "accepted": 0
+            },
+            "SORRY": {
+              "annotated": 2,
+              "correct": 0,
+              "accepted": 0
+            },
+            "HUNGRY": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "THIRSTY": {
+              "annotated": 2,
+              "correct": 0,
+              "accepted": 0
+            },
+            "HELLO": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "HOME": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "WATER": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            }
+          }
+        },
+        "inference_ms": {
+          "median": 118.51329100318253,
+          "p95": 125.325629368308,
+          "windows": 50
+        }
+      }
+    },
+    "joint": {
+      "settings": {
+        "cutoff": 0.5,
+        "window": 18,
+        "step": 6,
+        "agreement": 2,
+        "transitions": false
+      },
+      "development": {
+        "uncut": {
+          "streams": 23,
+          "reference_tokens": 46,
+          "exact_matches": 0,
+          "word_error_rate": 0.9565217391304348,
+          "word_accuracy": 0.04347826086956519,
+          "edits": {
+            "substitutions": 5,
+            "deletions": 39,
+            "insertions": 0
+          }
+        },
+        "paused": {
+          "streams": 23,
+          "reference_tokens": 46,
+          "exact_matches": 0,
+          "word_error_rate": 1.0,
+          "word_accuracy": 0.0,
+          "edits": {
+            "substitutions": 10,
+            "deletions": 36,
+            "insertions": 0
+          }
+        }
+      },
+      "test": {
+        "uncut": {
+          "streams": 24,
+          "reference_tokens": 57,
+          "exact_matches": 0,
+          "word_error_rate": 0.9122807017543859,
+          "word_accuracy": 0.08771929824561409,
+          "edits": {
+            "substitutions": 10,
+            "deletions": 42,
+            "insertions": 0
+          },
+          "attempts": [
+            {
+              "reference": [
+                "YOU",
+                "NEED",
+                "HELP"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "LIKE"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "PLEASE",
+                "YOU"
+              ],
+              "actual": [
+                "PLEASE"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "LOVE"
+              ],
+              "actual": [
+                "UNDERSTAND"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "GO"
+              ],
+              "actual": [
+                "GO"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "THANKYOU",
+                "HELP"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "NEED"
+              ],
+              "actual": [
+                "YOU"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "HELP",
+                "YOU",
+                "NEED"
+              ],
+              "actual": [
+                "SORRY",
+                "NEED"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "PLEASE",
+                "ME"
+              ],
+              "actual": [
+                "UNDERSTAND"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "YOU",
+                "GO"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "SORRY",
+                "ME"
+              ],
+              "actual": [
+                "HELP"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "NEED",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [
+                "SORRY"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "ME"
+              ],
+              "actual": [
+                "HELP"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "NEED",
+                "ME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "NEED",
+                "SORRY"
+              ],
+              "actual": [
+                "SCHOOL"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "HUNGRY",
+                "THIRSTY"
+              ],
+              "actual": [
+                "B"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "HELLO",
+                "THANKYOU"
+              ],
+              "actual": [
+                "B"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "HOME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "PLEASE"
+              ],
+              "actual": [
+                "PLEASE"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "WATER",
+                "THIRSTY"
+              ],
+              "actual": [
+                "A"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "ME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            }
+          ]
+        },
+        "paused": {
+          "streams": 24,
+          "reference_tokens": 57,
+          "exact_matches": 0,
+          "word_error_rate": 0.9122807017543859,
+          "word_accuracy": 0.08771929824561409,
+          "edits": {
+            "substitutions": 20,
+            "deletions": 32,
+            "insertions": 0
+          },
+          "attempts": [
+            {
+              "reference": [
+                "YOU",
+                "NEED",
+                "HELP"
+              ],
+              "actual": [
+                "A",
+                "HELP"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "LIKE"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "PLEASE",
+                "YOU"
+              ],
+              "actual": [
+                "PLEASE",
+                "WATER"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 0,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "LOVE"
+              ],
+              "actual": [
+                "UNDERSTAND"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "GO"
+              ],
+              "actual": [
+                "NOT"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "THANKYOU",
+                "HELP"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "NEED"
+              ],
+              "actual": [
+                "YOU",
+                "A"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 0,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "HELP",
+                "YOU",
+                "NEED"
+              ],
+              "actual": [
+                "A"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "PLEASE",
+                "ME"
+              ],
+              "actual": [
+                "WATER",
+                "SORRY"
+              ],
+              "edits": {
+                "substitutions": 2,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "YOU",
+                "GO"
+              ],
+              "actual": [
+                "C",
+                "HELP"
+              ],
+              "edits": {
+                "substitutions": 2,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "SORRY",
+                "ME"
+              ],
+              "actual": [
+                "UNDERSTAND",
+                "SORRY"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "NEED",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [
+                "SORRY",
+                "UNDERSTAND"
+              ],
+              "edits": {
+                "substitutions": 2,
+                "deletions": 0,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "ME"
+              ],
+              "actual": [
+                "HELP",
+                "C"
+              ],
+              "edits": {
+                "substitutions": 2,
+                "deletions": 0,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "NEED",
+                "ME"
+              ],
+              "actual": [
+                "ME"
+              ],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "NEED",
+                "SORRY"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 3,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "HUNGRY",
+                "THIRSTY"
+              ],
+              "actual": [
+                "B",
+                "UNDERSTAND"
+              ],
+              "edits": {
+                "substitutions": 2,
+                "deletions": 0,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "HELLO",
+                "THANKYOU"
+              ],
+              "actual": [
+                "B",
+                "C"
+              ],
+              "edits": {
+                "substitutions": 2,
+                "deletions": 0,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "YOU"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "HOME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "ME",
+                "PLEASE"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "WATER",
+                "THIRSTY"
+              ],
+              "actual": [
+                "A"
+              ],
+              "edits": {
+                "substitutions": 1,
+                "deletions": 1,
+                "insertions": 0
+              }
+            },
+            {
+              "reference": [
+                "YOU",
+                "ME"
+              ],
+              "actual": [],
+              "edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              }
+            }
+          ]
+        },
+        "annotated_segments": {
+          "supported_segments": 57,
+          "other_segments": 117,
+          "other_rejected": 105,
+          "supported_correct": 3,
+          "supported_accepted": 13,
+          "per_class": {
+            "YOU": {
+              "annotated": 13,
+              "correct": 0,
+              "accepted": 0
+            },
+            "NEED": {
+              "annotated": 6,
+              "correct": 0,
+              "accepted": 4
+            },
+            "HELP": {
+              "annotated": 3,
+              "correct": 0,
+              "accepted": 0
+            },
+            "ME": {
+              "annotated": 18,
+              "correct": 2,
+              "accepted": 6
+            },
+            "LIKE": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "PLEASE": {
+              "annotated": 3,
+              "correct": 1,
+              "accepted": 1
+            },
+            "LOVE": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "GO": {
+              "annotated": 2,
+              "correct": 0,
+              "accepted": 0
+            },
+            "THANKYOU": {
+              "annotated": 2,
+              "correct": 0,
+              "accepted": 1
+            },
+            "SORRY": {
+              "annotated": 2,
+              "correct": 0,
+              "accepted": 0
+            },
+            "HUNGRY": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "THIRSTY": {
+              "annotated": 2,
+              "correct": 0,
+              "accepted": 1
+            },
+            "HELLO": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "HOME": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            },
+            "WATER": {
+              "annotated": 1,
+              "correct": 0,
+              "accepted": 0
+            }
+          }
+        },
+        "inference_ms": {
+          "median": 31.37239601346664,
+          "p95": 32.31554999947548,
+          "windows": 50
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # Video Demo Guide and Speaking Notes
 
+## Desktop demo
+
+Run `python app.py` from the activated project environment. Choose **Start camera** or **Replay video**. The preview keeps its text controls in an adjacent panel. After signing, inspect the accepted raw sequence, undo any incorrect token, and click **Finalize**. Use **Supported signs** to review the alphabet and word groups. The final result can be copied or spoken using macOS speech.
+
+The automatic desktop route recognized C on a course replay. On the joined YOU HUNGRY replay, it accepted YOU and omitted HUNGRY. For the previously verified complete **“You are hungry.”** demonstration, use the separate OpenCV expanded preset below. State which pipeline is shown if you switch during the presentation. [Desktop controls and new benchmark](unified_recognition.md).
+
 ## Expanded recognition modes
 
 Open Terminal on the Mac, change to the checkout, and run `source .venv/bin/activate`. Run `python webcam.py --check-camera`. Both Bahar's Terminal and the latest development check returned a 1920 × 1080 frame. The [camera setup below](#run-the-live-demo) applies to other machines.

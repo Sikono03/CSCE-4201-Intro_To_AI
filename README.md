@@ -2,6 +2,18 @@
 
 ## AI-Based Sign Language Recognition
 
+### Desktop application
+
+```bash
+source .venv/bin/activate
+python -m pip install -r requirements-gui.txt
+python app.py
+```
+
+Click **Start camera**. The desktop app automatically routes supported letters and word signs, then shows the draft and English output beside the preview. Pause briefly with hands out of view to separate signs. **Manual confirmation** requires you to approve each candidate. The OpenCV commands below remain available.
+
+The desktop comparison used a new cross-source benchmark. The hybrid routed more annotated signs correctly than the single joint model, while both missed most signs in connected signing. Use the desktop app as a paused-sign prototype. [Launch and reproduction guide](docs/unified_recognition.md) · [Held-out results](results/unified/benchmark.json) · [Desktop preview](results/unified/studio.png).
+
 ### Paused alphabet, word, and sentence modes
 
 ```bash
