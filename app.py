@@ -1,11 +1,13 @@
 """Launch the ASL desktop application."""
 
 import argparse
+from contextlib import contextmanager
 from pathlib import Path
 import shutil
 import sys
+from tempfile import TemporaryDirectory
 
-from PySide6.QtCore import QProcess, QRect, QRectF, QThread, QTimer, Qt, Signal
+from PySide6.QtCore import QCoreApplication, QDir, QLibraryInfo, QProcess, QRect, QRectF, QThread, QTimer, Qt, Signal
 from PySide6.QtGui import QColor, QImage, QKeySequence, QPainter, QPainterPath, QShortcut
 from PySide6.QtWidgets import (
     QApplication, QCheckBox, QDialog, QFileDialog, QFrame, QGridLayout, QHBoxLayout,
@@ -408,19 +410,48 @@ class Studio(QMainWindow):
             event.accept()
 
 
+@contextmanager
+def macos_platform_plugins():
+    """Keep hidden bundled platform plugins discoverable for this Qt session."""
+    if sys.platform != "darwin":
+        yield
+        return
+
+    bundled = Path(QLibraryInfo.path(QLibraryInfo.LibraryPath.PluginsPath)) / "platforms"
+    directory = QDir(str(bundled))
+    visible = set(directory.entryList(["*.dylib"], QDir.Filter.Files))
+    hidden = set(directory.entryList(["*.dylib"], QDir.Filter.Files | QDir.Filter.Hidden)) - visible
+    if not hidden:
+        yield
+        return
+
+    # Qt skips Finder-hidden files during discovery, although it can load their binaries.
+    with TemporaryDirectory(prefix="asl-qt-") as root:
+        platforms = Path(root) / "platforms"
+        platforms.mkdir()
+        for name in hidden:
+            (platforms / name).symlink_to(bundled / name)
+        QCoreApplication.addLibraryPath(root)
+        try:
+            yield
+        finally:
+            QCoreApplication.removeLibraryPath(root)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--camera", type=int, default=0)
     parser.add_argument("--video", type=Path)
     parser.add_argument("--refiner", help="Optional module:function receiving ordered glosses")
     args = parser.parse_args()
-    application = QApplication(sys.argv[:1])
-    application.setApplicationName("ASL Recognition")
-    window = Studio(args.camera, args.refiner)
-    window.show()
-    if args.video:
-        QTimer.singleShot(0, lambda: window.start_source(str(args.video)))
-    return application.exec()
+    with macos_platform_plugins():
+        application = QApplication(sys.argv[:1])
+        application.setApplicationName("ASL Recognition")
+        window = Studio(args.camera, args.refiner)
+        window.show()
+        if args.video:
+            QTimer.singleShot(0, lambda: window.start_source(str(args.video)))
+        return application.exec()
 
 
 if __name__ == "__main__":

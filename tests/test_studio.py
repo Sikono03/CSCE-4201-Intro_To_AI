@@ -1,5 +1,7 @@
 import os
 from queue import SimpleQueue
+import stat
+import sys
 from threading import Event
 
 import numpy as np
@@ -7,7 +9,7 @@ import pytest
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 pytest.importorskip("PySide6")
-from PySide6.QtCore import QObject, Signal
+from PySide6.QtCore import QCoreApplication, QDir, QObject, Signal
 from PySide6.QtGui import QImage
 from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QApplication
@@ -18,7 +20,36 @@ from studio_worker import Preview, image_for
 
 @pytest.fixture(scope="module")
 def application():
-    return QApplication.instance() or QApplication([])
+    with app.macos_platform_plugins():
+        yield QApplication.instance() or QApplication([])
+
+
+@pytest.mark.skipif(sys.platform != "darwin", reason="macOS Finder visibility flags")
+def test_hidden_platform_plugin_is_discoverable_for_the_application_lifetime(tmp_path, monkeypatch):
+    bundled = tmp_path / "platforms"
+    bundled.mkdir()
+    cocoa = bundled / "libqcocoa.dylib"
+    cocoa.touch()
+    os.chflags(cocoa, stat.UF_HIDDEN)
+
+    class InstalledQt:
+        LibraryPath = app.QLibraryInfo.LibraryPath
+
+        @staticmethod
+        def path(location):
+            return str(tmp_path)
+
+    monkeypatch.setattr(app, "QLibraryInfo", InstalledQt)
+    original = set(QCoreApplication.libraryPaths())
+    assert not QDir(str(bundled)).entryList(["*.dylib"], QDir.Filter.Files)
+    with app.macos_platform_plugins():
+        root, = set(QCoreApplication.libraryPaths()) - original
+        platforms = os.path.join(root, "platforms")
+        assert QDir(platforms).entryList(["*.dylib"], QDir.Filter.Files) == [cocoa.name]
+        assert os.readlink(os.path.join(platforms, cocoa.name)) == str(cocoa)
+        assert cocoa.stat().st_flags & stat.UF_HIDDEN
+    assert set(QCoreApplication.libraryPaths()) == original
+    assert not os.path.exists(root)
 
 
 class Worker(QObject):
