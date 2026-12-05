@@ -1,133 +1,98 @@
-# CSCE-4201-Intro_To_AI
+# CSCE 4201 · AI-Based ASL Recognition
 
-## AI-Based Sign Language Recognition
+A real-time ASL desktop app for supported letters, words, and paused sequences. The Qt dashboard shows a webcam or replay preview, hand landmarks, confidence scores, and editable glosses that can be finalized into a sentence.
 
-### Desktop application
+![Qt ASL Recognition dashboard with camera, confidence, gloss, and sentence panels](results/unified/studio.png)
 
-```bash
-source .venv/bin/activate
-python -m pip install -r requirements-gui.txt
-python app.py
-```
+## Quick start
 
-Click **Start camera**. The desktop app automatically routes supported letters and word signs, then shows the draft and English output beside the preview. The **Landmarks** overlay starts enabled. Pause briefly with hands out of view to separate signs. **Manual confirmation** requires you to approve each candidate. The OpenCV commands below remain available.
+Use **64-bit Python 3.12**. The requirements files pin MediaPipe, OpenCV, TensorFlow/Keras, PySide6, and the test tools. The dashboard and webcam were verified on an **Apple M2 MacBook Air with Python 3.12.13**. The Windows instructions target x64 PowerShell. Windows dashboard and camera compatibility remain untested.
 
-The latest recognition profile combines the existing word model with a hand-shape classifier and a motion expert for SORRY, ME, HUNGRY and THIRSTY. [Targeted evaluation and reproduction guide](docs/recognition_precision.md).
-
-The desktop comparison used a new cross-source benchmark. The hybrid routed more annotated signs correctly than the single joint model, while both missed most signs in connected signing. Use the desktop app as a paused-sign prototype. [Launch and reproduction guide](docs/unified_recognition.md) · [Held-out results](results/unified/benchmark.json) · [Desktop preview](results/unified/studio.png).
-
-The pause-first backend waits for a finished gesture before it scores the whole sign. On a second PopSign holdout of four untouched signers, domain-adapted training improved from 9/41 to 24/41 correct isolated signs, and from 0/21 to 8/21 exact assembled paused sequences. Word error rate fell from 80.33% to 34.43% against the pause-first specialists on the same cohort. The app loads the validated adapted checkpoint when installed. These results cover paused word signs from a limited vocabulary. [Recognition reliability report and reproduction instructions](docs/paused_recognition.md).
-
-### Paused alphabet, word, and sentence modes
-
-```bash
-python webcam.py --check-camera
-python webcam.py --preset alphabet
-python webcam.py --preset vocabulary
-python webcam.py --preset expanded --mode sentence
-```
-
-Alphabet mode uses the original model's A–I outputs. Vocabulary and sentence mode use a separate 17-class word model. In sentence mode, lower your hands out of view between signs, then press Enter to finalize. The screen keeps the accepted glosses alongside the output of the local English grammar. Use `--manual-confirm` to confirm stable tokens with F and `--raw` for glosses alone. The local model files can be reproduced from the publisher's data. [Expanded experiment and class coverage](docs/expanded_recognition.md) · [Expanded webcam walkthrough](docs/demo_guide.md#expanded-recognition-modes).
-
-The expanded LSTM reached **83.17%** isolated-sign accuracy and **0.8325** macro F1 on 208 usable clips from 11 held-out signers. The pause-and-accept workflow produced **15/97** exact sequences on joined held-out clips. Its local validation video rehearsal recognized `YOU HUNGRY` and rendered “You are hungry.” [Benchmark protocols and results](docs/expanded_recognition.md#held-out-sequence-and-english-results).
-
-The project retains two earlier experiments alongside the 17-class vocabulary model. The original LSTM covers 14 signs. The frozen five-class BiLSTM covers HELLO, NO, SORRY, THANKYOU, and YES. Sikono Williams Shonibare prepared the clips and landmark extractor. Bahar Ozer developed the recurrent models, evaluation, and recognition integration. Colton Moore is responsible for the team's English text refiner.
-
-```text
-Video or webcam → MediaPipe Holistic → normalized landmarks → selected Keras model
-    → confidence-filtered glosses → raw signs and optional English refinement
-```
-
-The frozen LSTM classified **5 of 13** held-out recordings correctly (38.46% accuracy, 0.3095 macro F1). The nearest-centroid baseline also classified 5 correctly (0.2738 macro F1). Each tested class has one recording. Signer and background identities are unavailable. See the [technical report](docs/bahar_lstm_evaluation_report.md) and [demo guide](docs/demo_guide.md).
-
-### Signer-disjoint follow-up
-
-The validation-selected BiLSTM reached **56/59 correct (94.92% accuracy, 0.9423 macro F1)** on 11 held-out ASL Citizen signers across five signs. On the same test clips, nearest centroid reached 37.29% and the frozen original model reached 15.25% when restricted to the five benchmark labels. The original `model.keras` still serves the 14-class demo. No new 14-class accuracy estimate is available. The [follow-up report](docs/signer_disjoint_experiment.md) explains the data and remaining errors.
-
-Videos, participant identifiers, landmark arrays, and five-class experiment weights stay in the ignored `data/research/` directory. The branch contains the original 14-class checkpoint and aggregate [five-class results](results/citizen). Each teammate can review the dataset terms and generate the five-class checkpoint locally with the steps below.
-
-```bash
-python citizen_subset.py fetch
-python research_data.py
-python research_experiment.py tune --run data/research/citizen_run
-python research_experiment.py evaluate --run data/research/citizen_run \
-  --report data/research/citizen_teammate_report
-python webcam.py --preset improved --check-model
-```
-
-The download reads selected byte ranges of the publisher's ZIP. Review the [ASL Citizen research terms](https://www.microsoft.com/en-us/research/project/asl-citizen/dataset-license/) before use. The two experiment commands separate validation-based selection from test scoring. Use fresh run and report paths to reproduce an existing experiment, and pass the alternate run path to webcam with `--run-dir`. See the [reproduction guide](docs/demo_guide.md#reproduce-the-five-class-checkpoint) for checkpoint access and verification, and the [recording plan](docs/recording_plan.md) for the full-vocabulary benchmark.
-
-### Install
-
-Use Python 3.12 in a fresh virtual environment. The recorded run used Python 3.12.13 on an Apple M2 CPU.
+### macOS
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -r requirements-gui.txt
 ```
 
-On Windows, activate with `.venv\Scripts\activate`. Use a 64-bit Python build. The project runs on CPU and requires no CUDA, Metal plug-in, or cloud service. The pinned MediaPipe 0.10.21 wheel preserves the shared Holistic API and is available for the tested Python 3.12 arm64 installation.
+### Windows (PowerShell)
 
-### Prepare, train, and evaluate
+Install the [Microsoft Visual C++ Redistributable required by TensorFlow on Windows](https://www.tensorflow.org/install/pip#software-requirements).
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt -r requirements-gui.txt
+```
+
+### Model checkpoints
+
+The repository includes the original [14-label checkpoint](model.keras) and [label map](model.labels.json). Check it with `python webcam.py --preset original --check-model`.
+
+For the full **22-word and 24-letter dashboard**, prepare the research checkpoints locally in `data/research/`. Follow the [five-word BiLSTM guide](docs/demo_guide.md#reproduce-the-five-class-checkpoint), the [17-word LSTM guide](docs/expanded_recognition.md#reproduce-the-expanded-run), and the [desktop setup](docs/unified_recognition.md#reproduce-the-model-and-router). Then reproduce the [pause-first and domain-adapted profiles](docs/paused_recognition.md#reproduce-the-pause-first-experiment) and the [latest alphabet and motion profile](docs/recognition_precision.md#reproduction). Follow the dataset terms linked in those guides.
+
+### Launch and use the dashboard
 
 ```bash
-python dataset.py audit --inherited --data data/processed --report results/inherited_audit.json
-python dataset.py prepare --report results/recording_audit.json
-python train_model.py
-python evaluate_model.py
-python -m pytest test.py tests
+python app.py
 ```
 
-`dataset.py prepare` uses the original project archive and writes a new `data/recording_split/` directory. Specify a fresh `--data` directory to rerun preparation, then pass that path to training and evaluation. It extracts entire clips through `landmarks.py`, with one new MediaPipe tracker per recording. Every array is shaped `(N, 30, 225)` and uses pose, left hand, then right hand in xyz order. Missing groups are zeros. The pose shoulder midpoint and width determine coordinate centering and scaling. The label indices follow the positions in `data/labels.json`.
+1. Click **Start camera**. If access is blocked, open **Privacy & Security → Camera** in system settings. On macOS, allow the terminal or IDE that launches the app. On Windows, allow desktop apps to access the camera. [macOS camera help](https://support.apple.com/en-us/102437) · [Windows camera help](https://learn.microsoft.com/en-us/windows/apps/develop/camera/camera-privacy-setting).
+2. Keep your upper body and hands in view. Lower your hands between signs and wait for each gloss to appear. **Landmarks** starts enabled. **Manual confirmation** lets you review a candidate before accepting it.
+3. Review the draft and click **Finalize** to construct a sentence. **Replay video** uses the same recognition pipeline on a local recording. See the [demo guide](docs/demo_guide.md#desktop-demo).
 
-The experiment keeps clip 1 for training and clip 2 for testing. The duplicate `H_clip2.avi` is excluded from testing. The independent training and test totals are 14 and 13 recordings. The saved weights use a fixed 70-epoch schedule because a complete recording-disjoint validation split is unavailable. The trainer enables validation-based checkpoints, early stopping, and learning-rate reduction when given a prepared split with a disjoint `val` partition and matching manifest. Use `python train_model.py --help` for hyperparameters.
+### Run the tests
 
-Evaluation writes aggregate and per-class metrics, a confusion matrix, scores for each test clip, an error CSV, training curves, and class and performance plots under [results/](results/). Beside `model.keras`, `model.labels.json` records the exact label order. The compact model ships with the branch. For inference alone, extraction and training can be skipped.
-
-### Run the model
+#### macOS
 
 ```bash
-python webcam.py --preset original --check-model
-python webcam.py --preset improved --check-model
-python webcam.py --check-camera
-python webcam.py --preset original
-python webcam.py --preset improved
-python predict.py --landmarks data/recording_split/test_X.npy
-python predict.py --video /path/to/isolated-sign.avi
+QT_QPA_PLATFORM=offscreen python -m pytest -q test.py tests
 ```
 
-The model checks print the input shape and ordered labels without opening a camera. The improved preset loads the validation-selected checkpoint and verifies the run hashes and label order. The original `--model model.keras` command also works. See the [macOS setup and live demo](docs/demo_guide.md#run-the-live-demo) for camera permissions. Add `--video /path/to/clip.mp4 --headless` to a preset command to use the same recognition loop with a local recording.
+#### Windows (PowerShell)
 
-Position the upper body and hands in frame. Pause with hands lowered between signs to rearm repeat recognition. The webcam shows the current sign, confidence, and recent sequence. Press `c` to clear, `q` to quit, and `r` to save a landmark sample locally if the buffer is full. A threshold of 0.65 is an uncalibrated demonstration setting. The model recognizes isolated clips and a small vocabulary. Its webcam window does not solve sign segmentation, unrestricted fingerspelling, or continuous ASL translation.
+```powershell
+python -m pytest -q test.py tests
+```
 
-### English refinement
+**90 tests passed on macOS.**
 
-The webcam can receive `--refiner module:function`. The function takes a copy of the accepted gloss list and returns a nonempty English string. Raw glosses remain available alongside the refined text. If no refiner is installed, the webcam displays the raw gloss list. No Colton implementation was present in the fetched branches, so the actual rule-based/T5 integration and meaning-preservation evaluation remain pending.
+## Bahar Ozer · Recognition and dashboard
 
-See the [integration steps](docs/demo_guide.md#connect-coltons-english-refiner) and the [contribution slides and figures](docs/demo_guide.md#slides-for-bahars-contribution).
+Developed and evaluated the LSTM and BiLSTM models, unified letter and word recognition, pause-based sequence handling, and the Qt webcam dashboard. Prepared the dashboard’s NLP handoff for Colton’s refiner.
 
-### Troubleshooting
+The full profile covers **22 ASL word signs** and **24 experimental static letters** (A–I and K–Y). J and Z need motion data. Accuracy varies by signer and capture conditions, and continuous translation remains unverified.
 
-- If MediaPipe reports a graphics-service error on macOS, run in a normal terminal with a desktop session. MediaPipe Holistic initializes a graphics context even when processing landmarks on its CPU delegate.
-- For a camera-open error, allow camera access for your terminal under macOS Privacy & Security and try `--camera 1`. Use prerecorded inference if a camera is unavailable.
-- If evaluation reports a manifest or model hash mismatch, evaluate the bundled model with its original generated inputs, or rerun preparation, training and evaluation in order. Different MediaPipe/platform builds can produce slightly different landmarks.
-- Runtime imports, extraction and inference passed on arm64 even though `pip check` flagged MediaPipe’s universal2 wheel as unsupported. The test run emitted dependency deprecation warnings.
+| Experiment | Key result |
+| --- | --- |
+| [Original 14-label LSTM](docs/bahar_lstm_evaluation_report.md) | 5/13 correct (38.46%) on the original held-out recordings |
+| [Five-word BiLSTM](docs/signer_disjoint_experiment.md#frozen-held-out-test) | 56/59 correct (94.92%) across 11 held-out signers |
+| [17-word LSTM](docs/expanded_recognition.md#held-out-recognition-results) | 173/208 correct (83.17%) on usable held-out clips |
+| [Domain-adapted pause-first model](docs/paused_recognition.md#domain-adaptation-results) | 24/41 isolated signs and 8/21 exact assembled paused sequences on the PopSign holdout |
+| [Updated alphabet routing](docs/recognition_precision.md#validation-and-test-results) | 16/46 exact static letters on fresh ASLLVD video |
 
-## Original dataset and MediaPipe workflow
+## Colton Moore · NLP integration
 
-The original commands below remain available for reproducing the inherited split. That split is retained for auditing and teammate compatibility. Use the full-recording workflow above for the LSTM experiment.
+The dashboard is ready to connect Colton’s optional text refiner. It passes an ordered list of glosses to a callable that returns English text or `None`. The built-in sentence rules support the standalone demo. Use this command once the module is importable.
 
-## Part 1: Dataset & MediaPipe
+```bash
+python app.py --refiner colton_module:refine
+```
 
-Prepares the ASL clip dataset for the LSTM model: sign selection,
-train/val/test split, MediaPipe landmark extraction, and a webcam demo.
+See the [desktop NLP interface](docs/unified_recognition.md#run-the-application).
+
+## Sikono Williams Shonibare · Dataset and MediaPipe
+
+Prepares the ASL clip dataset for the LSTM model, including sign selection,
+train/val/test splitting, MediaPipe landmark extraction, and a webcam demo.
 
 ### Dataset
 `archive_fastzip.zip` contains 28 named clips (`<SIGN>_clipN.avi`), 2 per sign,
 for 14 signs: A, B, C, D, E, F, G, H, I, HELLO, NO, SORRY, THANKYOU, YES.
 
-Split (only 2 clips per sign, so clip2 is cut in half by time):
+With two clips per sign, the workflow splits clip 2 by time.
+
 - clip1 -> train
 - clip2, first half of frames -> val
 - clip2, second half of frames -> test
@@ -138,35 +103,26 @@ Val and test come from the same recording, so accuracy on them will look
 better than it would on new signers.
 
 ### Setup
-Use the installation instructions above. The extractor uses `mp.solutions`.
-
-    python -m venv venv
-    venv\Scripts\activate          # Mac/Linux: source venv/bin/activate
-    pip install -r requirements.txt
-
-If you only have Python 3.13+, install 3.12 first (for example with
-`uv python install 3.12`, then `uv venv venv --python 3.12`, then
-`uv pip install -r requirements.txt`).
+Follow [Quick start](#quick-start). The extractor uses `mp.solutions`.
 
 ### Run
 Run these from the project folder, in order.
 
-1. **Prepare the dataset** (unzip, pick signs from filenames, split):
+1. Unzip the dataset, pick signs from filenames, and split the clips.
 
        python prep_dataset.py --zip archive_fastzip.zip
 
-   Output: `data/raw/{train,val,test}/<SIGN>/*.avi` and `data/labels.json`
+   This writes `data/raw/{train,val,test}/<SIGN>/*.avi` and `data/labels.json`.
 
-2. **Extract landmarks:**
+2. Extract landmarks.
 
        python extract_landmarks.py
 
-   Output: `data/processed/{train,val,test}_X.npy` with shape (N, 30, 225)
+   This writes `data/processed/{train,val,test}_X.npy` with shape (N, 30, 225)
    and `{train,val,test}_y.npy` with integer labels.
-   Existing `.npy` files are reused, so delete `data/processed/` to
-   force a full re-extraction.
+   Existing `.npy` files are reused. Choose a fresh `--out` directory for a full re-extraction.
 
-3. **Webcam test:**
+3. Test the webcam.
 
        python webcam.py                      # landmarks + 30-frame buffer
        python webcam.py --model model.keras  # live prediction (once trained)
@@ -174,7 +130,7 @@ Run these from the project folder, in order.
    Click the video window, then press `r` to save a 30-frame sample to
    `data/webcam/` and `q` to quit. Use `--camera 1` if the wrong camera opens.
 
-4. **Tests:**
+4. Run the dataset tests.
 
        python -m pytest test.py
 
