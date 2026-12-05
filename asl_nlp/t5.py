@@ -69,5 +69,18 @@ class T5Refiner:
                 texts[index] = text.strip() if self.fine_tuned else tidy(text)
         return texts
 
+    def candidates(self, glosses):
+        """Beam-search alternatives for one sequence, best first."""
+        if not normalize(glosses):
+            return []
+        inputs = self.tokenizer([self.prompt(glosses)], return_tensors="pt").to(self.device)
+        with self.torch.no_grad():
+            output = self.model.generate(**inputs, num_beams=self.beams, num_return_sequences=self.beams,
+                                         max_new_tokens=self.max_new_tokens,
+                                         repetition_penalty=1.0 if self.fine_tuned else 1.3)
+        texts = [text.strip() if self.fine_tuned else tidy(text)
+                 for text in self.tokenizer.batch_decode(output, skip_special_tokens=True)]
+        return list(dict.fromkeys(text for text in texts if text))
+
     def __call__(self, glosses):
         return self.refine_many([list(glosses)])[0] or None

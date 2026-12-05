@@ -66,6 +66,17 @@ def t5_refine(glosses):
     return model(list(glosses)) if model else None
 
 
+def _covered(signs, rule):
+    """True when the grammar placed every sign and only met unlisted words where a name belongs.
+
+    The rule-based converter capitalizes a finger-spelled word only as a subject, after NAME,
+    or as a place after LIVE, FROM or IN. Anywhere else it has to guess the word's role.
+    """
+    spelled = [token for token in normalize(signs) if kind(token) == "unknown"]
+    return rule.complete and all(token.capitalize() in rule.text.replace(".", " ").replace(",", " ").split()
+                                 for token in spelled)
+
+
 def compare(glosses, model=None, policy="auto"):
     """Run both converters and pick the sentence to display.
 
@@ -76,11 +87,23 @@ def compare(glosses, model=None, policy="auto"):
     """
     signs = tuple(glosses)
     rule = convert(signs)
-    covered = rule.complete and all(kind(token) != "unknown" for token in normalize(signs))
+    covered = _covered(signs, rule)
     model = model or _load()
-    generated = model(list(signs)) if model and rule.text else None
+    options = []
+    if model and rule.text:
+        options = model.candidates(list(signs)) if hasattr(model, "candidates") else [model(list(signs))]
+        options = [option for option in options if option]
+    generated = options[0] if options else None
     verdict = check(signs, generated) if generated else None
     notes = list(rule.notes)
+    if generated and not verdict.preserved:
+        # The best beam changed the meaning. Use the first alternative that keeps it.
+        for alternative in options[1:]:
+            checked = check(signs, alternative)
+            if checked.preserved:
+                notes.append(f"T5 first choice rejected: {generated}")
+                generated, verdict = alternative, checked
+                break
     if generated and not verdict.preserved:
         problems = [*(f"dropped {sign}" for sign in verdict.missing), *(f"added '{word}'" for word in verdict.added),
                     *([] if verdict.negation_kept else ["changed negation"])]
@@ -94,7 +117,7 @@ def refine(glosses):
     """Dashboard entry point: ordered glosses in, English sentence (or None) out."""
     signs = list(glosses)
     rule = convert(signs)
-    if rule.complete and all(kind(token) != "unknown" for token in normalize(signs)):
+    if _covered(signs, rule):
         return rule.text or None  # covered by the grammar, so the model is not needed
     return compare(signs).final or None
 

@@ -9,7 +9,7 @@ their subjects. Anything it cannot parse is kept in the output in sign order.
 from dataclasses import dataclass
 
 from .lexicon import (ADJECTIVES, INTERJECTIONS, MODALS, MOTION, NEGATORS, NOUNS, OWNED, PLACES,
-                      POSSESSIVES, PRONOUNS, QUESTION_WORDS, STATIVE, TAKES_INFINITIVE, TIMES,
+                      POSSESSIVES, PREPOSITIONS, PRONOUNS, QUESTION_WORDS, STATIVE, TAKES_INFINITIVE, TIMES,
                       VERBS, be, do, kind, normalize, verb_forms)
 
 FIXED = {
@@ -40,7 +40,7 @@ class Phrase:
 
 def plain(token):
     """English word for a gloss the grammar could not place."""
-    for table in (INTERJECTIONS, ADJECTIVES, VERBS, MODALS, QUESTION_WORDS):
+    for table in (INTERJECTIONS, ADJECTIVES, VERBS, MODALS, QUESTION_WORDS, PREPOSITIONS):
         if token in table:
             return table[token]
     if token in PRONOUNS:
@@ -69,7 +69,8 @@ def noun_phrase(tokens, start, subject=False, more=False):
         owner = PRONOUNS[token][2]
     if owner and following and nounish(following[0]):
         end = start + 1
-        while end < len(tokens) and kind(tokens[end]) == "unknown":
+        while end < len(tokens) and kind(tokens[end]) == "unknown" and not (
+                subject and not more and end > start + 1 and end == len(tokens) - 1):
             end += 1
         if end < len(tokens) and tokens[end] in NOUNS and (end == start + 1 or not subject or more):
             end += 1
@@ -103,7 +104,7 @@ def verb_phrase(tokens):
             nested = rest[1:]
         if nested:
             base, complements, leftovers = verb_phrase(nested)
-            return VERBS[gloss], [*words, "to", base, *complements], leftovers
+            return VERBS.get(gloss, gloss.lower()), [*words, "to", base, *complements], leftovers
     index, listed = 0, False
     while index < len(rest):
         token = rest[index]
@@ -116,9 +117,21 @@ def verb_phrase(tokens):
         elif token in ADJECTIVES:
             words.append(ADJECTIVES[token])
             index += 1
+        elif gloss == "LIVE" and kind(token) == "unknown":
+            words += ["in", token.capitalize()]  # a finger-spelled word after LIVE is a place
+            index += 1
+        elif token in PREPOSITIONS and index + 1 < len(rest):
+            words.append(PREPOSITIONS[token])
+            index += 1
+            if kind(rest[index]) == "unknown" and token in {"FROM", "IN"}:
+                words.append(rest[index].capitalize())
+                index += 1
+            elif parsed := noun_phrase(rest, index):
+                words += parsed[0].words
+                index = parsed[1]
         elif token in VERBS and token not in NOUNS:
             base, complements, nested = verb_phrase(rest[index:])
-            return VERBS[gloss], [*words, "to", base, *complements], [*leftovers, *nested]
+            return VERBS.get(gloss, gloss.lower()), [*words, "to", base, *complements], [*leftovers, *nested]
         else:
             parsed = noun_phrase(rest, index)
             if parsed:
@@ -128,7 +141,14 @@ def verb_phrase(tokens):
             leftovers.append(plain(token))
             index += 1
         listed = False
-    return VERBS[gloss], words, leftovers
+    return VERBS.get(gloss, gloss.lower()), words, leftovers
+
+
+def unlisted_verb(subject, rest):
+    """Guess that an unlisted word is a verb when it sits between a subject and an object."""
+    if subject is None or subject.words[-1] == "name" or len(rest) < 2 or kind(rest[0]) != "unknown":
+        return False
+    return nounish(rest[1]) or rest[1] in PRONOUNS or rest[1] in POSSESSIVES
 
 
 def finite(base, person, tense, negation, modal, already=False):
@@ -217,7 +237,7 @@ def clause(tokens, notes):
             described.append(ADJECTIVES[rest.pop(0)])
         body = described if len(described) == 1 else [*described[:-1], "and", described[-1]]
         leftovers = [plain(t) for t in rest]
-    elif rest and rest[0] in VERBS:
+    elif rest and (rest[0] in VERBS or unlisted_verb(subject, rest)):
         predicate = "verb"
         base, body, leftovers = verb_phrase(rest)
     elif rest:
@@ -226,6 +246,13 @@ def clause(tokens, notes):
         index = 0
         while index < len(rest):
             token = rest[index]
+            if token in PREPOSITIONS and index + 1 < len(rest):
+                body.append(PREPOSITIONS[token])
+                if kind(rest[index + 1]) == "unknown" and token in {"FROM", "IN"}:
+                    body.append(rest[index + 1].capitalize())
+                    index += 1
+                index += 1
+                continue
             parsed = None if token in PRONOUNS else noun_phrase(rest, index)
             if not parsed:
                 leftovers.append(plain(token))

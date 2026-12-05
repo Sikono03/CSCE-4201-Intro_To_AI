@@ -134,10 +134,31 @@ def test_t5_sentence_is_shown_only_when_meaning_is_preserved():
 def test_combined_output_uses_t5_outside_the_grammar():
     covered = compare(["ME", "GO", "SCHOOL"], model=lambda glosses: "I am going to school.")
     assert (covered.final, covered.source) == ("I go to school.", "rules")
-    unseen = compare(["ME", "LIVE", "DENTON"], model=lambda glosses: "I live in Denton.")
-    assert (unseen.final, unseen.source, unseen.rule_based) == ("I live in Denton.", "t5", "I live denton.")
-    hallucinated = compare(["SIKONO", "LOVE", "SCHOOL"], model=lambda glosses: "Lucas loves school.")
-    assert (hallucinated.final, hallucinated.source) == ("Sikono loves school.", "rules")
+    unseen = compare(["SHE", "DANCE"], model=lambda glosses: "She dances.")
+    assert (unseen.final, unseen.source, unseen.rule_based) == ("She dances.", "t5", "She is a dance.")
+    named = compare(["SIKONO", "LOVE", "SCHOOL"], model=lambda glosses: "Sikono loves to school.")
+    assert (named.final, named.source) == ("Sikono loves school.", "rules")  # a name is within the grammar
+    hallucinated = compare(["ME", "WANT", "TACO"], model=lambda glosses: "I want a pizza.")
+    assert (hallucinated.final, hallucinated.source) == ("I want taco.", "rules")
+
+
+def test_first_beam_that_keeps_the_meaning_is_used():
+    class Beams:
+        def candidates(self, glosses):
+            return ["I live in Dallas.", "I live in Denton.", "I live Denton."]
+
+    result = compare(["ME", "LIVE", "DENTON"], model=Beams(), policy="t5")
+    assert (result.final, result.source) == ("I live in Denton.", "t5")
+    assert "T5 first choice rejected: I live in Dallas." in result.notes
+
+
+def test_unlisted_words_between_subject_and_object_are_read_as_verbs():
+    assert rule_refine(["ZED", "JUGGLE", "BALLS"]) == "Zed juggles balls."
+    assert rule_refine(["ME", "NOT", "JUGGLE", "BALLS"]) == "I do not juggle balls."
+    assert rule_refine(["ME", "FROM", "OHIO"]) == "I am from Ohio."
+    assert rule_refine(["ME", "LIVE", "AUSTIN"]) == "I live in Austin."
+    assert rule_refine(["MY", "UNCLE", "FIREFIGHTER"]) == "My uncle is a firefighter."
+    assert rule_refine(["ME", "GO", "STORE", "WITH", "MOTHER"]) == "I go to the store with mother."
 
 
 def test_refine_falls_back_to_rules_without_the_model():
@@ -169,7 +190,7 @@ def test_training_pairs_are_reproducible_and_keep_evaluation_unseen():
 
 def test_evaluation_set_and_metrics():
     items = load_eval()
-    assert {item["split"] for item in items} == {"dev", "test"}
+    assert {item["split"] for item in items} == {"dev", "test", "test2", "test3"}
     assert {item["category"] for item in items} == {"core", "extended", "oov", "noisy"}
     assert all(item["glosses"] and item["references"] for item in items)
     assert len(load_eval("test")) >= 70
@@ -177,3 +198,30 @@ def test_evaluation_set_and_metrics():
     assert normal("Are you hungry?") != normal("You are hungry.")
     assert chrf("I want water.", "I want water.") == 1.0
     assert chrf("I want water.", "I want a glass of water.") > chrf("I want water.", "Where is the bathroom?")
+
+
+def test_dashboard_draft_end_to_end():
+    try:
+        from unified_recognition import SignDraft
+    except Exception as error:  # the recognizer's packages are not installed in this environment
+        pytest.skip(f"recognizer unavailable: {error}")
+    draft = SignDraft()
+    for token in ["ME", "NAME", "|", "C", "O", "L", "T", "O", "N", "|"]:
+        draft.append(token)
+    refiner = guarded(english_glosses(load_refiner("asl_nlp:refine")))
+    assert draft.raw == "ME NAME / C O L T O N"
+    assert draft.finalize(refiner) == "My name is Colton."
+
+
+def test_fine_tuned_checkpoint_when_present():
+    """Runs only on a machine that has trained the model (python -m asl_nlp.train)."""
+    pytest.importorskip("transformers")
+    from asl_nlp.t5 import CHECKPOINT, T5Refiner
+
+    if not (CHECKPOINT / "config.json").exists():
+        pytest.skip("no fine-tuned checkpoint")
+    model = T5Refiner(CHECKPOINT)
+    assert compare(["ME", "WANT1", "WATER"], model, "t5").final == "I want water."
+    assert compare(["YOU", "HUNGRY", "YOU"], model, "t5").final == "Are you hungry?"
+    unseen = compare(["ME", "NOT", "LIKE", "ZUCCHINI"], model)
+    assert check(["ME", "NOT", "LIKE", "ZUCCHINI"], unseen.final).preserved

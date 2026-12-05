@@ -196,7 +196,7 @@ def examples_markdown(rows, systems):
 
 def main(arguments=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--split", default="test", choices=["dev", "test"])
+    parser.add_argument("--split", default="test", choices=["dev", "test", "test2", "test3"])
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "nlp")
     parser.add_argument("--streams", type=Path, default=ROOT / "results" / "vocabulary" / "sentences.json")
     parser.add_argument("--skip-pretrained", action="store_true", help="leave out the zero-shot T5 row")

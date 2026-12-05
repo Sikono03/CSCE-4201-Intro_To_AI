@@ -58,9 +58,9 @@
   "rules": {
    "all": {
     "sentences": 78,
-    "exact": 70,
-    "exact_rate": 0.8974,
-    "chrf": 0.9604,
+    "exact": 71,
+    "exact_rate": 0.9103,
+    "chrf": 0.9679,
     "with_output": 78,
     "meaning_preserved": 78
    },
@@ -82,9 +82,9 @@
    },
    "oov": {
     "sentences": 10,
-    "exact": 2,
-    "exact_rate": 0.2,
-    "chrf": 0.6911,
+    "exact": 3,
+    "exact_rate": 0.3,
+    "chrf": 0.7494,
     "with_output": 10,
     "meaning_preserved": 10
    },
@@ -97,7 +97,7 @@
     "meaning_preserved": 12
    },
    "errors": {
-    "grammar or word choice": 8
+    "grammar or word choice": 7
    },
    "median_ms": 0.02
   },
@@ -148,30 +148,30 @@
     "dropped sign": 8,
     "added content": 1
    },
-   "median_ms": 253.47
+   "median_ms": 204.75
   },
   "t5": {
    "all": {
     "sentences": 78,
-    "exact": 68,
-    "exact_rate": 0.8718,
-    "chrf": 0.9601,
+    "exact": 67,
+    "exact_rate": 0.859,
+    "chrf": 0.959,
     "with_output": 78,
-    "meaning_preserved": 76
+    "meaning_preserved": 72
    },
    "core": {
     "sentences": 30,
-    "exact": 28,
-    "exact_rate": 0.9333,
-    "chrf": 0.9915,
+    "exact": 27,
+    "exact_rate": 0.9,
+    "chrf": 0.9806,
     "with_output": 30,
-    "meaning_preserved": 30
+    "meaning_preserved": 28
    },
    "extended": {
     "sentences": 26,
     "exact": 25,
     "exact_rate": 0.9615,
-    "chrf": 0.9785,
+    "chrf": 0.9952,
     "with_output": 26,
     "meaning_preserved": 26
    },
@@ -179,40 +179,40 @@
     "sentences": 10,
     "exact": 6,
     "exact_rate": 0.6,
-    "chrf": 0.8425,
+    "chrf": 0.848,
     "with_output": 10,
-    "meaning_preserved": 8
+    "meaning_preserved": 7
    },
    "noisy": {
     "sentences": 12,
     "exact": 9,
     "exact_rate": 0.75,
-    "chrf": 0.9398,
+    "chrf": 0.9188,
     "with_output": 12,
-    "meaning_preserved": 12
+    "meaning_preserved": 11
    },
    "errors": {
-    "grammar or word choice": 6,
+    "added content": 5,
+    "grammar or word choice": 3,
     "statement/question confusion": 2,
-    "dropped sign": 2,
-    "added content": 1
+    "dropped sign": 2
    },
-   "median_ms": 178.58
+   "median_ms": 124.3
   },
   "t5_checked": {
    "all": {
     "sentences": 78,
-    "exact": 68,
-    "exact_rate": 0.8718,
-    "chrf": 0.9615,
+    "exact": 71,
+    "exact_rate": 0.9103,
+    "chrf": 0.9782,
     "with_output": 78,
     "meaning_preserved": 78
    },
    "core": {
     "sentences": 30,
-    "exact": 28,
-    "exact_rate": 0.9333,
-    "chrf": 0.9915,
+    "exact": 29,
+    "exact_rate": 0.9667,
+    "chrf": 0.9986,
     "with_output": 30,
     "meaning_preserved": 30
    },
@@ -220,38 +220,38 @@
     "sentences": 26,
     "exact": 25,
     "exact_rate": 0.9615,
-    "chrf": 0.9785,
+    "chrf": 0.9952,
     "with_output": 26,
     "meaning_preserved": 26
    },
    "oov": {
     "sentences": 10,
-    "exact": 6,
-    "exact_rate": 0.6,
-    "chrf": 0.8534,
+    "exact": 7,
+    "exact_rate": 0.7,
+    "chrf": 0.9133,
     "with_output": 10,
     "meaning_preserved": 10
    },
    "noisy": {
     "sentences": 12,
-    "exact": 9,
-    "exact_rate": 0.75,
-    "chrf": 0.9398,
+    "exact": 10,
+    "exact_rate": 0.8333,
+    "chrf": 0.9449,
     "with_output": 12,
     "meaning_preserved": 12
    },
    "errors": {
-    "grammar or word choice": 8,
+    "grammar or word choice": 5,
     "statement/question confusion": 2
    },
-   "median_ms": 141.25
+   "median_ms": 141.99
   },
   "hybrid": {
    "all": {
     "sentences": 78,
-    "exact": 74,
-    "exact_rate": 0.9487,
-    "chrf": 0.9812,
+    "exact": 75,
+    "exact_rate": 0.9615,
+    "chrf": 0.9889,
     "with_output": 78,
     "meaning_preserved": 78
    },
@@ -273,9 +273,9 @@
    },
    "oov": {
     "sentences": 10,
-    "exact": 6,
-    "exact_rate": 0.6,
-    "chrf": 0.8534,
+    "exact": 7,
+    "exact_rate": 0.7,
+    "chrf": 0.9133,
     "with_output": 10,
     "meaning_preserved": 10
    },
@@ -288,9 +288,9 @@
     "meaning_preserved": 12
    },
    "errors": {
-    "grammar or word choice": 4
+    "grammar or word choice": 3
    },
-   "median_ms": 139.69
+   "median_ms": 131.83
   }
  },
  "recognizer_streams": {
@@ -319,17 +319,17 @@
    "no_output": 17
   },
   "t5": {
-   "matches_intended_sentence": 26,
+   "matches_intended_sentence": 28,
    "correct_when_recognized_exactly": 15,
-   "recovered_despite_recognition_error": 11,
-   "sentence_from_wrong_signs": 54,
+   "recovered_despite_recognition_error": 13,
+   "sentence_from_wrong_signs": 52,
    "no_output": 17
   },
   "t5_checked": {
-   "matches_intended_sentence": 26,
+   "matches_intended_sentence": 28,
    "correct_when_recognized_exactly": 15,
-   "recovered_despite_recognition_error": 11,
-   "sentence_from_wrong_signs": 54,
+   "recovered_despite_recognition_error": 13,
+   "sentence_from_wrong_signs": 52,
    "no_output": 17
   },
   "hybrid": {
@@ -342,9 +342,9 @@
  },
  "training": {
   "base": "google/flan-t5-small",
-  "pairs": 5975,
+  "pairs": 5971,
   "validation_pairs": 300,
-  "epochs": 6,
+  "epochs": 5,
   "batch": 32,
   "learning_rate": 0.0005,
   "seed": 0,
@@ -352,39 +352,33 @@
   "history": [
    {
     "epoch": 1,
-    "train_loss": 0.434,
-    "validation_loss": 0.0638,
-    "minutes": 4.7
+    "train_loss": 0.4404,
+    "validation_loss": 0.1097,
+    "minutes": 5.3
    },
    {
     "epoch": 2,
-    "train_loss": 0.0747,
-    "validation_loss": 0.0491,
-    "minutes": 9.5
+    "train_loss": 0.1021,
+    "validation_loss": 0.0878,
+    "minutes": 9.8
    },
    {
     "epoch": 3,
-    "train_loss": 0.0389,
-    "validation_loss": 0.0376,
-    "minutes": 14.1
+    "train_loss": 0.0615,
+    "validation_loss": 0.0787,
+    "minutes": 14.5
    },
    {
     "epoch": 4,
-    "train_loss": 0.0246,
-    "validation_loss": 0.0315,
-    "minutes": 19.0
+    "train_loss": 0.0391,
+    "validation_loss": 0.0781,
+    "minutes": 19.1
    },
    {
     "epoch": 5,
-    "train_loss": 0.0179,
-    "validation_loss": 0.0325,
+    "train_loss": 0.0286,
+    "validation_loss": 0.0804,
     "minutes": 23.8
-   },
-   {
-    "epoch": 6,
-    "train_loss": 0.0117,
-    "validation_loss": 0.0341,
-    "minutes": 28.6
    }
   ]
  },
@@ -596,8 +590,8 @@
    "builtin": "",
    "rules": "No, I do not want help.",
    "t5_pretrained": "I don't want help.",
-   "t5": "No, I do not want to help.",
-   "t5_checked": "No, I do not want to help.",
+   "t5": "No, I do not want help.",
+   "t5_checked": "No, I do not want help.",
    "hybrid": "No, I do not want help."
   },
   {
@@ -683,7 +677,7 @@
    "builtin": "",
    "rules": "Do you like school?",
    "t5_pretrained": "You like school you.",
-   "t5": "Do you like school?",
+   "t5": "Do you like to go to school?",
    "t5_checked": "Do you like school?",
    "hybrid": "Do you like school?"
   },
@@ -753,7 +747,7 @@
    "builtin": "I do not like school.",
    "rules": "I do not like school.",
    "t5_pretrained": "I don't like school.",
-   "t5": "I do not like school.",
+   "t5": "I do not like to go to school.",
    "t5_checked": "I do not like school.",
    "hybrid": "I do not like school."
   },
@@ -1305,8 +1299,8 @@
    "builtin": "",
    "rules": "Can you sign?",
    "t5_pretrained": "You can sign you.",
-   "t5": "Do you can sign?",
-   "t5_checked": "Do you can sign?",
+   "t5": "Can you sign?",
+   "t5_checked": "Can you sign?",
    "hybrid": "Can you sign?"
   },
   {
@@ -1379,8 +1373,8 @@
    "builtin": "",
    "rules": "Tomorrow we will visit family.",
    "t5_pretrained": "Tomorrow we visit family.",
-   "t5": "Tomorrow we will visit family.",
-   "t5_checked": "Tomorrow we will visit family.",
+   "t5": "Tomorrow we will visit a family.",
+   "t5_checked": "Tomorrow we will visit a family.",
    "hybrid": "Tomorrow we will visit family."
   },
   {
@@ -1397,7 +1391,7 @@
     "I am riding my bike."
    ],
    "builtin": "",
-   "rules": "I am a ride a bike.",
+   "rules": "I ride bike.",
    "t5_pretrained": "I ride bike.",
    "t5": "I ride a bike.",
    "t5_checked": "I ride a bike.",
@@ -1448,11 +1442,11 @@
     "I live in Denton."
    ],
    "builtin": "",
-   "rules": "I live denton.",
+   "rules": "I live in Denton.",
    "t5_pretrained": "I live denton.",
    "t5": "I live in Dallas.",
-   "t5_checked": "I live denton.",
-   "hybrid": "I live denton."
+   "t5_checked": "I live in Denton.",
+   "hybrid": "I live in Denton."
   },
   {
    "glosses": [
@@ -1484,9 +1478,9 @@
    "builtin": "",
    "rules": "I like basketball.",
    "t5_pretrained": "I like basketball.",
-   "t5": "I like basketball.",
-   "t5_checked": "I like basketball.",
-   "hybrid": "I like basketball."
+   "t5": "I like to play basketball.",
+   "t5_checked": "I like a basketball.",
+   "hybrid": "I like a basketball."
   },
   {
    "glosses": [
@@ -1502,7 +1496,7 @@
     "We are traveling to Texas tomorrow."
    ],
    "builtin": "",
-   "rules": "We will be a travel a texas tomorrow.",
+   "rules": "We will travel texas tomorrow.",
    "t5_pretrained": "We travel texas tomorrow.",
    "t5": "We will travel to Texas tomorrow.",
    "t5_checked": "We will travel to Texas tomorrow.",
@@ -1520,11 +1514,11 @@
     "What is your favorite color?"
    ],
    "builtin": "",
-   "rules": "What are you a favorite a color?",
+   "rules": "What do you favorite color?",
    "t5_pretrained": "You favorite color.",
-   "t5": "What are you favorite color?",
-   "t5_checked": "What are you favorite color?",
-   "hybrid": "What are you favorite color?"
+   "t5": "What is your favorite color?",
+   "t5_checked": "What is your favorite color?",
+   "hybrid": "What is your favorite color?"
   },
   {
    "glosses": [
@@ -1541,8 +1535,8 @@
    "rules": "I am nervous test.",
    "t5_pretrained": "I have a nervous test.",
    "t5": "I am nervous.",
-   "t5_checked": "I am nervous test.",
-   "hybrid": "I am nervous test."
+   "t5_checked": "I am nervous and test.",
+   "hybrid": "I am nervous and test."
   },
   {
    "glosses": [
@@ -1557,7 +1551,7 @@
     "The teacher is explaining the homework."
    ],
    "builtin": "",
-   "rules": "The teacher is an explain homework.",
+   "rules": "The teacher explains homework.",
    "t5_pretrained": "Teacher explain homework.",
    "t5": "The teacher explains homework.",
    "t5_checked": "The teacher explains homework.",
@@ -1624,8 +1618,8 @@
    "builtin": "",
    "rules": "I do not understand.",
    "t5_pretrained": "Not understand.",
-   "t5": "Do not understand.",
-   "t5_checked": "Do not understand.",
+   "t5": "I do not understand.",
+   "t5_checked": "I do not understand.",
    "hybrid": "I do not understand."
   },
   {
@@ -1741,7 +1735,7 @@
    "builtin": "Yes.",
    "rules": "Yes.",
    "t5_pretrained": "Yes.",
-   "t5": "Yes.",
+   "t5": "Yes, I see.",
    "t5_checked": "Yes.",
    "hybrid": "Yes."
   },
@@ -6012,7 +6006,7 @@
     "ME"
    ],
    "intended": "I am hungry.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6024,7 +6018,7 @@
     "ME"
    ],
    "intended": "I am hungry.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6103,7 +6097,7 @@
     "ME"
    ],
    "intended": "I am hungry.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6125,7 +6119,7 @@
     "ME"
    ],
    "intended": "I am thirsty.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6137,7 +6131,7 @@
     "ME"
    ],
    "intended": "I am thirsty.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6216,7 +6210,7 @@
     "ME"
    ],
    "intended": "I am thirsty.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6271,7 +6265,7 @@
     "ME"
    ],
    "intended": "I am going home.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6515,7 +6509,7 @@
     "ME"
    ],
    "intended": "I am going to school.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6553,7 +6547,7 @@
     "ME"
    ],
    "intended": "Please help me.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6704,7 +6698,7 @@
     "ME"
    ],
    "intended": "I don't understand.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6716,7 +6710,7 @@
     "ME"
    ],
    "intended": "I don't understand.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5",
@@ -6761,7 +6755,7 @@
     "NOTUNDERSTAND"
    ],
    "intended": "I don't understand.",
-   "output": "Do not understand."
+   "output": "I do not understand."
   },
   {
    "system": "t5",
@@ -6773,7 +6767,7 @@
     "NOTUNDERSTAND"
    ],
    "intended": "I don't understand.",
-   "output": "Do not understand."
+   "output": "I do not understand."
   },
   {
    "system": "t5",
@@ -7270,7 +7264,7 @@
     "ME"
    ],
    "intended": "I am hungry.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7282,7 +7276,7 @@
     "ME"
    ],
    "intended": "I am hungry.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7361,7 +7355,7 @@
     "ME"
    ],
    "intended": "I am hungry.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7383,7 +7377,7 @@
     "ME"
    ],
    "intended": "I am thirsty.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7395,7 +7389,7 @@
     "ME"
    ],
    "intended": "I am thirsty.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7474,7 +7468,7 @@
     "ME"
    ],
    "intended": "I am thirsty.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7529,7 +7523,7 @@
     "ME"
    ],
    "intended": "I am going home.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7773,7 +7767,7 @@
     "ME"
    ],
    "intended": "I am going to school.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7811,7 +7805,7 @@
     "ME"
    ],
    "intended": "Please help me.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7962,7 +7956,7 @@
     "ME"
    ],
    "intended": "I don't understand.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -7974,7 +7968,7 @@
     "ME"
    ],
    "intended": "I don't understand.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "t5_checked",
@@ -8019,7 +8013,7 @@
     "NOTUNDERSTAND"
    ],
    "intended": "I don't understand.",
-   "output": "Do not understand."
+   "output": "I do not understand."
   },
   {
    "system": "t5_checked",
@@ -8031,7 +8025,7 @@
     "NOTUNDERSTAND"
    ],
    "intended": "I don't understand.",
-   "output": "Do not understand."
+   "output": "I do not understand."
   },
   {
    "system": "t5_checked",
@@ -8528,7 +8522,7 @@
     "ME"
    ],
    "intended": "I am hungry.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -8540,7 +8534,7 @@
     "ME"
    ],
    "intended": "I am hungry.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -8619,7 +8613,7 @@
     "ME"
    ],
    "intended": "I am hungry.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -8641,7 +8635,7 @@
     "ME"
    ],
    "intended": "I am thirsty.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -8653,7 +8647,7 @@
     "ME"
    ],
    "intended": "I am thirsty.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -8732,7 +8726,7 @@
     "ME"
    ],
    "intended": "I am thirsty.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -8787,7 +8781,7 @@
     "ME"
    ],
    "intended": "I am going home.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -9031,7 +9025,7 @@
     "ME"
    ],
    "intended": "I am going to school.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -9069,7 +9063,7 @@
     "ME"
    ],
    "intended": "Please help me.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -9220,7 +9214,7 @@
     "ME"
    ],
    "intended": "I don't understand.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",
@@ -9232,7 +9226,7 @@
     "ME"
    ],
    "intended": "I don't understand.",
-   "output": "I am."
+   "output": "I."
   },
   {
    "system": "hybrid",

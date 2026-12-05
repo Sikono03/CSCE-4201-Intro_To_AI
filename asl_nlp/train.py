@@ -1,6 +1,6 @@
 """Fine-tune flan-t5-small on synthetic gloss/English pairs.
 
-    python -m asl_nlp.train                # about 30 minutes on a laptop CPU, a few minutes on a GPU
+    python -m asl_nlp.train                # about 25 minutes on a laptop CPU
 
 The checkpoint is written to ``data/nlp/t5-asl`` (ignored by git because of its size)
 and is picked up automatically by ``asl_nlp.refine``.
@@ -19,7 +19,7 @@ from .t5 import CHECKPOINT, PRETRAINED, encode
 def main(arguments=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--pairs", type=int, default=6000, help="unique synthetic training pairs")
-    parser.add_argument("--epochs", type=int, default=6)
+    parser.add_argument("--epochs", type=int, default=5)
     parser.add_argument("--batch", type=int, default=32)
     parser.add_argument("--rate", type=float, default=5e-4)
     parser.add_argument("--seed", type=int, default=0)

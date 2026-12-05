@@ -1,8 +1,8 @@
 {
   "base": "google/flan-t5-small",
-  "pairs": 5975,
+  "pairs": 5971,
   "validation_pairs": 300,
-  "epochs": 6,
+  "epochs": 5,
   "batch": 32,
   "learning_rate": 0.0005,
   "seed": 0,
@@ -10,39 +10,33 @@
   "history": [
     {
       "epoch": 1,
-      "train_loss": 0.434,
-      "validation_loss": 0.0638,
-      "minutes": 4.7
+      "train_loss": 0.4404,
+      "validation_loss": 0.1097,
+      "minutes": 5.3
     },
     {
       "epoch": 2,
-      "train_loss": 0.0747,
-      "validation_loss": 0.0491,
-      "minutes": 9.5
+      "train_loss": 0.1021,
+      "validation_loss": 0.0878,
+      "minutes": 9.8
     },
     {
       "epoch": 3,
-      "train_loss": 0.0389,
-      "validation_loss": 0.0376,
-      "minutes": 14.1
+      "train_loss": 0.0615,
+      "validation_loss": 0.0787,
+      "minutes": 14.5
     },
     {
       "epoch": 4,
-      "train_loss": 0.0246,
-      "validation_loss": 0.0315,
-      "minutes": 19.0
+      "train_loss": 0.0391,
+      "validation_loss": 0.0781,
+      "minutes": 19.1
     },
     {
       "epoch": 5,
-      "train_loss": 0.0179,
-      "validation_loss": 0.0325,
+      "train_loss": 0.0286,
+      "validation_loss": 0.0804,
       "minutes": 23.8
-    },
-    {
-      "epoch": 6,
-      "train_loss": 0.0117,
-      "validation_loss": 0.0341,
-      "minutes": 28.6
     }
   ]
 }

@@ -15,16 +15,16 @@ A check mark means the output matches an accepted reference after normalizing ca
 | YOU UNDERSTAND ME YOU | Do you understand me? | ✗ (none) | ✓ Do you understand me? | ✗ You understand me you. | ✓ Do you understand me? | ✓ Do you understand me? | ✓ Do you understand me? |
 | HELLO ME HUNGRY | Hello, I am hungry. | ✗ (none) | ✓ Hello, I am hungry. | ✗ Hello me hungry. | ✓ Hello, I am hungry. | ✓ Hello, I am hungry. | ✓ Hello, I am hungry. |
 | YES ME LIKE WATER | Yes, I like water. | ✗ (none) | ✓ Yes, I like water. | ✗ I like water. | ✓ Yes, I like water. | ✓ Yes, I like water. | ✓ Yes, I like water. |
-| NO ME NOT WANT1 HELP | No, I do not want help. | ✗ (none) | ✓ No, I do not want help. | ✗ I don't want help. | ✗ No, I do not want to help. | ✗ No, I do not want to help. | ✓ No, I do not want help. |
+| NO ME NOT WANT1 HELP | No, I do not want help. | ✗ (none) | ✓ No, I do not want help. | ✗ I don't want help. | ✓ No, I do not want help. | ✓ No, I do not want help. | ✓ No, I do not want help. |
 | SORRY ME NOT UNDERSTAND | Sorry, I do not understand. | ✗ (none) | ✓ Sorry, I do not understand. | ✗ I don't understand. | ✓ Sorry, I do not understand. | ✓ Sorry, I do not understand. | ✓ Sorry, I do not understand. |
 | THANKYOU | Thank you. | ✓ Thank you. | ✓ Thank you. | ✓ Thank you. | ✓ Thank you. | ✓ Thank you. | ✓ Thank you. |
 | ME LOVE HOME | I love home. | ✓ I love home. | ✓ I love home. | ✓ I love home. | ✓ I love home. | ✓ I love home. | ✓ I love home. |
 | ME WANT1 GO HOME | I want to go home. | ✗ (none) | ✓ I want to go home. | ✓ I want to go home. | ✓ I want to go home. | ✓ I want to go home. | ✓ I want to go home. |
-| YOU LIKE SCHOOL YOU | Do you like school? | ✗ (none) | ✓ Do you like school? | ✗ You like school you. | ✓ Do you like school? | ✓ Do you like school? | ✓ Do you like school? |
+| YOU LIKE SCHOOL YOU | Do you like school? | ✗ (none) | ✓ Do you like school? | ✗ You like school you. | ✗ Do you like to go to school? | ✓ Do you like school? | ✓ Do you like school? |
 | ME NEED GO SCHOOL | I need to go to school. | ✗ (none) | ✓ I need to go to school. | ✗ I need to go school. | ✓ I need to go to school. | ✓ I need to go to school. | ✓ I need to go to school. |
 | ME NAME COLTON | My name is Colton. | ✗ (none) | ✓ My name is Colton. | ✗ I name Colton. | ✓ My name is Colton. | ✓ My name is Colton. | ✓ My name is Colton. |
 | BAHAR NEED HELP | Bahar needs help. | ✗ (none) | ✓ Bahar needs help. | ✗ Bahar need help. | ✓ Bahar needs help. | ✓ Bahar needs help. | ✓ Bahar needs help. |
-| ME NOT LIKE SCHOOL | I do not like school. | ✓ I do not like school. | ✓ I do not like school. | ✓ I don't like school. | ✓ I do not like school. | ✓ I do not like school. | ✓ I do not like school. |
+| ME NOT LIKE SCHOOL | I do not like school. | ✓ I do not like school. | ✓ I do not like school. | ✓ I don't like school. | ✗ I do not like to go to school. | ✓ I do not like school. | ✓ I do not like school. |
 | YOU GO HOME | You go home. | ✓ You go home. | ✓ You go home. | ✓ You go home. | ✓ You go home. | ✓ You go home. | ✓ You go home. |
 | WATER ME WANT1 | I want water. | ✗ (none) | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. |
 | ME HUNGRY ME WANT1 GO HOME | I am hungry. I want to go home. | ✗ (none) | ✓ I am hungry. I want to go home. | ✗ I want to go home. | ✓ I am hungry. I want to go home. | ✓ I am hungry. I want to go home. | ✓ I am hungry. I want to go home. |
@@ -55,30 +55,30 @@ A check mark means the output matches an accepted reference after normalizing ca
 | WHERE YOU LIVE | Where do you live? | ✗ (none) | ✓ Where do you live? | ✗ Where you live. | ✓ Where do you live? | ✓ Where do you live? | ✓ Where do you live? |
 | SHE WANT LEARN ASL | She wants to learn ASL. | ✗ (none) | ✓ She wants to learn ASL. | ✗ I want to learn asl. | ✓ She wants to learn ASL. | ✓ She wants to learn ASL. | ✓ She wants to learn ASL. |
 | ME TIRED ME WANT SLEEP | I am tired. I want to sleep. | ✗ (none) | ✓ I am tired. I want to sleep. | ✗ I want sleep. | ✓ I am tired. I want to sleep. | ✓ I am tired. I want to sleep. | ✓ I am tired. I want to sleep. |
-| YOU CAN SIGN YOU | Can you sign? | ✗ (none) | ✓ Can you sign? | ✗ You can sign you. | ✗ Do you can sign? | ✗ Do you can sign? | ✓ Can you sign? |
+| YOU CAN SIGN YOU | Can you sign? | ✗ (none) | ✓ Can you sign? | ✗ You can sign you. | ✓ Can you sign? | ✓ Can you sign? | ✓ Can you sign? |
 | ME NOT HAVE MONEY | I do not have money. | ✗ (none) | ✓ I do not have money. | ✓ I don't have money. | ✓ I do not have money. | ✓ I do not have money. | ✓ I do not have money. |
 | WHO SHE | Who is she? | ✗ (none) | ✓ Who is she? | ✗ Who she. | ✓ Who is she? | ✓ Who is she? | ✓ Who is she? |
 | ME CANNOT GO | I cannot go. | ✗ (none) | ✓ I cannot go. | ✓ I cannot go. | ✓ I cannot go. | ✓ I cannot go. | ✓ I cannot go. |
-| TOMORROW WE VISIT FAMILY | Tomorrow we will visit family. | ✗ (none) | ✓ Tomorrow we will visit family. | ✗ Tomorrow we visit family. | ✓ Tomorrow we will visit family. | ✓ Tomorrow we will visit family. | ✓ Tomorrow we will visit family. |
-| ME RIDE BIKE | I ride a bike. | ✗ (none) | ✗ I am a ride a bike. | ✗ I ride bike. | ✓ I ride a bike. | ✓ I ride a bike. | ✓ I ride a bike. |
+| TOMORROW WE VISIT FAMILY | Tomorrow we will visit family. | ✗ (none) | ✓ Tomorrow we will visit family. | ✗ Tomorrow we visit family. | ✗ Tomorrow we will visit a family. | ✗ Tomorrow we will visit a family. | ✓ Tomorrow we will visit family. |
+| ME RIDE BIKE | I ride a bike. | ✗ (none) | ✗ I ride bike. | ✗ I ride bike. | ✓ I ride a bike. | ✓ I ride a bike. | ✓ I ride a bike. |
 | ME WANT HAMBURGER | I want a hamburger. | ✗ (none) | ✗ I want hamburger. | ✗ I want hamburger. | ✓ I want a hamburger. | ✓ I want a hamburger. | ✓ I want a hamburger. |
 | SHE DANCE | She dances. | ✗ (none) | ✗ She is a dance. | ✗ She dance. | ✓ She dances. | ✓ She dances. | ✓ She dances. |
-| ME LIVE DENTON | I live in Denton. | ✗ (none) | ✗ I live denton. | ✗ I live denton. | ✗ I live in Dallas. | ✗ I live denton. | ✗ I live denton. |
+| ME LIVE DENTON | I live in Denton. | ✗ (none) | ✓ I live in Denton. | ✗ I live denton. | ✗ I live in Dallas. | ✓ I live in Denton. | ✓ I live in Denton. |
 | MY SISTER NURSE | My sister is a nurse. | ✗ (none) | ✓ My sister is a nurse. | ✗ My sister nurse. | ✓ My sister is a nurse. | ✓ My sister is a nurse. | ✓ My sister is a nurse. |
-| ME LIKE BASKETBALL | I like basketball. | ✗ (none) | ✓ I like basketball. | ✓ I like basketball. | ✓ I like basketball. | ✓ I like basketball. | ✓ I like basketball. |
-| WE TRAVEL TEXAS TOMORROW | We will travel to Texas tomorrow. | ✗ (none) | ✗ We will be a travel a texas tomorrow. | ✗ We travel texas tomorrow. | ✓ We will travel to Texas tomorrow. | ✓ We will travel to Texas tomorrow. | ✓ We will travel to Texas tomorrow. |
-| YOU FAVORITE COLOR WHAT | What is your favorite color? | ✗ (none) | ✗ What are you a favorite a color? | ✗ You favorite color. | ✗ What are you favorite color? | ✗ What are you favorite color? | ✗ What are you favorite color? |
-| ME NERVOUS TEST | I am nervous about the test. | ✗ (none) | ✗ I am nervous test. | ✗ I have a nervous test. | ✗ I am nervous. | ✗ I am nervous test. | ✗ I am nervous test. |
-| TEACHER EXPLAIN HOMEWORK | The teacher explains the homework. | ✗ (none) | ✗ The teacher is an explain homework. | ✗ Teacher explain homework. | ✗ The teacher explains homework. | ✗ The teacher explains homework. | ✗ The teacher explains homework. |
+| ME LIKE BASKETBALL | I like basketball. | ✗ (none) | ✓ I like basketball. | ✓ I like basketball. | ✗ I like to play basketball. | ✗ I like a basketball. | ✗ I like a basketball. |
+| WE TRAVEL TEXAS TOMORROW | We will travel to Texas tomorrow. | ✗ (none) | ✗ We will travel texas tomorrow. | ✗ We travel texas tomorrow. | ✓ We will travel to Texas tomorrow. | ✓ We will travel to Texas tomorrow. | ✓ We will travel to Texas tomorrow. |
+| YOU FAVORITE COLOR WHAT | What is your favorite color? | ✗ (none) | ✗ What do you favorite color? | ✗ You favorite color. | ✓ What is your favorite color? | ✓ What is your favorite color? | ✓ What is your favorite color? |
+| ME NERVOUS TEST | I am nervous about the test. | ✗ (none) | ✗ I am nervous test. | ✗ I have a nervous test. | ✗ I am nervous. | ✗ I am nervous and test. | ✗ I am nervous and test. |
+| TEACHER EXPLAIN HOMEWORK | The teacher explains the homework. | ✗ (none) | ✗ The teacher explains homework. | ✗ Teacher explain homework. | ✗ The teacher explains homework. | ✗ The teacher explains homework. | ✗ The teacher explains homework. |
 | WANT1 WATER | I want water. | ✗ (none) | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. |
 | HUNGRY | I am hungry. | ✗ (none) | ✓ I am hungry. | ✗ Hungry. | ✓ I am hungry. | ✓ I am hungry. | ✓ I am hungry. |
 | ME ME WANT1 WATER WATER | I want water. | ✗ (none) | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. |
-| NOTUNDERSTAND | I do not understand. | ✗ (none) | ✓ I do not understand. | ✗ Not understand. | ✗ Do not understand. | ✗ Do not understand. | ✓ I do not understand. |
+| NOTUNDERSTAND | I do not understand. | ✗ (none) | ✓ I do not understand. | ✗ Not understand. | ✓ I do not understand. | ✓ I do not understand. | ✓ I do not understand. |
 | NEED HELP | I need help. | ✗ (none) | ✓ I need help. | ✓ I need help. | ✓ I need help. | ✓ I need help. | ✓ I need help. |
 | ME / WANT1 / WATER | I want water. | ✗ (none) | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. |
 | me want1 water | I want water. | ✗ (none) | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. | ✓ I want water. |
 | HELLO HELLO | Hello. | ✗ (none) | ✓ Hello. | ✗ Hello hello. | ✗ Hello, hello. | ✗ Hello, hello. | ✓ Hello. |
 | THIRSTY ME | I am thirsty. | ✗ (none) | ✓ I am thirsty. | ✓ I am thirsty. | ✗ Am I thirsty? | ✗ Am I thirsty? | ✓ I am thirsty. |
 | GO HOME | Go home. | ✗ (none) | ✓ Go home. | ✓ Go home. | ✓ Go home. | ✓ Go home. | ✓ Go home. |
-| YES | Yes. | ✓ Yes. | ✓ Yes. | ✓ Yes. | ✓ Yes. | ✓ Yes. | ✓ Yes. |
+| YES | Yes. | ✓ Yes. | ✓ Yes. | ✓ Yes. | ✗ Yes, I see. | ✓ Yes. | ✓ Yes. |
 | LOVE YOU | I love you. | ✗ (none) | ✓ I love you. | ✗ Love you. | ✓ I love you. | ✓ I love you. | ✓ I love you. |

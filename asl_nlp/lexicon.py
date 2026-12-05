@@ -77,10 +77,15 @@ NOUNS = {
     "MUSIC": ("music", "", ""), "GAME": ("game", "a", ""), "HOMEWORK": ("homework", "", ""),
     "BREAKFAST": ("breakfast", "", ""), "LUNCH": ("lunch", "", ""), "DINNER": ("dinner", "", ""),
     "PIZZA": ("pizza", "", ""), "APPLE": ("apple", "an", ""), "BREAD": ("bread", "", ""),
+    "GRANDMOTHER": ("grandmother", "", ""), "GRANDFATHER": ("grandfather", "", ""),
+    "UNCLE": ("uncle", "an", ""), "AUNT": ("aunt", "an", ""), "COUSIN": ("cousin", "a", ""),
+    "SON": ("son", "a", ""), "DAUGHTER": ("daughter", "a", ""), "HUSBAND": ("husband", "a", ""),
+    "WIFE": ("wife", "a", ""), "BOSS": ("boss", "a", ""), "NEIGHBOR": ("neighbor", "a", ""),
 }
 PLACES = {g for g, (_, _, preposition) in NOUNS.items() if preposition} | {"HOME"}
 OWNED = {"NAME", "FAMILY", "FRIEND", "MOTHER", "FATHER", "BROTHER", "SISTER", "BABY", "DOG", "CAT",
-         "TEACHER", "DOCTOR", "CAR", "PHONE", "HOUSE", "JOB", "HOMEWORK", "BOOK"}
+         "TEACHER", "DOCTOR", "CAR", "PHONE", "HOUSE", "JOB", "HOMEWORK", "BOOK", "GRANDMOTHER",
+         "GRANDFATHER", "UNCLE", "AUNT", "COUSIN", "SON", "DAUGHTER", "HUSBAND", "WIFE", "BOSS", "NEIGHBOR"}
 
 TIMES = {"NOW": ("now", None), "TODAY": ("today", None), "TONIGHT": ("tonight", None),
          "TOMORROW": ("tomorrow", "future"), "LATER": ("later", "future"),
@@ -90,6 +95,7 @@ QUESTION_WORDS = {"WHAT": "what", "WHERE": "where", "WHO": "who", "WHEN": "when"
 INTERJECTIONS = {"HELLO": "hello", "YES": "yes", "NO": "no", "SORRY": "sorry",
                  "THANKYOU": "thank you", "GOODBYE": "goodbye", "PLEASE": "please"}
 NEGATORS = {"NOT", "NO", "NEVER", "DONT", "CANNOT"}
+PREPOSITIONS = {"FROM": "from", "IN": "in", "AT": "at", "WITH": "with", "FOR": "for"}
 ALIASES = {"THANK": "THANKYOU", "THANKS": "THANKYOU", "BYE": "GOODBYE", "HI": "HELLO",
            "MOM": "MOTHER", "DAD": "FATHER", "DONT": "NOT", "TOILET": "BATHROOM"}
 
@@ -162,7 +168,7 @@ def kind(token):
     for name, table in (("pronoun", PRONOUNS), ("possessive", POSSESSIVES), ("modal", MODALS),
                         ("time", TIMES), ("question", QUESTION_WORDS),
                         ("interjection", INTERJECTIONS), ("adjective", ADJECTIVES),
-                        ("verb", VERBS), ("noun", NOUNS)):
+                        ("verb", VERBS), ("noun", NOUNS), ("preposition", PREPOSITIONS)):
         if token in table:
             return name
     return "negator" if token in NEGATORS else "unknown"

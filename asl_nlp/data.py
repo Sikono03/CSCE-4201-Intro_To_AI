@@ -18,7 +18,9 @@ from .lexicon import ADJECTIVES, NOUNS, PRONOUNS, be, do, verb_forms
 EVAL_SET = Path(__file__).with_name("eval_set.json")
 HELD_OUT = {"RIDE", "BIKE", "HAMBURGER", "DANCE", "DENTON", "NURSE", "BASKETBALL", "TRAVEL", "TEXAS",
             "FAVORITE", "COLOR", "TEST", "EXPLAIN", "SOCCER", "CARPENTER", "SHOES", "COLTON", "BAHAR",
-            "SIKONO"}
+            "SIKONO", "PAINT", "FENCE", "PLUMBER", "PLANO", "CLIMB", "MOUNTAIN", "GUITAR", "BAKE", "MUFFINS",
+            "SWEATER", "KEISHA", "SNEEZE", "VIOLIN", "NEBRASKA", "SINK", "PHARMACIST", "TULSA", "DRAW",
+            "PICTURE", "ROHAN", "YAWN", "BLENDER", "OREGON", "HOCKEY", "KNIT", "SCARF", "LADDER"}
 
 NAMES = """ANNA BEN CARLOS DIANA EMMA FRANK GRACE HENRY IVAN JULIA KEVIN LILY MARIA NOAH OLIVIA PETER
     ROSA SAM TINA OMAR PRIYA WEI YUKI ZOE JAMES SARAH DAVID LAURA ALEX MAYA ETHAN CHLOE RYAN NORA
@@ -99,6 +101,18 @@ class Sampler:
         pool = [(g, w) for g, w in PERSONAL if g != exclude]
         return self.rng.choices([g for g, _ in pool], [w for _, w in pool])[0]
 
+    def spelled(self):
+        """A made-up finger-spelled word, so the model learns to copy names it has never seen."""
+        syllables = self.rng.randint(2, 3)
+        word = "".join(self.rng.choice("BCDFGHJKLMNPRSTVWZ") + self.rng.choice("AEIOU") for _ in range(syllables))
+        return word + self.rng.choice(["", "", "N", "S", "R", "L"])
+
+    def name(self):
+        return self.spelled() if self.chance(0.35) else self.pick(NAMES)
+
+    def region(self):
+        return self.spelled() if self.chance(0.4) else self.pick(REGIONS)
+
     def subject(self):
         """Return (gloss tokens, English words, agreement class)."""
         roll = self.rng.random()
@@ -106,7 +120,7 @@ class Sampler:
             gloss = self.pronoun()
             return [gloss], [PRONOUNS[gloss][0]], PRONOUNS[gloss][3]
         if roll < 0.77:
-            name = self.pick(NAMES)
+            name = self.name()
             return [name], [name.capitalize()], "3s"
         if roll < 0.92:
             owner, kin = self.pick(["ME", "YOU", "WE", "HE", "SHE", "THEY"]), self.pick(KIN)
@@ -122,7 +136,7 @@ class Sampler:
             gloss = self.pronoun(exclude=subject_gloss[0] if len(subject_gloss) == 1 else None)
             return [gloss], [PRONOUNS[gloss][1]]
         if roll < 0.8:
-            name = self.pick(NAMES)
+            name = self.name()
             return [name], [name.capitalize()]
         owner = self.pick(["ME", "YOU", "HE", "SHE"])
         kin = self.pick(KIN)
@@ -159,7 +173,7 @@ class Sampler:
             inner, gloss, words = self.simple_verb(subject_gloss)
             return head, [inner, *gloss], ["to", inner.lower(), *words]
         if roll < 0.9:
-            return "LIVE", [region := self.pick(REGIONS)], ["in", region.capitalize()]
+            return "LIVE", [region := self.region()], ["in", region.capitalize()]
         if roll < 0.94:
             return "FEEL", [feeling := self.pick(FEELINGS)], [feeling.lower()]
         return self.pick(INTRANSITIVE), [], []
@@ -219,6 +233,13 @@ class Sampler:
             mood = "statement"
         if kind in {"name", "origin", "noun", "place"} and tense != "present":
             tense, marker, adverb = "present", None, None
+        modal = never = None
+        if kind == "verb" and tense == "present" and marker is None and mood in {"statement", "yes-no"}:
+            if self.chance(0.1):
+                modal = self.pick(["CAN", "CAN", "SHOULD", "MUST"])
+                negative = negative and mood == "statement"
+            elif negative and mood == "statement" and self.chance(0.2):
+                never = True
         if marker == "FINISH" and kind != "verb":
             marker, adverb = "YESTERDAY", "yesterday"
 
@@ -241,12 +262,12 @@ class Sampler:
             complement = ["home"] if place == "HOME" else ["at", *noun_words(PLACES[place])]
         elif kind == "name":
             owner = self.pick(["ME", "YOU", "HE", "SHE"])
-            name = self.pick(NAMES)
+            name = self.name()
             marker_gloss = PRONOUNS[owner][2].upper() if self.chance(0.5) else owner
             subject_gloss, subject_words, person = [marker_gloss, "NAME"], [PRONOUNS[owner][2], "name"], "3s"
             predicate_gloss, complement = [name], [name.capitalize()]
         else:
-            region = self.pick(REGIONS)
+            region = self.region()
             predicate_gloss, complement = ["FROM", region], ["from", region.capitalize()]
 
         if mood == "command":
@@ -262,7 +283,13 @@ class Sampler:
             return self.wh_question(subject_gloss, subject_words, person, tense, marker, adverb)
 
         # English
-        if kind == "verb":
+        if kind == "verb" and modal:
+            auxiliary = ["cannot"] if modal == "CAN" and negative else [modal.lower(), *(["not"] if negative else [])]
+            words = [modal.lower(), *subject_words, base, *complement] if mood == "yes-no" else \
+                [*subject_words, *auxiliary, base, *complement]
+        elif kind == "verb" and never:
+            words = [*subject_words, "never", third if person == "3s" else base, *complement]
+        elif kind == "verb":
             if mood == "yes-no":
                 helper = "will" if tense == "future" else do(person, tense)
                 words = [helper, *subject_words, *(["not"] if negative else []), base, *complement]
@@ -286,15 +313,19 @@ class Sampler:
 
         # Gloss
         gloss = list(predicate_gloss)
-        if negative:
-            position = 1 if kind == "verb" and self.chance(0.15) else 0
-            gloss.insert(position, "NOT")
+        if modal:
+            gloss = [modal, *(["NOT"] if negative else []), *gloss]
+            if gloss[:2] == ["CAN", "NOT"] and self.chance(0.5):
+                gloss = ["CANNOT", *gloss[2:]]
+        elif negative:
+            position = 1 if kind == "verb" and not never and self.chance(0.15) else 0
+            gloss.insert(position, "NEVER" if never else "NOT")
         if marker == "FINISH":
             gloss = ["FINISH", *gloss] if self.chance(0.5) else [gloss[0], "FINISH", *gloss[1:]]
         elif marker == "WILL":
             gloss = ["WILL", *gloss]
         topicalized = kind == "verb" and len(predicate_gloss) == 2 and mood == "statement" and not negative \
-            and marker in {None} and self.chance(0.08)
+            and marker in {None} and not modal and self.chance(0.08)
         if topicalized:
             gloss = [predicate_gloss[1], *subject_gloss, predicate_gloss[0]]
         else:
@@ -383,7 +414,7 @@ class Sampler:
             gloss = self.pronoun()
             return [gloss], self.finish([PRONOUNS[gloss][1]], ".")
         if roll < 0.65:
-            name = self.pick(NAMES)
+            name = self.name()
             return [name], name.capitalize() + "."
         if roll < 0.8:
             verb = self.pick(sorted(set(OBJECTS) | set(INTRANSITIVE) | {"GO", "COME"}))

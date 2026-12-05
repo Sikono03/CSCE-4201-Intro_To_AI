@@ -78,7 +78,7 @@ Converts recognized glosses to English with a rule-based converter and a fine-tu
 
 ```bash
 python -m pip install -r requirements-nlp.txt
-python -m asl_nlp.train                       # one-time T5 fine-tuning, about 30 minutes on CPU
+python -m asl_nlp.train                       # one-time T5 fine-tuning, about 25 minutes on CPU
 python app.py --refiner asl_nlp:refine        # dashboard with the refiner
 python -m asl_nlp ME WANT1 WATER              # signs, rule-based and T5 sentences side by side
 python -m pytest -q tests/test_nlp_refinement.py
@@ -86,12 +86,12 @@ python -m pytest -q tests/test_nlp_refinement.py
 
 Without the T5 checkpoint the refiner still runs and shows rule-based sentences.
 
-| System | Test sentences matching a reference (78) | Unseen words (10) |
+| System | Test sentences matching a reference (169) | Unseen words (30) |
 | --- | --- | --- |
-| Rule-based converter | 70 (89.7%) | 2 |
-| T5, pretrained only | 32 (41.0%) | 1 |
-| T5, fine-tuned | 68 (87.2%) | 6 |
-| Combined output shown in the dashboard | 74 (94.9%) | 6 |
+| Rule-based converter | 151 (89.3%) | 13 |
+| T5, pretrained only | 64 (37.9%) | 2 |
+| T5, fine-tuned | 147 (87.0%) | 21 |
+| Combined output shown in the dashboard | 161 (95.3%) | 23 |
 
 On the 97 recorded recognizer streams, the refiner produces the intended sentence for 28, up from 15 with the built-in grammar. [Results](docs/nlp_refinement.md#evaluation).
 

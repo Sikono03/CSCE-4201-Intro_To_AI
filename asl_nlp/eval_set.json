@@ -1452,5 +1452,1149 @@
   "references": [
    "I love you."
   ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "UNDERSTAND",
+   "YOU"
+  ],
+  "references": [
+   "I understand you."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "YOU",
+   "NEED",
+   "WATER",
+   "YOU"
+  ],
+  "references": [
+   "Do you need water?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "NOT",
+   "GO",
+   "SCHOOL"
+  ],
+  "references": [
+   "I do not go to school.",
+   "I am not going to school."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "PLEASE",
+   "GO",
+   "SCHOOL"
+  ],
+  "references": [
+   "Please go to school."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "YES",
+   "ME",
+   "HUNGRY"
+  ],
+  "references": [
+   "Yes, I am hungry."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "SORRY",
+   "ME",
+   "NOTUNDERSTAND",
+   "YOU"
+  ],
+  "references": [
+   "Sorry, I do not understand you."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "LIKE",
+   "HOME"
+  ],
+  "references": [
+   "I like home.",
+   "I like my home."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "YOU",
+   "LOVE",
+   "WATER",
+   "YOU"
+  ],
+  "references": [
+   "Do you love water?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "HELLO",
+   "YOU",
+   "NEED",
+   "HELP",
+   "YOU"
+  ],
+  "references": [
+   "Hello, do you need help?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "WANT1",
+   "HELP"
+  ],
+  "references": [
+   "I want help."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "SIKONO",
+   "HUNGRY"
+  ],
+  "references": [
+   "Sikono is hungry."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "YOU",
+   "NOT",
+   "LIKE",
+   "SCHOOL"
+  ],
+  "references": [
+   "You do not like school."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "NEED",
+   "YOU",
+   "HELP",
+   "ME"
+  ],
+  "references": [
+   "I need you to help me."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "HOME",
+   "ME",
+   "LOVE"
+  ],
+  "references": [
+   "I love home.",
+   "I love my home."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "NO",
+   "THANKYOU"
+  ],
+  "references": [
+   "No, thank you.",
+   "No. Thank you."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "NAME",
+   "BAHAR"
+  ],
+  "references": [
+   "My name is Bahar."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "YOU",
+   "UNDERSTAND",
+   "YOU"
+  ],
+  "references": [
+   "Do you understand?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "LOVE",
+   "SCHOOL",
+   "ME",
+   "LIKE",
+   "HOME"
+  ],
+  "references": [
+   "I love school. I like home.",
+   "I love school and I like home."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "YESTERDAY",
+   "ME",
+   "BUY",
+   "BOOK"
+  ],
+  "references": [
+   "Yesterday I bought a book.",
+   "I bought a book yesterday."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "SHE",
+   "NOT",
+   "HAPPY"
+  ],
+  "references": [
+   "She is not happy."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "WHERE",
+   "YOU",
+   "WORK"
+  ],
+  "references": [
+   "Where do you work?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "MY",
+   "FATHER",
+   "DOCTOR"
+  ],
+  "references": [
+   "My father is a doctor."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "ME",
+   "SHOULD",
+   "STUDY"
+  ],
+  "references": [
+   "I should study."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "YOU",
+   "HAVE",
+   "PHONE",
+   "YOU"
+  ],
+  "references": [
+   "Do you have a phone?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "WE",
+   "GO",
+   "PARK",
+   "TOMORROW"
+  ],
+  "references": [
+   "We will go to the park tomorrow.",
+   "Tomorrow we will go to the park.",
+   "We are going to the park tomorrow."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "HE",
+   "CAN",
+   "DRIVE"
+  ],
+  "references": [
+   "He can drive."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "WHAT",
+   "YOU",
+   "EAT"
+  ],
+  "references": [
+   "What do you eat?",
+   "What are you eating?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "ME",
+   "NEVER",
+   "DRINK",
+   "COFFEE"
+  ],
+  "references": [
+   "I never drink coffee."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "THEY",
+   "NOT",
+   "UNDERSTAND",
+   "ENGLISH"
+  ],
+  "references": [
+   "They do not understand English."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "YOUR",
+   "MOTHER",
+   "WHERE"
+  ],
+  "references": [
+   "Where is your mother?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "ME",
+   "TIRED",
+   "TODAY"
+  ],
+  "references": [
+   "I am tired today.",
+   "Today I am tired."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "SHE",
+   "LOVE",
+   "READ"
+  ],
+  "references": [
+   "She loves to read.",
+   "She loves reading."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "GOOD",
+   "NIGHT"
+  ],
+  "references": [
+   "Good night."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "extended",
+  "glosses": [
+   "ME",
+   "MUST",
+   "GO",
+   "WORK"
+  ],
+  "references": [
+   "I must go to work."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "ME",
+   "PAINT",
+   "FENCE"
+  ],
+  "references": [
+   "I paint the fence.",
+   "I paint a fence.",
+   "I am painting the fence.",
+   "I am painting a fence."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "HE",
+   "PLUMBER"
+  ],
+  "references": [
+   "He is a plumber."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "ME",
+   "LIVE",
+   "PLANO"
+  ],
+  "references": [
+   "I live in Plano."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "WE",
+   "CLIMB",
+   "MOUNTAIN"
+  ],
+  "references": [
+   "We climb a mountain.",
+   "We climb the mountain.",
+   "We are climbing a mountain.",
+   "We climb mountains."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "MY",
+   "BROTHER",
+   "PLAY",
+   "GUITAR"
+  ],
+  "references": [
+   "My brother plays guitar.",
+   "My brother plays the guitar."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "SHE",
+   "BAKE",
+   "MUFFINS"
+  ],
+  "references": [
+   "She bakes muffins.",
+   "She is baking muffins."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "ME",
+   "WANT",
+   "SWEATER"
+  ],
+  "references": [
+   "I want a sweater."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "KEISHA",
+   "SNEEZE"
+  ],
+  "references": [
+   "Keisha sneezes.",
+   "Keisha is sneezing."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "YOU",
+   "PLAY",
+   "VIOLIN",
+   "YOU"
+  ],
+  "references": [
+   "Do you play the violin?",
+   "Do you play violin?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "oov",
+  "glosses": [
+   "ME",
+   "FROM",
+   "NEBRASKA"
+  ],
+  "references": [
+   "I am from Nebraska."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "NEED",
+   "WATER"
+  ],
+  "references": [
+   "I need water."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "ME",
+   "WANT1",
+   "WANT1",
+   "WATER"
+  ],
+  "references": [
+   "I want water."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "THIRSTY",
+   "THIRSTY"
+  ],
+  "references": [
+   "I am thirsty."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "UNDERSTAND"
+  ],
+  "references": [
+   "I understand."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "YOU",
+   "YOU",
+   "HUNGRY",
+   "YOU"
+  ],
+  "references": [
+   "Are you hungry?"
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "me",
+   "not",
+   "understand"
+  ],
+  "references": [
+   "I do not understand."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "LIKE",
+   "SCHOOL"
+  ],
+  "references": [
+   "I like school."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "HELLO",
+   "ME",
+   "ME",
+   "HUNGRY"
+  ],
+  "references": [
+   "Hello, I am hungry."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "PLEASE",
+   "HELP",
+   "ME",
+   "ME"
+  ],
+  "references": [
+   "Please help me."
+  ]
+ },
+ {
+  "split": "test2",
+  "category": "noisy",
+  "glosses": [
+   "SORRY"
+  ],
+  "references": [
+   "Sorry."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "NEED",
+   "WATER"
+  ],
+  "references": [
+   "I need water."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "YOU",
+   "WANT1",
+   "HELP",
+   "YOU"
+  ],
+  "references": [
+   "Do you want help?"
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "NOT",
+   "THIRSTY"
+  ],
+  "references": [
+   "I am not thirsty."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "PLEASE",
+   "HELP"
+  ],
+  "references": [
+   "Please help."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "YES",
+   "ME",
+   "LOVE",
+   "SCHOOL"
+  ],
+  "references": [
+   "Yes, I love school."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "NOTUNDERSTAND",
+   "SCHOOL"
+  ],
+  "references": [
+   "I do not understand school."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "YOU",
+   "GO",
+   "SCHOOL",
+   "YOU"
+  ],
+  "references": [
+   "Do you go to school?",
+   "Are you going to school?"
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "NAME",
+   "SIKONO"
+  ],
+  "references": [
+   "My name is Sikono."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "HELLO",
+   "ME",
+   "NEED",
+   "HELP"
+  ],
+  "references": [
+   "Hello, I need help."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "ME",
+   "WANT1",
+   "YOU",
+   "GO",
+   "HOME"
+  ],
+  "references": [
+   "I want you to go home."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "core",
+  "glosses": [
+   "COLTON",
+   "LIKE",
+   "WATER"
+  ],
+  "references": [
+   "Colton likes water."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "SHE",
+   "CAN",
+   "HELP",
+   "YOU"
+  ],
+  "references": [
+   "She can help you."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "YOU",
+   "SHOULD",
+   "SLEEP"
+  ],
+  "references": [
+   "You should sleep."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "WHERE",
+   "YOUR",
+   "CAR"
+  ],
+  "references": [
+   "Where is your car?"
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "HE",
+   "WORK",
+   "HOSPITAL"
+  ],
+  "references": [
+   "He works at the hospital.",
+   "He works at a hospital.",
+   "He works in the hospital.",
+   "He works in a hospital."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "ME",
+   "FORGET",
+   "MY",
+   "PHONE"
+  ],
+  "references": [
+   "I forget my phone.",
+   "I forgot my phone."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "THEY",
+   "WANT",
+   "EAT",
+   "PIZZA"
+  ],
+  "references": [
+   "They want to eat pizza."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "YESTERDAY",
+   "WE",
+   "WATCH",
+   "MOVIE"
+  ],
+  "references": [
+   "Yesterday we watched a movie.",
+   "We watched a movie yesterday."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "ME",
+   "NOT",
+   "KNOW"
+  ],
+  "references": [
+   "I do not know."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "WHEN",
+   "YOU",
+   "WORK"
+  ],
+  "references": [
+   "When do you work?"
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "extended",
+  "glosses": [
+   "MY",
+   "DOG",
+   "SICK"
+  ],
+  "references": [
+   "My dog is sick."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "ME",
+   "FIX",
+   "SINK"
+  ],
+  "references": [
+   "I fix the sink.",
+   "I fix a sink.",
+   "I am fixing the sink.",
+   "I fixed the sink."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "SHE",
+   "PHARMACIST"
+  ],
+  "references": [
+   "She is a pharmacist."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "ME",
+   "LIVE",
+   "TULSA"
+  ],
+  "references": [
+   "I live in Tulsa."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "HE",
+   "DRAW",
+   "PICTURE"
+  ],
+  "references": [
+   "He draws a picture.",
+   "He draws pictures.",
+   "He is drawing a picture."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "ROHAN",
+   "YAWN"
+  ],
+  "references": [
+   "Rohan yawns.",
+   "Rohan is yawning."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "ME",
+   "WANT",
+   "BLENDER"
+  ],
+  "references": [
+   "I want a blender."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "WE",
+   "FROM",
+   "OREGON"
+  ],
+  "references": [
+   "We are from Oregon."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "YOU",
+   "LIKE",
+   "HOCKEY",
+   "YOU"
+  ],
+  "references": [
+   "Do you like hockey?"
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "MY",
+   "SISTER",
+   "KNIT",
+   "SCARF"
+  ],
+  "references": [
+   "My sister knits a scarf.",
+   "My sister knits scarves.",
+   "My sister is knitting a scarf."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "oov",
+  "glosses": [
+   "ME",
+   "NEED",
+   "LADDER"
+  ],
+  "references": [
+   "I need a ladder."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "noisy",
+  "glosses": [
+   "WANT1",
+   "GO",
+   "HOME"
+  ],
+  "references": [
+   "I want to go home."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "noisy",
+  "glosses": [
+   "ME",
+   "THIRSTY",
+   "THIRSTY"
+  ],
+  "references": [
+   "I am thirsty."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "noisy",
+  "glosses": [
+   "NOT",
+   "UNDERSTAND"
+  ],
+  "references": [
+   "I do not understand."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "noisy",
+  "glosses": [
+   "HUNGRY",
+   "ME"
+  ],
+  "references": [
+   "I am hungry."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "noisy",
+  "glosses": [
+   "YES",
+   "YES"
+  ],
+  "references": [
+   "Yes."
+  ]
+ },
+ {
+  "split": "test3",
+  "category": "noisy",
+  "glosses": [
+   "LIKE",
+   "WATER"
+  ],
+  "references": [
+   "I like water."
+  ]
  }
 ]
