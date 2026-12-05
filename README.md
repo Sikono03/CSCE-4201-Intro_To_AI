@@ -10,7 +10,9 @@ python -m pip install -r requirements-gui.txt
 python app.py
 ```
 
-Click **Start camera**. The desktop app automatically routes supported letters and word signs, then shows the draft and English output beside the preview. Pause briefly with hands out of view to separate signs. **Manual confirmation** requires you to approve each candidate. The OpenCV commands below remain available.
+Click **Start camera**. The desktop app automatically routes supported letters and word signs, then shows the draft and English output beside the preview. The **Landmarks** overlay starts enabled. Pause briefly with hands out of view to separate signs. **Manual confirmation** requires you to approve each candidate. The OpenCV commands below remain available.
+
+The latest recognition profile combines the existing word model with a hand-shape classifier and a motion expert for SORRY, ME, HUNGRY and THIRSTY. [Targeted evaluation and reproduction guide](docs/recognition_precision.md).
 
 The desktop comparison used a new cross-source benchmark. The hybrid routed more annotated signs correctly than the single joint model, while both missed most signs in connected signing. Use the desktop app as a paused-sign prototype. [Launch and reproduction guide](docs/unified_recognition.md) · [Held-out results](results/unified/benchmark.json) · [Desktop preview](results/unified/studio.png).
 

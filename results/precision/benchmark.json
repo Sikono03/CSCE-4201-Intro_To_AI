@@ -1,0 +1,1120 @@
+{
+  "profile_sha256": "24fe921711e72e517752d11577b3b642f6057a0df8394dad2724f3990e87c425",
+  "validation": {
+    "before": {
+      "citizen": {
+        "word": {
+          "total": 70,
+          "correct": 59
+        },
+        "focus": {
+          "total": 15,
+          "correct": 7
+        },
+        "unknown": {
+          "total": 22,
+          "correct": 11
+        }
+      },
+      "popsign": {
+        "word": {
+          "total": 63,
+          "correct": 44
+        },
+        "focus": {
+          "total": 16,
+          "correct": 9
+        },
+        "unknown": {
+          "total": 10,
+          "correct": 8
+        }
+      },
+      "asllvd": {
+        "letter": {
+          "total": 24,
+          "correct": 0
+        },
+        "word": {
+          "total": 3,
+          "correct": 1
+        },
+        "focus": {
+          "total": 4,
+          "correct": 1
+        },
+        "unknown": {
+          "total": 1,
+          "correct": 0
+        }
+      }
+    },
+    "after": {
+      "citizen": {
+        "categories": {
+          "word": {
+            "total": 70,
+            "correct": 59
+          },
+          "focus": {
+            "total": 15,
+            "correct": 11
+          },
+          "unknown": {
+            "total": 22,
+            "correct": 11
+          }
+        },
+        "per_class": {
+          "GO": {
+            "total": 3,
+            "correct": 3,
+            "GO": 3
+          },
+          "HELP": {
+            "total": 5,
+            "correct": 5,
+            "HELP": 5
+          },
+          "HOME": {
+            "total": 4,
+            "correct": 4,
+            "HOME": 4
+          },
+          "HUNGRY": {
+            "total": 4,
+            "correct": 4,
+            "HUNGRY": 4
+          },
+          "LIKE": {
+            "total": 3,
+            "correct": 0,
+            "PLEASE": 2,
+            "<missed>": 1
+          },
+          "LOVE": {
+            "total": 5,
+            "correct": 4,
+            "LOVE": 4,
+            "<missed>": 1
+          },
+          "ME": {
+            "total": 5,
+            "correct": 2,
+            "YES": 1,
+            "ME": 2,
+            "THIRSTY": 1,
+            "<missed>": 1
+          },
+          "NEED": {
+            "total": 3,
+            "correct": 3,
+            "NEED": 3
+          },
+          "NOT": {
+            "total": 4,
+            "correct": 4,
+            "NOT": 4
+          },
+          "NOTUNDERSTAND": {
+            "total": 5,
+            "correct": 4,
+            "NOTUNDERSTAND": 4,
+            "<missed>": 1
+          },
+          "PLEASE": {
+            "total": 4,
+            "correct": 3,
+            "<missed>": 1,
+            "PLEASE": 3
+          },
+          "SCHOOL": {
+            "total": 3,
+            "correct": 2,
+            "<missed>": 1,
+            "SCHOOL": 2
+          },
+          "THIRSTY": {
+            "total": 3,
+            "correct": 2,
+            "THIRSTY": 2,
+            "<missed>": 1
+          },
+          "UNDERSTAND": {
+            "total": 4,
+            "correct": 3,
+            "UNDERSTAND": 3,
+            "<missed>": 1
+          },
+          "WANT1": {
+            "total": 4,
+            "correct": 4,
+            "WANT1": 4
+          },
+          "WATER": {
+            "total": 4,
+            "correct": 4,
+            "WATER": 4
+          },
+          "YOU": {
+            "total": 4,
+            "correct": 2,
+            "NOT": 1,
+            "<missed>": 1,
+            "YOU": 2
+          },
+          "HELLO": {
+            "total": 4,
+            "correct": 4,
+            "HELLO": 4
+          },
+          "NO": {
+            "total": 3,
+            "correct": 3,
+            "NO": 3
+          },
+          "SORRY": {
+            "total": 3,
+            "correct": 3,
+            "SORRY": 3
+          },
+          "THANKYOU": {
+            "total": 3,
+            "correct": 3,
+            "THANKYOU": 3
+          },
+          "YES": {
+            "total": 5,
+            "correct": 4,
+            "YES": 4,
+            "<missed>": 1
+          },
+          "FAMILY": {
+            "total": 3,
+            "correct": 1,
+            "HELLO": 1,
+            "GO": 1,
+            "<missed>": 1
+          },
+          "FRIEND": {
+            "total": 3,
+            "correct": 2,
+            "<missed>": 2,
+            "SCHOOL": 1
+          },
+          "GOOD": {
+            "total": 4,
+            "correct": 0,
+            "THANKYOU": 4
+          },
+          "KNOW": {
+            "total": 4,
+            "correct": 2,
+            "<missed>": 2,
+            "HOME": 2
+          },
+          "MORNING": {
+            "total": 4,
+            "correct": 2,
+            "<missed>": 2,
+            "PLEASE": 1,
+            "HUNGRY": 1
+          },
+          "SAD": {
+            "total": 4,
+            "correct": 4,
+            "<missed>": 4
+          }
+        }
+      },
+      "popsign": {
+        "categories": {
+          "word": {
+            "total": 63,
+            "correct": 44
+          },
+          "focus": {
+            "total": 16,
+            "correct": 12
+          },
+          "unknown": {
+            "total": 10,
+            "correct": 7
+          }
+        },
+        "per_class": {
+          "GO": {
+            "total": 5,
+            "correct": 1,
+            "HELLO": 1,
+            "<missed>": 2,
+            "GO": 1,
+            "HOME YOU": 1
+          },
+          "HELLO": {
+            "total": 8,
+            "correct": 7,
+            "HELLO": 7,
+            "<missed>": 1
+          },
+          "HOME": {
+            "total": 5,
+            "correct": 4,
+            "HOME": 4,
+            "HELLO": 1
+          },
+          "HUNGRY": {
+            "total": 8,
+            "correct": 6,
+            "HUNGRY": 6,
+            "M HUNGRY": 1,
+            "<missed>": 1
+          },
+          "LIKE": {
+            "total": 8,
+            "correct": 5,
+            "LIKE": 5,
+            "THANKYOU": 1,
+            "<missed>": 1,
+            "PLEASE": 1
+          },
+          "NO": {
+            "total": 8,
+            "correct": 6,
+            "NO": 6,
+            "GO NO": 1,
+            "<missed>": 1
+          },
+          "PLEASE": {
+            "total": 8,
+            "correct": 5,
+            "THANKYOU": 1,
+            "<missed>": 1,
+            "PLEASE HUNGRY PLEASE": 1,
+            "PLEASE": 5
+          },
+          "THANKYOU": {
+            "total": 5,
+            "correct": 5,
+            "THANKYOU": 5
+          },
+          "THIRSTY": {
+            "total": 8,
+            "correct": 6,
+            "THIRSTY": 6,
+            "HUNGRY": 1,
+            "THIRSTY THIRSTY": 1
+          },
+          "WATER": {
+            "total": 8,
+            "correct": 5,
+            "WATER": 5,
+            "GO": 1,
+            "LIKE": 1,
+            "<missed>": 1
+          },
+          "YES": {
+            "total": 8,
+            "correct": 6,
+            "YES": 6,
+            "<missed>": 1,
+            "NO": 1
+          },
+          "APPLE": {
+            "total": 5,
+            "correct": 3,
+            "Q": 1,
+            "THIRSTY": 1,
+            "<missed>": 3
+          },
+          "BIRD": {
+            "total": 5,
+            "correct": 4,
+            "NO": 1,
+            "<missed>": 4
+          }
+        }
+      },
+      "asllvd": {
+        "categories": {
+          "letter": {
+            "total": 24,
+            "correct": 13
+          },
+          "word": {
+            "total": 3,
+            "correct": 1
+          },
+          "focus": {
+            "total": 4,
+            "correct": 1
+          },
+          "unknown": {
+            "total": 1,
+            "correct": 0
+          }
+        },
+        "per_class": {
+          "A": {
+            "total": 2,
+            "correct": 2,
+            "A": 2
+          },
+          "B": {
+            "total": 2,
+            "correct": 0,
+            "NO": 2
+          },
+          "C": {
+            "total": 2,
+            "correct": 1,
+            "NO": 1,
+            "C": 1
+          },
+          "D": {
+            "total": 2,
+            "correct": 0,
+            "NO": 2
+          },
+          "E": {
+            "total": 1,
+            "correct": 0,
+            "NO": 1
+          },
+          "F": {
+            "total": 2,
+            "correct": 1,
+            "NO": 1,
+            "F": 1
+          },
+          "G": {
+            "total": 2,
+            "correct": 2,
+            "G": 2
+          },
+          "HELLO": {
+            "total": 3,
+            "correct": 1,
+            "NO": 1,
+            "HELLO": 1,
+            "<missed>": 1
+          },
+          "H": {
+            "total": 2,
+            "correct": 2,
+            "H": 2
+          },
+          "HUNGRY": {
+            "total": 2,
+            "correct": 1,
+            "LIKE": 1,
+            "HUNGRY": 1
+          },
+          "I": {
+            "total": 2,
+            "correct": 2,
+            "I": 2
+          },
+          "J": {
+            "total": 1,
+            "correct": 0,
+            "SCHOOL": 1
+          },
+          "K": {
+            "total": 2,
+            "correct": 0,
+            "NO": 1,
+            "N": 1
+          },
+          "L": {
+            "total": 2,
+            "correct": 2,
+            "L": 2
+          },
+          "M": {
+            "total": 2,
+            "correct": 0,
+            "NO": 1,
+            "N": 1
+          },
+          "N": {
+            "total": 1,
+            "correct": 1,
+            "N": 1
+          },
+          "ME": {
+            "total": 2,
+            "correct": 0,
+            "<missed>": 1,
+            "HUNGRY": 1
+          }
+        }
+      }
+    }
+  },
+  "alphabet_photos": {
+    "signers": 2,
+    "detected": 470,
+    "total": 480,
+    "correct": 426,
+    "per_class": {
+      "A": {
+        "correct": 10,
+        "total": 20
+      },
+      "B": {
+        "correct": 20,
+        "total": 20
+      },
+      "C": {
+        "correct": 20,
+        "total": 20
+      },
+      "D": {
+        "correct": 20,
+        "total": 20
+      },
+      "E": {
+        "correct": 20,
+        "total": 20
+      },
+      "F": {
+        "correct": 20,
+        "total": 20
+      },
+      "G": {
+        "correct": 20,
+        "total": 20
+      },
+      "H": {
+        "correct": 20,
+        "total": 20
+      },
+      "I": {
+        "correct": 20,
+        "total": 20
+      },
+      "K": {
+        "correct": 20,
+        "total": 20
+      },
+      "L": {
+        "correct": 20,
+        "total": 20
+      },
+      "M": {
+        "correct": 16,
+        "total": 20
+      },
+      "N": {
+        "correct": 1,
+        "total": 20
+      },
+      "O": {
+        "correct": 20,
+        "total": 20
+      },
+      "P": {
+        "correct": 20,
+        "total": 20
+      },
+      "Q": {
+        "correct": 20,
+        "total": 20
+      },
+      "R": {
+        "correct": 20,
+        "total": 20
+      },
+      "S": {
+        "correct": 20,
+        "total": 20
+      },
+      "T": {
+        "correct": 0,
+        "total": 20
+      },
+      "U": {
+        "correct": 20,
+        "total": 20
+      },
+      "V": {
+        "correct": 20,
+        "total": 20
+      },
+      "W": {
+        "correct": 20,
+        "total": 20
+      },
+      "X": {
+        "correct": 19,
+        "total": 20
+      },
+      "Y": {
+        "correct": 20,
+        "total": 20
+      }
+    }
+  },
+  "popsign": {
+    "signers": 4,
+    "before": {
+      "categories": {
+        "focus": {
+          "total": 8,
+          "correct": 4
+        },
+        "word": {
+          "total": 24,
+          "correct": 15
+        }
+      },
+      "per_class": {
+        "HUNGRY": {
+          "total": 4,
+          "correct": 1,
+          "<missed>": 1,
+          "HUNGRY": 1,
+          "HUNGRY HUNGRY": 1,
+          "PLEASE": 1
+        },
+        "THIRSTY": {
+          "total": 4,
+          "correct": 3,
+          "THIRSTY": 3,
+          "HUNGRY": 1
+        },
+        "HELLO": {
+          "total": 4,
+          "correct": 4,
+          "HELLO": 4
+        },
+        "WATER": {
+          "total": 4,
+          "correct": 3,
+          "HELLO": 1,
+          "WATER": 3
+        },
+        "YES": {
+          "total": 4,
+          "correct": 3,
+          "YES": 3,
+          "NO": 1
+        },
+        "LIKE": {
+          "total": 4,
+          "correct": 0,
+          "THANKYOU": 1,
+          "PLEASE": 1,
+          "<missed>": 2
+        },
+        "NO": {
+          "total": 4,
+          "correct": 4,
+          "NO": 4
+        },
+        "PLEASE": {
+          "total": 4,
+          "correct": 1,
+          "THANKYOU": 1,
+          "PLEASE": 1,
+          "HUNGRY": 1,
+          "<missed>": 1
+        }
+      }
+    },
+    "after": {
+      "categories": {
+        "focus": {
+          "total": 8,
+          "correct": 6
+        },
+        "word": {
+          "total": 24,
+          "correct": 14
+        }
+      },
+      "per_class": {
+        "HUNGRY": {
+          "total": 4,
+          "correct": 3,
+          "HUNGRY": 3,
+          "HUNGRY F HUNGRY": 1
+        },
+        "THIRSTY": {
+          "total": 4,
+          "correct": 3,
+          "THIRSTY": 3,
+          "HUNGRY": 1
+        },
+        "HELLO": {
+          "total": 4,
+          "correct": 4,
+          "HELLO": 4
+        },
+        "WATER": {
+          "total": 4,
+          "correct": 3,
+          "HELLO": 1,
+          "WATER": 3
+        },
+        "YES": {
+          "total": 4,
+          "correct": 3,
+          "YES": 3,
+          "NO": 1
+        },
+        "LIKE": {
+          "total": 4,
+          "correct": 0,
+          "THANKYOU": 1,
+          "PLEASE": 1,
+          "<missed>": 2
+        },
+        "NO": {
+          "total": 4,
+          "correct": 3,
+          "NO": 3,
+          "N": 1
+        },
+        "PLEASE": {
+          "total": 4,
+          "correct": 1,
+          "THANKYOU": 1,
+          "PLEASE": 1,
+          "HUNGRY": 1,
+          "<missed>": 1
+        }
+      }
+    }
+  },
+  "asllvd": {
+    "signers": 4,
+    "before": {
+      "categories": {
+        "letter": {
+          "total": 46,
+          "correct": 0
+        },
+        "word": {
+          "total": 12,
+          "correct": 2
+        },
+        "focus": {
+          "total": 13,
+          "correct": 2
+        },
+        "unknown": {
+          "total": 4,
+          "correct": 0
+        }
+      },
+      "per_class": {
+        "A": {
+          "total": 2,
+          "correct": 0,
+          "SCHOOL": 1,
+          "<missed>": 1
+        },
+        "B": {
+          "total": 2,
+          "correct": 0,
+          "NO": 1,
+          "<missed>": 1
+        },
+        "C": {
+          "total": 2,
+          "correct": 0,
+          "NO": 1,
+          "<missed>": 1
+        },
+        "D": {
+          "total": 2,
+          "correct": 0,
+          "<missed>": 1,
+          "HOME": 1
+        },
+        "E": {
+          "total": 2,
+          "correct": 0,
+          "<missed>": 1,
+          "NO": 1
+        },
+        "F": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "G": {
+          "total": 2,
+          "correct": 0,
+          "HUNGRY": 1,
+          "<missed>": 1
+        },
+        "HELLO": {
+          "total": 6,
+          "correct": 1,
+          "NO": 3,
+          "HELLO": 1,
+          "<missed>": 2
+        },
+        "H": {
+          "total": 2,
+          "correct": 0,
+          "LIKE": 1,
+          "<missed>": 1
+        },
+        "HUNGRY": {
+          "total": 2,
+          "correct": 2,
+          "HUNGRY": 2
+        },
+        "I": {
+          "total": 1,
+          "correct": 0,
+          "SCHOOL": 1
+        },
+        "J": {
+          "total": 2,
+          "correct": 0,
+          "SCHOOL": 1,
+          "NO": 1
+        },
+        "K": {
+          "total": 2,
+          "correct": 0,
+          "<missed>": 2
+        },
+        "L": {
+          "total": 2,
+          "correct": 0,
+          "<missed>": 1,
+          "NO": 1
+        },
+        "M": {
+          "total": 2,
+          "correct": 0,
+          "SCHOOL": 1,
+          "<missed>": 1
+        },
+        "N": {
+          "total": 1,
+          "correct": 0,
+          "SCHOOL": 1
+        },
+        "P": {
+          "total": 2,
+          "correct": 0,
+          "HUNGRY": 1,
+          "LIKE": 1
+        },
+        "Q": {
+          "total": 2,
+          "correct": 0,
+          "<missed>": 2
+        },
+        "R": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "SORRY": {
+          "total": 3,
+          "correct": 0,
+          "HUNGRY": 2,
+          "<missed>": 1
+        },
+        "THIRSTY": {
+          "total": 3,
+          "correct": 0,
+          "SCHOOL": 1,
+          "NO": 1,
+          "<missed>": 1
+        },
+        "T": {
+          "total": 2,
+          "correct": 0,
+          "SCHOOL": 1,
+          "NO": 1
+        },
+        "V": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "W": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "WATER": {
+          "total": 4,
+          "correct": 1,
+          "NO": 2,
+          "<missed>": 1,
+          "WATER": 1
+        },
+        "X": {
+          "total": 2,
+          "correct": 0,
+          "HUNGRY": 1,
+          "NO": 1
+        },
+        "YES": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "Z": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "U": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "Y": {
+          "total": 2,
+          "correct": 0,
+          "<missed>": 1,
+          "NO": 1
+        },
+        "S": {
+          "total": 2,
+          "correct": 0,
+          "SCHOOL": 1,
+          "NO": 1
+        },
+        "O": {
+          "total": 2,
+          "correct": 0,
+          "<missed>": 1,
+          "HOME": 1
+        },
+        "ME": {
+          "total": 5,
+          "correct": 0,
+          "HUNGRY": 3,
+          "SCHOOL": 1,
+          "<missed>": 1
+        }
+      }
+    },
+    "after": {
+      "categories": {
+        "letter": {
+          "total": 46,
+          "correct": 16
+        },
+        "word": {
+          "total": 12,
+          "correct": 2
+        },
+        "focus": {
+          "total": 13,
+          "correct": 2
+        },
+        "unknown": {
+          "total": 4,
+          "correct": 0
+        }
+      },
+      "per_class": {
+        "A": {
+          "total": 2,
+          "correct": 1,
+          "SCHOOL": 1,
+          "A": 1
+        },
+        "B": {
+          "total": 2,
+          "correct": 1,
+          "NO": 1,
+          "B": 1
+        },
+        "C": {
+          "total": 2,
+          "correct": 1,
+          "NO": 1,
+          "C": 1
+        },
+        "D": {
+          "total": 2,
+          "correct": 0,
+          "<missed>": 1,
+          "HOME": 1
+        },
+        "E": {
+          "total": 2,
+          "correct": 1,
+          "E": 1,
+          "NO": 1
+        },
+        "F": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "G": {
+          "total": 2,
+          "correct": 1,
+          "HUNGRY": 1,
+          "G": 1
+        },
+        "HELLO": {
+          "total": 6,
+          "correct": 1,
+          "NO": 3,
+          "HELLO": 1,
+          "<missed>": 2
+        },
+        "H": {
+          "total": 2,
+          "correct": 2,
+          "H": 2
+        },
+        "HUNGRY": {
+          "total": 2,
+          "correct": 2,
+          "HUNGRY": 2
+        },
+        "I": {
+          "total": 1,
+          "correct": 0,
+          "SCHOOL": 1
+        },
+        "J": {
+          "total": 2,
+          "correct": 0,
+          "SCHOOL": 1,
+          "NO": 1
+        },
+        "K": {
+          "total": 2,
+          "correct": 0,
+          "R": 2
+        },
+        "L": {
+          "total": 2,
+          "correct": 1,
+          "L": 1,
+          "NO": 1
+        },
+        "M": {
+          "total": 2,
+          "correct": 1,
+          "N": 1,
+          "M": 1
+        },
+        "N": {
+          "total": 1,
+          "correct": 1,
+          "N": 1
+        },
+        "P": {
+          "total": 2,
+          "correct": 1,
+          "P": 1,
+          "LIKE": 1
+        },
+        "Q": {
+          "total": 2,
+          "correct": 0,
+          "<missed>": 2
+        },
+        "R": {
+          "total": 2,
+          "correct": 1,
+          "R": 1,
+          "NO": 1
+        },
+        "SORRY": {
+          "total": 3,
+          "correct": 0,
+          "N": 1,
+          "HUNGRY": 1,
+          "<missed>": 1
+        },
+        "THIRSTY": {
+          "total": 3,
+          "correct": 0,
+          "SCHOOL": 1,
+          "M": 1,
+          "<missed>": 1
+        },
+        "T": {
+          "total": 2,
+          "correct": 0,
+          "SCHOOL": 1,
+          "NO": 1
+        },
+        "V": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "W": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "WATER": {
+          "total": 4,
+          "correct": 1,
+          "W": 1,
+          "<missed>": 1,
+          "NO": 1,
+          "WATER": 1
+        },
+        "X": {
+          "total": 2,
+          "correct": 1,
+          "X": 1,
+          "NO": 1
+        },
+        "YES": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "Z": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "U": {
+          "total": 2,
+          "correct": 0,
+          "NO": 2
+        },
+        "Y": {
+          "total": 2,
+          "correct": 1,
+          "Y": 1,
+          "HUNGRY": 1
+        },
+        "S": {
+          "total": 2,
+          "correct": 1,
+          "S": 1,
+          "NO": 1
+        },
+        "O": {
+          "total": 2,
+          "correct": 1,
+          "O": 1,
+          "HOME": 1
+        },
+        "ME": {
+          "total": 5,
+          "correct": 0,
+          "HUNGRY": 3,
+          "SCHOOL": 1,
+          "<missed>": 1
+        }
+      }
+    }
+  }
+}

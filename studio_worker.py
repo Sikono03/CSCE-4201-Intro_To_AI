@@ -12,6 +12,7 @@ from PySide6.QtGui import QImage
 from landmarks import make_holistic, mp_drawing, mp_holistic, process_frame
 from paused_data import camera_input
 from paused_recognition import ADAPT, PROFILE, PausedRecognition, PausedStream, load_adaptation, open_paused
+from precision_recognition import DIRECTORY as PRECISION, load_precision
 from unified_recognition import SignStream, open_recognizer
 
 
@@ -50,6 +51,8 @@ def image_for(frame, landmarks, mirror):
 
 
 def open_desktop_recognizer():
+    if (PRECISION / "profile.json").is_file():
+        return load_precision()
     adapted = ADAPT / "profile.json"
     if adapted.exists() and json.loads(adapted.read_text(encoding="utf-8"))["deploy"]:
         return load_adaptation()

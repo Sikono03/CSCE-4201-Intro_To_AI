@@ -30,6 +30,7 @@ class Worker(QObject):
 
     def __init__(self, source, generation, manual, landmarks, loader, parent):
         super().__init__(parent)
+        self.landmarks = landmarks
         self.commands = SimpleQueue()
         self.stopping = Event()
         self.preview = Preview(QImage(100, 40, QImage.Format.Format_RGB32), "Signing", "ME", 0.8, True)
@@ -49,12 +50,13 @@ class Worker(QObject):
 def test_studio_camera_controls_and_generation_filter(application, monkeypatch):
     monkeypatch.setattr(app, "CaptureThread", Worker)
     window = app.Studio()
+    assert window.landmarks.isChecked()
     window.start.click()
-    assert window.worker is not None
+    assert window.worker is not None and window.worker.landmarks
     assert window.camera_status.text() == "Live camera"
-    window.landmarks.setChecked(True)
+    window.landmarks.setChecked(False)
     window.manual.setChecked(True)
-    assert window.worker.commands.get_nowait() == ("landmarks", True)
+    assert window.worker.commands.get_nowait() == ("landmarks", False)
     assert window.worker.commands.get_nowait() == ("manual", True)
     window.poll_preview()
     assert window.confirm.isEnabled()

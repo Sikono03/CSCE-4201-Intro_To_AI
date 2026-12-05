@@ -148,6 +148,7 @@ class Studio(QMainWindow):
         self.stop.setEnabled(False)
         self.open = button("Replay video", self.open_video)
         self.landmarks = QCheckBox("Landmarks")
+        self.landmarks.setChecked(True)
         self.landmarks.toggled.connect(lambda checked: self.command("landmarks", checked))
         for control in (self.start, self.stop, self.open):
             camera_controls.addWidget(control)
