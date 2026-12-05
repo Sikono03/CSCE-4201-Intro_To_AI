@@ -72,15 +72,28 @@ The full profile covers **22 ASL word signs** and **24 experimental static lette
 | [Domain-adapted pause-first model](docs/paused_recognition.md#domain-adaptation-results) | 24/41 isolated signs and 8/21 exact assembled paused sequences on the PopSign holdout |
 | [Updated alphabet routing](docs/recognition_precision.md#validation-and-test-results) | 16/46 exact static letters on fresh ASLLVD video |
 
-## Colton Moore · NLP integration
+## Colton Moore · NLP and text refinement
 
-The dashboard is ready to connect Colton’s optional text refiner. It passes an ordered list of glosses to a callable that returns English text or `None`. The built-in sentence rules support the standalone demo. Use this command once the module is importable.
+Converts recognized glosses to English with a rule-based converter and a fine-tuned T5 model, checks that the model kept the meaning of the signs, and compares the two. Full write-up: [NLP and text refinement](docs/nlp_refinement.md).
 
 ```bash
-python app.py --refiner colton_module:refine
+python -m pip install -r requirements-nlp.txt
+python -m asl_nlp.train                       # one-time T5 fine-tuning, about 30 minutes on CPU
+python app.py --refiner asl_nlp:refine        # dashboard with the refiner
+python -m asl_nlp ME WANT1 WATER              # signs, rule-based and T5 sentences side by side
+python -m pytest -q tests/test_nlp_refinement.py
 ```
 
-See the [desktop NLP interface](docs/unified_recognition.md#run-the-application).
+Without the T5 checkpoint the refiner still runs and shows rule-based sentences.
+
+| System | Test sentences matching a reference (78) | Unseen words (10) |
+| --- | --- | --- |
+| Rule-based converter | 70 (89.7%) | 2 |
+| T5, pretrained only | 32 (41.0%) | 1 |
+| T5, fine-tuned | 68 (87.2%) | 6 |
+| Combined output shown in the dashboard | 74 (94.9%) | 6 |
+
+On the 97 recorded recognizer streams, the refiner produces the intended sentence for 28, up from 15 with the built-in grammar. [Results](docs/nlp_refinement.md#evaluation).
 
 ## Sikono Williams Shonibare · Dataset and MediaPipe
 

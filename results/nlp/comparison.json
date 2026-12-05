@@ -1,0 +1,9315 @@
+{
+ "split": "test",
+ "systems": {
+  "builtin": "Built-in dashboard grammar",
+  "rules": "Rule-based converter",
+  "t5_pretrained": "T5, pretrained only",
+  "t5": "T5, fine-tuned",
+  "t5_checked": "T5, fine-tuned, meaning check",
+  "hybrid": "Combined (displayed)"
+ },
+ "sentences": {
+  "builtin": {
+   "all": {
+    "sentences": 78,
+    "exact": 15,
+    "exact_rate": 0.1923,
+    "chrf": 0.1923,
+    "with_output": 15,
+    "meaning_preserved": 15
+   },
+   "core": {
+    "sentences": 30,
+    "exact": 13,
+    "exact_rate": 0.4333,
+    "chrf": 0.4333,
+    "with_output": 13,
+    "meaning_preserved": 13
+   },
+   "extended": {
+    "sentences": 26,
+    "exact": 1,
+    "exact_rate": 0.0385,
+    "chrf": 0.0385,
+    "with_output": 1,
+    "meaning_preserved": 1
+   },
+   "oov": {
+    "sentences": 10,
+    "exact": 0,
+    "exact_rate": 0.0,
+    "chrf": 0.0,
+    "with_output": 0,
+    "meaning_preserved": 0
+   },
+   "noisy": {
+    "sentences": 12,
+    "exact": 1,
+    "exact_rate": 0.0833,
+    "chrf": 0.0833,
+    "with_output": 1,
+    "meaning_preserved": 1
+   },
+   "errors": {
+    "no output": 63
+   },
+   "median_ms": 0.0
+  },
+  "rules": {
+   "all": {
+    "sentences": 78,
+    "exact": 70,
+    "exact_rate": 0.8974,
+    "chrf": 0.9604,
+    "with_output": 78,
+    "meaning_preserved": 78
+   },
+   "core": {
+    "sentences": 30,
+    "exact": 30,
+    "exact_rate": 1.0,
+    "chrf": 1.0,
+    "with_output": 30,
+    "meaning_preserved": 30
+   },
+   "extended": {
+    "sentences": 26,
+    "exact": 26,
+    "exact_rate": 1.0,
+    "chrf": 1.0,
+    "with_output": 26,
+    "meaning_preserved": 26
+   },
+   "oov": {
+    "sentences": 10,
+    "exact": 2,
+    "exact_rate": 0.2,
+    "chrf": 0.6911,
+    "with_output": 10,
+    "meaning_preserved": 10
+   },
+   "noisy": {
+    "sentences": 12,
+    "exact": 12,
+    "exact_rate": 1.0,
+    "chrf": 1.0,
+    "with_output": 12,
+    "meaning_preserved": 12
+   },
+   "errors": {
+    "grammar or word choice": 8
+   },
+   "median_ms": 0.02
+  },
+  "t5_pretrained": {
+   "all": {
+    "sentences": 78,
+    "exact": 32,
+    "exact_rate": 0.4103,
+    "chrf": 0.7642,
+    "with_output": 78,
+    "meaning_preserved": 70
+   },
+   "core": {
+    "sentences": 30,
+    "exact": 15,
+    "exact_rate": 0.5,
+    "chrf": 0.8394,
+    "with_output": 30,
+    "meaning_preserved": 26
+   },
+   "extended": {
+    "sentences": 26,
+    "exact": 8,
+    "exact_rate": 0.3077,
+    "chrf": 0.6563,
+    "with_output": 26,
+    "meaning_preserved": 23
+   },
+   "oov": {
+    "sentences": 10,
+    "exact": 1,
+    "exact_rate": 0.1,
+    "chrf": 0.6461,
+    "with_output": 10,
+    "meaning_preserved": 9
+   },
+   "noisy": {
+    "sentences": 12,
+    "exact": 8,
+    "exact_rate": 0.6667,
+    "chrf": 0.9086,
+    "with_output": 12,
+    "meaning_preserved": 12
+   },
+   "errors": {
+    "grammar or word choice": 27,
+    "statement/question confusion": 13,
+    "dropped sign": 8,
+    "added content": 1
+   },
+   "median_ms": 253.47
+  },
+  "t5": {
+   "all": {
+    "sentences": 78,
+    "exact": 68,
+    "exact_rate": 0.8718,
+    "chrf": 0.9601,
+    "with_output": 78,
+    "meaning_preserved": 76
+   },
+   "core": {
+    "sentences": 30,
+    "exact": 28,
+    "exact_rate": 0.9333,
+    "chrf": 0.9915,
+    "with_output": 30,
+    "meaning_preserved": 30
+   },
+   "extended": {
+    "sentences": 26,
+    "exact": 25,
+    "exact_rate": 0.9615,
+    "chrf": 0.9785,
+    "with_output": 26,
+    "meaning_preserved": 26
+   },
+   "oov": {
+    "sentences": 10,
+    "exact": 6,
+    "exact_rate": 0.6,
+    "chrf": 0.8425,
+    "with_output": 10,
+    "meaning_preserved": 8
+   },
+   "noisy": {
+    "sentences": 12,
+    "exact": 9,
+    "exact_rate": 0.75,
+    "chrf": 0.9398,
+    "with_output": 12,
+    "meaning_preserved": 12
+   },
+   "errors": {
+    "grammar or word choice": 6,
+    "statement/question confusion": 2,
+    "dropped sign": 2,
+    "added content": 1
+   },
+   "median_ms": 178.58
+  },
+  "t5_checked": {
+   "all": {
+    "sentences": 78,
+    "exact": 68,
+    "exact_rate": 0.8718,
+    "chrf": 0.9615,
+    "with_output": 78,
+    "meaning_preserved": 78
+   },
+   "core": {
+    "sentences": 30,
+    "exact": 28,
+    "exact_rate": 0.9333,
+    "chrf": 0.9915,
+    "with_output": 30,
+    "meaning_preserved": 30
+   },
+   "extended": {
+    "sentences": 26,
+    "exact": 25,
+    "exact_rate": 0.9615,
+    "chrf": 0.9785,
+    "with_output": 26,
+    "meaning_preserved": 26
+   },
+   "oov": {
+    "sentences": 10,
+    "exact": 6,
+    "exact_rate": 0.6,
+    "chrf": 0.8534,
+    "with_output": 10,
+    "meaning_preserved": 10
+   },
+   "noisy": {
+    "sentences": 12,
+    "exact": 9,
+    "exact_rate": 0.75,
+    "chrf": 0.9398,
+    "with_output": 12,
+    "meaning_preserved": 12
+   },
+   "errors": {
+    "grammar or word choice": 8,
+    "statement/question confusion": 2
+   },
+   "median_ms": 141.25
+  },
+  "hybrid": {
+   "all": {
+    "sentences": 78,
+    "exact": 74,
+    "exact_rate": 0.9487,
+    "chrf": 0.9812,
+    "with_output": 78,
+    "meaning_preserved": 78
+   },
+   "core": {
+    "sentences": 30,
+    "exact": 30,
+    "exact_rate": 1.0,
+    "chrf": 1.0,
+    "with_output": 30,
+    "meaning_preserved": 30
+   },
+   "extended": {
+    "sentences": 26,
+    "exact": 26,
+    "exact_rate": 1.0,
+    "chrf": 1.0,
+    "with_output": 26,
+    "meaning_preserved": 26
+   },
+   "oov": {
+    "sentences": 10,
+    "exact": 6,
+    "exact_rate": 0.6,
+    "chrf": 0.8534,
+    "with_output": 10,
+    "meaning_preserved": 10
+   },
+   "noisy": {
+    "sentences": 12,
+    "exact": 12,
+    "exact_rate": 1.0,
+    "chrf": 1.0,
+    "with_output": 12,
+    "meaning_preserved": 12
+   },
+   "errors": {
+    "grammar or word choice": 4
+   },
+   "median_ms": 139.69
+  }
+ },
+ "recognizer_streams": {
+  "streams": 97,
+  "recognized_exactly": 15,
+  "empty": 17,
+  "builtin": {
+   "matches_intended_sentence": 15,
+   "correct_when_recognized_exactly": 15,
+   "recovered_despite_recognition_error": 0,
+   "sentence_from_wrong_signs": 7,
+   "no_output": 75
+  },
+  "rules": {
+   "matches_intended_sentence": 28,
+   "correct_when_recognized_exactly": 15,
+   "recovered_despite_recognition_error": 13,
+   "sentence_from_wrong_signs": 52,
+   "no_output": 17
+  },
+  "t5_pretrained": {
+   "matches_intended_sentence": 22,
+   "correct_when_recognized_exactly": 14,
+   "recovered_despite_recognition_error": 8,
+   "sentence_from_wrong_signs": 57,
+   "no_output": 17
+  },
+  "t5": {
+   "matches_intended_sentence": 26,
+   "correct_when_recognized_exactly": 15,
+   "recovered_despite_recognition_error": 11,
+   "sentence_from_wrong_signs": 54,
+   "no_output": 17
+  },
+  "t5_checked": {
+   "matches_intended_sentence": 26,
+   "correct_when_recognized_exactly": 15,
+   "recovered_despite_recognition_error": 11,
+   "sentence_from_wrong_signs": 54,
+   "no_output": 17
+  },
+  "hybrid": {
+   "matches_intended_sentence": 28,
+   "correct_when_recognized_exactly": 15,
+   "recovered_despite_recognition_error": 13,
+   "sentence_from_wrong_signs": 52,
+   "no_output": 17
+  }
+ },
+ "training": {
+  "base": "google/flan-t5-small",
+  "pairs": 5975,
+  "validation_pairs": 300,
+  "epochs": 6,
+  "batch": 32,
+  "learning_rate": 0.0005,
+  "seed": 0,
+  "device": "cpu",
+  "history": [
+   {
+    "epoch": 1,
+    "train_loss": 0.434,
+    "validation_loss": 0.0638,
+    "minutes": 4.7
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.0747,
+    "validation_loss": 0.0491,
+    "minutes": 9.5
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.0389,
+    "validation_loss": 0.0376,
+    "minutes": 14.1
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.0246,
+    "validation_loss": 0.0315,
+    "minutes": 19.0
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.0179,
+    "validation_loss": 0.0325,
+    "minutes": 23.8
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.0117,
+    "validation_loss": 0.0341,
+    "minutes": 28.6
+   }
+  ]
+ },
+ "outputs": [
+  {
+   "glosses": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "category": "core",
+   "references": [
+    "I want water."
+   ],
+   "builtin": "I want water.",
+   "rules": "I want water.",
+   "t5_pretrained": "I want water.",
+   "t5": "I want water.",
+   "t5_checked": "I want water.",
+   "hybrid": "I want water."
+  },
+  {
+   "glosses": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "category": "core",
+   "references": [
+    "I need help."
+   ],
+   "builtin": "I need help.",
+   "rules": "I need help.",
+   "t5_pretrained": "I need help.",
+   "t5": "I need help.",
+   "t5_checked": "I need help.",
+   "hybrid": "I need help."
+  },
+  {
+   "glosses": [
+    "YOU",
+    "NEED",
+    "HELP",
+    "YOU"
+   ],
+   "category": "core",
+   "references": [
+    "Do you need help?"
+   ],
+   "builtin": "",
+   "rules": "Do you need help?",
+   "t5_pretrained": "You need help.",
+   "t5": "Do you need help?",
+   "t5_checked": "Do you need help?",
+   "hybrid": "Do you need help?"
+  },
+  {
+   "glosses": [
+    "ME",
+    "NOT",
+    "HUNGRY"
+   ],
+   "category": "core",
+   "references": [
+    "I am not hungry."
+   ],
+   "builtin": "I am not hungry.",
+   "rules": "I am not hungry.",
+   "t5_pretrained": "I am not hungry.",
+   "t5": "I am not hungry.",
+   "t5_checked": "I am not hungry.",
+   "hybrid": "I am not hungry."
+  },
+  {
+   "glosses": [
+    "YOU",
+    "THIRSTY",
+    "YOU"
+   ],
+   "category": "core",
+   "references": [
+    "Are you thirsty?"
+   ],
+   "builtin": "",
+   "rules": "Are you thirsty?",
+   "t5_pretrained": "You thirsty you.",
+   "t5": "Are you thirsty?",
+   "t5_checked": "Are you thirsty?",
+   "hybrid": "Are you thirsty?"
+  },
+  {
+   "glosses": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "category": "core",
+   "references": [
+    "I go to school.",
+    "I am going to school."
+   ],
+   "builtin": "I go to school.",
+   "rules": "I go to school.",
+   "t5_pretrained": "I go school.",
+   "t5": "I go to school.",
+   "t5_checked": "I go to school.",
+   "hybrid": "I go to school."
+  },
+  {
+   "glosses": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "category": "core",
+   "references": [
+    "Please help me."
+   ],
+   "builtin": "Please help me.",
+   "rules": "Please help me.",
+   "t5_pretrained": "Please help me.",
+   "t5": "Please help me.",
+   "t5_checked": "Please help me.",
+   "hybrid": "Please help me."
+  },
+  {
+   "glosses": [
+    "ME",
+    "NOTUNDERSTAND",
+    "YOU"
+   ],
+   "category": "core",
+   "references": [
+    "I do not understand you."
+   ],
+   "builtin": "I do not understand you.",
+   "rules": "I do not understand you.",
+   "t5_pretrained": "I don't understand you.",
+   "t5": "I do not understand you.",
+   "t5_checked": "I do not understand you.",
+   "hybrid": "I do not understand you."
+  },
+  {
+   "glosses": [
+    "YOU",
+    "UNDERSTAND",
+    "ME",
+    "YOU"
+   ],
+   "category": "core",
+   "references": [
+    "Do you understand me?"
+   ],
+   "builtin": "",
+   "rules": "Do you understand me?",
+   "t5_pretrained": "You understand me you.",
+   "t5": "Do you understand me?",
+   "t5_checked": "Do you understand me?",
+   "hybrid": "Do you understand me?"
+  },
+  {
+   "glosses": [
+    "HELLO",
+    "ME",
+    "HUNGRY"
+   ],
+   "category": "core",
+   "references": [
+    "Hello, I am hungry.",
+    "Hello. I am hungry."
+   ],
+   "builtin": "",
+   "rules": "Hello, I am hungry.",
+   "t5_pretrained": "Hello me hungry.",
+   "t5": "Hello, I am hungry.",
+   "t5_checked": "Hello, I am hungry.",
+   "hybrid": "Hello, I am hungry."
+  },
+  {
+   "glosses": [
+    "YES",
+    "ME",
+    "LIKE",
+    "WATER"
+   ],
+   "category": "core",
+   "references": [
+    "Yes, I like water."
+   ],
+   "builtin": "",
+   "rules": "Yes, I like water.",
+   "t5_pretrained": "I like water.",
+   "t5": "Yes, I like water.",
+   "t5_checked": "Yes, I like water.",
+   "hybrid": "Yes, I like water."
+  },
+  {
+   "glosses": [
+    "NO",
+    "ME",
+    "NOT",
+    "WANT1",
+    "HELP"
+   ],
+   "category": "core",
+   "references": [
+    "No, I do not want help."
+   ],
+   "builtin": "",
+   "rules": "No, I do not want help.",
+   "t5_pretrained": "I don't want help.",
+   "t5": "No, I do not want to help.",
+   "t5_checked": "No, I do not want to help.",
+   "hybrid": "No, I do not want help."
+  },
+  {
+   "glosses": [
+    "SORRY",
+    "ME",
+    "NOT",
+    "UNDERSTAND"
+   ],
+   "category": "core",
+   "references": [
+    "Sorry, I do not understand."
+   ],
+   "builtin": "",
+   "rules": "Sorry, I do not understand.",
+   "t5_pretrained": "I don't understand.",
+   "t5": "Sorry, I do not understand.",
+   "t5_checked": "Sorry, I do not understand.",
+   "hybrid": "Sorry, I do not understand."
+  },
+  {
+   "glosses": [
+    "THANKYOU"
+   ],
+   "category": "core",
+   "references": [
+    "Thank you."
+   ],
+   "builtin": "Thank you.",
+   "rules": "Thank you.",
+   "t5_pretrained": "Thank you.",
+   "t5": "Thank you.",
+   "t5_checked": "Thank you.",
+   "hybrid": "Thank you."
+  },
+  {
+   "glosses": [
+    "ME",
+    "LOVE",
+    "HOME"
+   ],
+   "category": "core",
+   "references": [
+    "I love home.",
+    "I love my home."
+   ],
+   "builtin": "I love home.",
+   "rules": "I love home.",
+   "t5_pretrained": "I love home.",
+   "t5": "I love home.",
+   "t5_checked": "I love home.",
+   "hybrid": "I love home."
+  },
+  {
+   "glosses": [
+    "ME",
+    "WANT1",
+    "GO",
+    "HOME"
+   ],
+   "category": "core",
+   "references": [
+    "I want to go home."
+   ],
+   "builtin": "",
+   "rules": "I want to go home.",
+   "t5_pretrained": "I want to go home.",
+   "t5": "I want to go home.",
+   "t5_checked": "I want to go home.",
+   "hybrid": "I want to go home."
+  },
+  {
+   "glosses": [
+    "YOU",
+    "LIKE",
+    "SCHOOL",
+    "YOU"
+   ],
+   "category": "core",
+   "references": [
+    "Do you like school?"
+   ],
+   "builtin": "",
+   "rules": "Do you like school?",
+   "t5_pretrained": "You like school you.",
+   "t5": "Do you like school?",
+   "t5_checked": "Do you like school?",
+   "hybrid": "Do you like school?"
+  },
+  {
+   "glosses": [
+    "ME",
+    "NEED",
+    "GO",
+    "SCHOOL"
+   ],
+   "category": "core",
+   "references": [
+    "I need to go to school."
+   ],
+   "builtin": "",
+   "rules": "I need to go to school.",
+   "t5_pretrained": "I need to go school.",
+   "t5": "I need to go to school.",
+   "t5_checked": "I need to go to school.",
+   "hybrid": "I need to go to school."
+  },
+  {
+   "glosses": [
+    "ME",
+    "NAME",
+    "COLTON"
+   ],
+   "category": "core",
+   "references": [
+    "My name is Colton."
+   ],
+   "builtin": "",
+   "rules": "My name is Colton.",
+   "t5_pretrained": "I name Colton.",
+   "t5": "My name is Colton.",
+   "t5_checked": "My name is Colton.",
+   "hybrid": "My name is Colton."
+  },
+  {
+   "glosses": [
+    "BAHAR",
+    "NEED",
+    "HELP"
+   ],
+   "category": "core",
+   "references": [
+    "Bahar needs help."
+   ],
+   "builtin": "",
+   "rules": "Bahar needs help.",
+   "t5_pretrained": "Bahar need help.",
+   "t5": "Bahar needs help.",
+   "t5_checked": "Bahar needs help.",
+   "hybrid": "Bahar needs help."
+  },
+  {
+   "glosses": [
+    "ME",
+    "NOT",
+    "LIKE",
+    "SCHOOL"
+   ],
+   "category": "core",
+   "references": [
+    "I do not like school."
+   ],
+   "builtin": "I do not like school.",
+   "rules": "I do not like school.",
+   "t5_pretrained": "I don't like school.",
+   "t5": "I do not like school.",
+   "t5_checked": "I do not like school.",
+   "hybrid": "I do not like school."
+  },
+  {
+   "glosses": [
+    "YOU",
+    "GO",
+    "HOME"
+   ],
+   "category": "core",
+   "references": [
+    "You go home.",
+    "You are going home."
+   ],
+   "builtin": "You go home.",
+   "rules": "You go home.",
+   "t5_pretrained": "You go home.",
+   "t5": "You go home.",
+   "t5_checked": "You go home.",
+   "hybrid": "You go home."
+  },
+  {
+   "glosses": [
+    "WATER",
+    "ME",
+    "WANT1"
+   ],
+   "category": "core",
+   "references": [
+    "I want water."
+   ],
+   "builtin": "",
+   "rules": "I want water.",
+   "t5_pretrained": "I want water.",
+   "t5": "I want water.",
+   "t5_checked": "I want water.",
+   "hybrid": "I want water."
+  },
+  {
+   "glosses": [
+    "ME",
+    "HUNGRY",
+    "ME",
+    "WANT1",
+    "GO",
+    "HOME"
+   ],
+   "category": "core",
+   "references": [
+    "I am hungry. I want to go home.",
+    "I am hungry and I want to go home."
+   ],
+   "builtin": "",
+   "rules": "I am hungry. I want to go home.",
+   "t5_pretrained": "I want to go home.",
+   "t5": "I am hungry. I want to go home.",
+   "t5_checked": "I am hungry. I want to go home.",
+   "hybrid": "I am hungry. I want to go home."
+  },
+  {
+   "glosses": [
+    "PLEASE",
+    "GO",
+    "HOME"
+   ],
+   "category": "core",
+   "references": [
+    "Please go home."
+   ],
+   "builtin": "",
+   "rules": "Please go home.",
+   "t5_pretrained": "Please go home.",
+   "t5": "Please go home.",
+   "t5_checked": "Please go home.",
+   "hybrid": "Please go home."
+  },
+  {
+   "glosses": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "category": "core",
+   "references": [
+    "I love you."
+   ],
+   "builtin": "I love you.",
+   "rules": "I love you.",
+   "t5_pretrained": "I love you.",
+   "t5": "I love you.",
+   "t5_checked": "I love you.",
+   "hybrid": "I love you."
+  },
+  {
+   "glosses": [
+    "YOU",
+    "HELP",
+    "ME"
+   ],
+   "category": "core",
+   "references": [
+    "You help me.",
+    "You are helping me."
+   ],
+   "builtin": "You help me.",
+   "rules": "You help me.",
+   "t5_pretrained": "You help me.",
+   "t5": "You help me.",
+   "t5_checked": "You help me.",
+   "hybrid": "You help me."
+  },
+  {
+   "glosses": [
+    "ME",
+    "THIRSTY",
+    "ME",
+    "NEED",
+    "WATER"
+   ],
+   "category": "core",
+   "references": [
+    "I am thirsty. I need water.",
+    "I am thirsty and I need water."
+   ],
+   "builtin": "",
+   "rules": "I am thirsty. I need water.",
+   "t5_pretrained": "I need water.",
+   "t5": "I am thirsty. I need water.",
+   "t5_checked": "I am thirsty. I need water.",
+   "hybrid": "I am thirsty. I need water."
+  },
+  {
+   "glosses": [
+    "ME",
+    "WANT1",
+    "YOU",
+    "HELP",
+    "ME"
+   ],
+   "category": "core",
+   "references": [
+    "I want you to help me."
+   ],
+   "builtin": "",
+   "rules": "I want you to help me.",
+   "t5_pretrained": "I want you help me.",
+   "t5": "Do I want you to help me?",
+   "t5_checked": "Do I want you to help me?",
+   "hybrid": "I want you to help me."
+  },
+  {
+   "glosses": [
+    "YOU",
+    "NOT",
+    "UNDERSTAND",
+    "ME"
+   ],
+   "category": "core",
+   "references": [
+    "You do not understand me."
+   ],
+   "builtin": "You do not understand me.",
+   "rules": "You do not understand me.",
+   "t5_pretrained": "You don't understand me.",
+   "t5": "You do not understand me.",
+   "t5_checked": "You do not understand me.",
+   "hybrid": "You do not understand me."
+  },
+  {
+   "glosses": [
+    "TOMORROW",
+    "ME",
+    "GO",
+    "STORE"
+   ],
+   "category": "extended",
+   "references": [
+    "Tomorrow I will go to the store.",
+    "I will go to the store tomorrow.",
+    "Tomorrow I am going to the store.",
+    "I am going to the store tomorrow."
+   ],
+   "builtin": "",
+   "rules": "Tomorrow I will go to the store.",
+   "t5_pretrained": "Tomorrow I go store.",
+   "t5": "Tomorrow I will go to the store.",
+   "t5_checked": "Tomorrow I will go to the store.",
+   "hybrid": "Tomorrow I will go to the store."
+  },
+  {
+   "glosses": [
+    "YESTERDAY",
+    "ME",
+    "EAT",
+    "PIZZA"
+   ],
+   "category": "extended",
+   "references": [
+    "Yesterday I ate pizza.",
+    "I ate pizza yesterday."
+   ],
+   "builtin": "",
+   "rules": "Yesterday I ate pizza.",
+   "t5_pretrained": "Yesterday I eat pizza.",
+   "t5": "Yesterday I ate pizza.",
+   "t5_checked": "Yesterday I ate pizza.",
+   "hybrid": "Yesterday I ate pizza."
+  },
+  {
+   "glosses": [
+    "YOUR",
+    "NAME",
+    "WHAT"
+   ],
+   "category": "extended",
+   "references": [
+    "What is your name?"
+   ],
+   "builtin": "",
+   "rules": "What is your name?",
+   "t5_pretrained": "Your name.",
+   "t5": "What is your name?",
+   "t5_checked": "What is your name?",
+   "hybrid": "What is your name?"
+  },
+  {
+   "glosses": [
+    "WHERE",
+    "BATHROOM"
+   ],
+   "category": "extended",
+   "references": [
+    "Where is the bathroom?"
+   ],
+   "builtin": "",
+   "rules": "Where is the bathroom?",
+   "t5_pretrained": "Where bathroom.",
+   "t5": "Where is the bathroom?",
+   "t5_checked": "Where is the bathroom?",
+   "hybrid": "Where is the bathroom?"
+  },
+  {
+   "glosses": [
+    "MY",
+    "MOTHER",
+    "SICK"
+   ],
+   "category": "extended",
+   "references": [
+    "My mother is sick."
+   ],
+   "builtin": "",
+   "rules": "My mother is sick.",
+   "t5_pretrained": "My mother sick.",
+   "t5": "My mother is sick.",
+   "t5_checked": "My mother is sick.",
+   "hybrid": "My mother is sick."
+  },
+  {
+   "glosses": [
+    "SHE",
+    "TEACHER"
+   ],
+   "category": "extended",
+   "references": [
+    "She is a teacher."
+   ],
+   "builtin": "",
+   "rules": "She is a teacher.",
+   "t5_pretrained": "She teacher.",
+   "t5": "She is a teacher.",
+   "t5_checked": "She is a teacher.",
+   "hybrid": "She is a teacher."
+  },
+  {
+   "glosses": [
+    "WE",
+    "LEARN",
+    "ASL"
+   ],
+   "category": "extended",
+   "references": [
+    "We learn ASL.",
+    "We are learning ASL."
+   ],
+   "builtin": "",
+   "rules": "We learn ASL.",
+   "t5_pretrained": "We learn asl.",
+   "t5": "We learn ASL.",
+   "t5_checked": "We learn ASL.",
+   "hybrid": "We learn ASL."
+  },
+  {
+   "glosses": [
+    "HE",
+    "NOT",
+    "LIKE",
+    "COFFEE"
+   ],
+   "category": "extended",
+   "references": [
+    "He does not like coffee."
+   ],
+   "builtin": "",
+   "rules": "He does not like coffee.",
+   "t5_pretrained": "He doesn't like coffee.",
+   "t5": "He does not like coffee.",
+   "t5_checked": "He does not like coffee.",
+   "hybrid": "He does not like coffee."
+  },
+  {
+   "glosses": [
+    "WHAT",
+    "YOU",
+    "WANT"
+   ],
+   "category": "extended",
+   "references": [
+    "What do you want?"
+   ],
+   "builtin": "",
+   "rules": "What do you want?",
+   "t5_pretrained": "What you want.",
+   "t5": "What do you want?",
+   "t5_checked": "What do you want?",
+   "hybrid": "What do you want?"
+  },
+  {
+   "glosses": [
+    "ME",
+    "CAN",
+    "HELP",
+    "YOU"
+   ],
+   "category": "extended",
+   "references": [
+    "I can help you."
+   ],
+   "builtin": "",
+   "rules": "I can help you.",
+   "t5_pretrained": "I can help you.",
+   "t5": "I can help you.",
+   "t5_checked": "I can help you.",
+   "hybrid": "I can help you."
+  },
+  {
+   "glosses": [
+    "GOOD",
+    "MORNING"
+   ],
+   "category": "extended",
+   "references": [
+    "Good morning."
+   ],
+   "builtin": "",
+   "rules": "Good morning.",
+   "t5_pretrained": "Good morning.",
+   "t5": "Good morning.",
+   "t5_checked": "Good morning.",
+   "hybrid": "Good morning."
+  },
+  {
+   "glosses": [
+    "HOW",
+    "YOU"
+   ],
+   "category": "extended",
+   "references": [
+    "How are you?"
+   ],
+   "builtin": "",
+   "rules": "How are you?",
+   "t5_pretrained": "How you.",
+   "t5": "How are you?",
+   "t5_checked": "How are you?",
+   "hybrid": "How are you?"
+  },
+  {
+   "glosses": [
+    "NICE",
+    "MEET",
+    "YOU"
+   ],
+   "category": "extended",
+   "references": [
+    "Nice to meet you."
+   ],
+   "builtin": "",
+   "rules": "Nice to meet you.",
+   "t5_pretrained": "Nice meet you.",
+   "t5": "Nice to meet you.",
+   "t5_checked": "Nice to meet you.",
+   "hybrid": "Nice to meet you."
+  },
+  {
+   "glosses": [
+    "ME",
+    "FINISH",
+    "EAT"
+   ],
+   "category": "extended",
+   "references": [
+    "I already ate.",
+    "I ate.",
+    "I have eaten.",
+    "I finished eating.",
+    "I have already eaten."
+   ],
+   "builtin": "",
+   "rules": "I already ate.",
+   "t5_pretrained": "I finish eat.",
+   "t5": "I already ate.",
+   "t5_checked": "I already ate.",
+   "hybrid": "I already ate."
+  },
+  {
+   "glosses": [
+    "THEY",
+    "HAPPY"
+   ],
+   "category": "extended",
+   "references": [
+    "They are happy."
+   ],
+   "builtin": "They are happy.",
+   "rules": "They are happy.",
+   "t5_pretrained": "They are happy.",
+   "t5": "They are happy.",
+   "t5_checked": "They are happy.",
+   "hybrid": "They are happy."
+  },
+  {
+   "glosses": [
+    "WHY",
+    "YOU",
+    "SAD"
+   ],
+   "category": "extended",
+   "references": [
+    "Why are you sad?"
+   ],
+   "builtin": "",
+   "rules": "Why are you sad?",
+   "t5_pretrained": "Why you sad.",
+   "t5": "Why are you sad?",
+   "t5_checked": "Why are you sad?",
+   "hybrid": "Why are you sad?"
+  },
+  {
+   "glosses": [
+    "MY",
+    "FRIEND",
+    "DEAF"
+   ],
+   "category": "extended",
+   "references": [
+    "My friend is deaf."
+   ],
+   "builtin": "",
+   "rules": "My friend is deaf.",
+   "t5_pretrained": "My friend deaf.",
+   "t5": "My friend is deaf.",
+   "t5_checked": "My friend is deaf.",
+   "hybrid": "My friend is deaf."
+  },
+  {
+   "glosses": [
+    "ME",
+    "HAVE",
+    "DOG"
+   ],
+   "category": "extended",
+   "references": [
+    "I have a dog."
+   ],
+   "builtin": "",
+   "rules": "I have a dog.",
+   "t5_pretrained": "I have a dog.",
+   "t5": "I have a dog.",
+   "t5_checked": "I have a dog.",
+   "hybrid": "I have a dog."
+  },
+  {
+   "glosses": [
+    "WHERE",
+    "YOU",
+    "LIVE"
+   ],
+   "category": "extended",
+   "references": [
+    "Where do you live?"
+   ],
+   "builtin": "",
+   "rules": "Where do you live?",
+   "t5_pretrained": "Where you live.",
+   "t5": "Where do you live?",
+   "t5_checked": "Where do you live?",
+   "hybrid": "Where do you live?"
+  },
+  {
+   "glosses": [
+    "SHE",
+    "WANT",
+    "LEARN",
+    "ASL"
+   ],
+   "category": "extended",
+   "references": [
+    "She wants to learn ASL."
+   ],
+   "builtin": "",
+   "rules": "She wants to learn ASL.",
+   "t5_pretrained": "I want to learn asl.",
+   "t5": "She wants to learn ASL.",
+   "t5_checked": "She wants to learn ASL.",
+   "hybrid": "She wants to learn ASL."
+  },
+  {
+   "glosses": [
+    "ME",
+    "TIRED",
+    "ME",
+    "WANT",
+    "SLEEP"
+   ],
+   "category": "extended",
+   "references": [
+    "I am tired. I want to sleep.",
+    "I am tired and I want to sleep."
+   ],
+   "builtin": "",
+   "rules": "I am tired. I want to sleep.",
+   "t5_pretrained": "I want sleep.",
+   "t5": "I am tired. I want to sleep.",
+   "t5_checked": "I am tired. I want to sleep.",
+   "hybrid": "I am tired. I want to sleep."
+  },
+  {
+   "glosses": [
+    "YOU",
+    "CAN",
+    "SIGN",
+    "YOU"
+   ],
+   "category": "extended",
+   "references": [
+    "Can you sign?"
+   ],
+   "builtin": "",
+   "rules": "Can you sign?",
+   "t5_pretrained": "You can sign you.",
+   "t5": "Do you can sign?",
+   "t5_checked": "Do you can sign?",
+   "hybrid": "Can you sign?"
+  },
+  {
+   "glosses": [
+    "ME",
+    "NOT",
+    "HAVE",
+    "MONEY"
+   ],
+   "category": "extended",
+   "references": [
+    "I do not have money.",
+    "I do not have any money."
+   ],
+   "builtin": "",
+   "rules": "I do not have money.",
+   "t5_pretrained": "I don't have money.",
+   "t5": "I do not have money.",
+   "t5_checked": "I do not have money.",
+   "hybrid": "I do not have money."
+  },
+  {
+   "glosses": [
+    "WHO",
+    "SHE"
+   ],
+   "category": "extended",
+   "references": [
+    "Who is she?"
+   ],
+   "builtin": "",
+   "rules": "Who is she?",
+   "t5_pretrained": "Who she.",
+   "t5": "Who is she?",
+   "t5_checked": "Who is she?",
+   "hybrid": "Who is she?"
+  },
+  {
+   "glosses": [
+    "ME",
+    "CANNOT",
+    "GO"
+   ],
+   "category": "extended",
+   "references": [
+    "I cannot go."
+   ],
+   "builtin": "",
+   "rules": "I cannot go.",
+   "t5_pretrained": "I cannot go.",
+   "t5": "I cannot go.",
+   "t5_checked": "I cannot go.",
+   "hybrid": "I cannot go."
+  },
+  {
+   "glosses": [
+    "TOMORROW",
+    "WE",
+    "VISIT",
+    "FAMILY"
+   ],
+   "category": "extended",
+   "references": [
+    "Tomorrow we will visit family.",
+    "We will visit family tomorrow.",
+    "Tomorrow we will visit our family.",
+    "We will visit our family tomorrow.",
+    "Tomorrow we are visiting family."
+   ],
+   "builtin": "",
+   "rules": "Tomorrow we will visit family.",
+   "t5_pretrained": "Tomorrow we visit family.",
+   "t5": "Tomorrow we will visit family.",
+   "t5_checked": "Tomorrow we will visit family.",
+   "hybrid": "Tomorrow we will visit family."
+  },
+  {
+   "glosses": [
+    "ME",
+    "RIDE",
+    "BIKE"
+   ],
+   "category": "oov",
+   "references": [
+    "I ride a bike.",
+    "I ride my bike.",
+    "I am riding a bike.",
+    "I am riding my bike."
+   ],
+   "builtin": "",
+   "rules": "I am a ride a bike.",
+   "t5_pretrained": "I ride bike.",
+   "t5": "I ride a bike.",
+   "t5_checked": "I ride a bike.",
+   "hybrid": "I ride a bike."
+  },
+  {
+   "glosses": [
+    "ME",
+    "WANT",
+    "HAMBURGER"
+   ],
+   "category": "oov",
+   "references": [
+    "I want a hamburger."
+   ],
+   "builtin": "",
+   "rules": "I want hamburger.",
+   "t5_pretrained": "I want hamburger.",
+   "t5": "I want a hamburger.",
+   "t5_checked": "I want a hamburger.",
+   "hybrid": "I want a hamburger."
+  },
+  {
+   "glosses": [
+    "SHE",
+    "DANCE"
+   ],
+   "category": "oov",
+   "references": [
+    "She dances.",
+    "She is dancing."
+   ],
+   "builtin": "",
+   "rules": "She is a dance.",
+   "t5_pretrained": "She dance.",
+   "t5": "She dances.",
+   "t5_checked": "She dances.",
+   "hybrid": "She dances."
+  },
+  {
+   "glosses": [
+    "ME",
+    "LIVE",
+    "DENTON"
+   ],
+   "category": "oov",
+   "references": [
+    "I live in Denton."
+   ],
+   "builtin": "",
+   "rules": "I live denton.",
+   "t5_pretrained": "I live denton.",
+   "t5": "I live in Dallas.",
+   "t5_checked": "I live denton.",
+   "hybrid": "I live denton."
+  },
+  {
+   "glosses": [
+    "MY",
+    "SISTER",
+    "NURSE"
+   ],
+   "category": "oov",
+   "references": [
+    "My sister is a nurse."
+   ],
+   "builtin": "",
+   "rules": "My sister is a nurse.",
+   "t5_pretrained": "My sister nurse.",
+   "t5": "My sister is a nurse.",
+   "t5_checked": "My sister is a nurse.",
+   "hybrid": "My sister is a nurse."
+  },
+  {
+   "glosses": [
+    "ME",
+    "LIKE",
+    "BASKETBALL"
+   ],
+   "category": "oov",
+   "references": [
+    "I like basketball."
+   ],
+   "builtin": "",
+   "rules": "I like basketball.",
+   "t5_pretrained": "I like basketball.",
+   "t5": "I like basketball.",
+   "t5_checked": "I like basketball.",
+   "hybrid": "I like basketball."
+  },
+  {
+   "glosses": [
+    "WE",
+    "TRAVEL",
+    "TEXAS",
+    "TOMORROW"
+   ],
+   "category": "oov",
+   "references": [
+    "We will travel to Texas tomorrow.",
+    "Tomorrow we will travel to Texas.",
+    "We are traveling to Texas tomorrow."
+   ],
+   "builtin": "",
+   "rules": "We will be a travel a texas tomorrow.",
+   "t5_pretrained": "We travel texas tomorrow.",
+   "t5": "We will travel to Texas tomorrow.",
+   "t5_checked": "We will travel to Texas tomorrow.",
+   "hybrid": "We will travel to Texas tomorrow."
+  },
+  {
+   "glosses": [
+    "YOU",
+    "FAVORITE",
+    "COLOR",
+    "WHAT"
+   ],
+   "category": "oov",
+   "references": [
+    "What is your favorite color?"
+   ],
+   "builtin": "",
+   "rules": "What are you a favorite a color?",
+   "t5_pretrained": "You favorite color.",
+   "t5": "What are you favorite color?",
+   "t5_checked": "What are you favorite color?",
+   "hybrid": "What are you favorite color?"
+  },
+  {
+   "glosses": [
+    "ME",
+    "NERVOUS",
+    "TEST"
+   ],
+   "category": "oov",
+   "references": [
+    "I am nervous about the test.",
+    "I am nervous about my test."
+   ],
+   "builtin": "",
+   "rules": "I am nervous test.",
+   "t5_pretrained": "I have a nervous test.",
+   "t5": "I am nervous.",
+   "t5_checked": "I am nervous test.",
+   "hybrid": "I am nervous test."
+  },
+  {
+   "glosses": [
+    "TEACHER",
+    "EXPLAIN",
+    "HOMEWORK"
+   ],
+   "category": "oov",
+   "references": [
+    "The teacher explains the homework.",
+    "The teacher explained the homework.",
+    "The teacher is explaining the homework."
+   ],
+   "builtin": "",
+   "rules": "The teacher is an explain homework.",
+   "t5_pretrained": "Teacher explain homework.",
+   "t5": "The teacher explains homework.",
+   "t5_checked": "The teacher explains homework.",
+   "hybrid": "The teacher explains homework."
+  },
+  {
+   "glosses": [
+    "WANT1",
+    "WATER"
+   ],
+   "category": "noisy",
+   "references": [
+    "I want water."
+   ],
+   "builtin": "",
+   "rules": "I want water.",
+   "t5_pretrained": "I want water.",
+   "t5": "I want water.",
+   "t5_checked": "I want water.",
+   "hybrid": "I want water."
+  },
+  {
+   "glosses": [
+    "HUNGRY"
+   ],
+   "category": "noisy",
+   "references": [
+    "I am hungry."
+   ],
+   "builtin": "",
+   "rules": "I am hungry.",
+   "t5_pretrained": "Hungry.",
+   "t5": "I am hungry.",
+   "t5_checked": "I am hungry.",
+   "hybrid": "I am hungry."
+  },
+  {
+   "glosses": [
+    "ME",
+    "ME",
+    "WANT1",
+    "WATER",
+    "WATER"
+   ],
+   "category": "noisy",
+   "references": [
+    "I want water."
+   ],
+   "builtin": "",
+   "rules": "I want water.",
+   "t5_pretrained": "I want water.",
+   "t5": "I want water.",
+   "t5_checked": "I want water.",
+   "hybrid": "I want water."
+  },
+  {
+   "glosses": [
+    "NOTUNDERSTAND"
+   ],
+   "category": "noisy",
+   "references": [
+    "I do not understand."
+   ],
+   "builtin": "",
+   "rules": "I do not understand.",
+   "t5_pretrained": "Not understand.",
+   "t5": "Do not understand.",
+   "t5_checked": "Do not understand.",
+   "hybrid": "I do not understand."
+  },
+  {
+   "glosses": [
+    "NEED",
+    "HELP"
+   ],
+   "category": "noisy",
+   "references": [
+    "I need help."
+   ],
+   "builtin": "",
+   "rules": "I need help.",
+   "t5_pretrained": "I need help.",
+   "t5": "I need help.",
+   "t5_checked": "I need help.",
+   "hybrid": "I need help."
+  },
+  {
+   "glosses": [
+    "ME",
+    "|",
+    "WANT1",
+    "|",
+    "WATER"
+   ],
+   "category": "noisy",
+   "references": [
+    "I want water."
+   ],
+   "builtin": "",
+   "rules": "I want water.",
+   "t5_pretrained": "I want water.",
+   "t5": "I want water.",
+   "t5_checked": "I want water.",
+   "hybrid": "I want water."
+  },
+  {
+   "glosses": [
+    "me",
+    "want1",
+    "water"
+   ],
+   "category": "noisy",
+   "references": [
+    "I want water."
+   ],
+   "builtin": "",
+   "rules": "I want water.",
+   "t5_pretrained": "I want water.",
+   "t5": "I want water.",
+   "t5_checked": "I want water.",
+   "hybrid": "I want water."
+  },
+  {
+   "glosses": [
+    "HELLO",
+    "HELLO"
+   ],
+   "category": "noisy",
+   "references": [
+    "Hello."
+   ],
+   "builtin": "",
+   "rules": "Hello.",
+   "t5_pretrained": "Hello hello.",
+   "t5": "Hello, hello.",
+   "t5_checked": "Hello, hello.",
+   "hybrid": "Hello."
+  },
+  {
+   "glosses": [
+    "THIRSTY",
+    "ME"
+   ],
+   "category": "noisy",
+   "references": [
+    "I am thirsty."
+   ],
+   "builtin": "",
+   "rules": "I am thirsty.",
+   "t5_pretrained": "I am thirsty.",
+   "t5": "Am I thirsty?",
+   "t5_checked": "Am I thirsty?",
+   "hybrid": "I am thirsty."
+  },
+  {
+   "glosses": [
+    "GO",
+    "HOME"
+   ],
+   "category": "noisy",
+   "references": [
+    "Go home.",
+    "I am going home.",
+    "I go home."
+   ],
+   "builtin": "",
+   "rules": "Go home.",
+   "t5_pretrained": "Go home.",
+   "t5": "Go home.",
+   "t5_checked": "Go home.",
+   "hybrid": "Go home."
+  },
+  {
+   "glosses": [
+    "YES"
+   ],
+   "category": "noisy",
+   "references": [
+    "Yes."
+   ],
+   "builtin": "Yes.",
+   "rules": "Yes.",
+   "t5_pretrained": "Yes.",
+   "t5": "Yes.",
+   "t5_checked": "Yes.",
+   "hybrid": "Yes."
+  },
+  {
+   "glosses": [
+    "LOVE",
+    "YOU"
+   ],
+   "category": "noisy",
+   "references": [
+    "I love you."
+   ],
+   "builtin": "",
+   "rules": "I love you.",
+   "t5_pretrained": "Love you.",
+   "t5": "I love you.",
+   "t5_checked": "I love you.",
+   "hybrid": "I love you."
+  }
+ ],
+ "stream_outputs": [
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "LOVE",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I help."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOT"
+   ],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "WATER"
+   ],
+   "intended": "I love you.",
+   "output": "I love water."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "LOVE",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME",
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go to school."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "LOVE"
+   ],
+   "intended": "Please help me.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HUNGRY",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not understand."
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "builtin",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "LOVE",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I love to want."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I need help.",
+   "output": "I love."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "I love."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I you."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I you."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOT"
+   ],
+   "intended": "I love you.",
+   "output": "I do not love."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "You."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "I love."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "WATER"
+   ],
+   "intended": "I love you.",
+   "output": "I love water."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "LOVE",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I love hungry."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME",
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I love."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I love to go home."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going home.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going home.",
+   "output": "Go."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Home."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I am home."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I love to go to school."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I am at school."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go to school."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go to school."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go to school."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going to school.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "LOVE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please love."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HUNGRY",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "I am hungry help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Help."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not love to understand."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "Me."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not understand."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not understand."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not understand."
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "rules",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "LOVE",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "Love want."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "Want."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I need help.",
+   "output": "Love."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help me."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "Need."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "Love."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOT"
+   ],
+   "intended": "I love you.",
+   "output": "Love not."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "You."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "Love you."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "Love."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "WATER"
+   ],
+   "intended": "I love you.",
+   "output": "I love water."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "LOVE",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "Love hungry."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "Hungry."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "Hungry."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME",
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "Hungry."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "Thirsty."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I am thirsty.",
+   "output": "Love."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Love go home."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going home.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going home.",
+   "output": "Go."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Home."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I am home."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Love go school."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Me school."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go school."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go school."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go school."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going to school.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "LOVE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please love."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HUNGRY",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Help."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I love not understand."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "I don't like coffee."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I don't understand."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "Not understand."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "Not understand."
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5_pretrained",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "LOVE",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I love to want."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I need help.",
+   "output": "I love."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "I love."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I am you."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I am you."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOT"
+   ],
+   "intended": "I love you.",
+   "output": "I do not love."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "You."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "I love."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "WATER"
+   ],
+   "intended": "I love you.",
+   "output": "I love water."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "LOVE",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I love to be hungry."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME",
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I love."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I love to go home."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going home.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going home.",
+   "output": "Go."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Home."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I am home."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I love to go to school."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I am at school."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go to school."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go to school."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go to school."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going to school.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "LOVE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please love."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HUNGRY",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "I am hungry and help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Help."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not love to understand."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "I am."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not understand."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "Do not understand."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "Do not understand."
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "LOVE",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I love to want."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I need help.",
+   "output": "I love."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "I love."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I am you."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I am you."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOT"
+   ],
+   "intended": "I love you.",
+   "output": "I do not love."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "You."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "I love."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "WATER"
+   ],
+   "intended": "I love you.",
+   "output": "I love water."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "LOVE",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I love to be hungry."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME",
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I love."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I love to go home."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going home.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going home.",
+   "output": "Go."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Home."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I am home."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I love to go to school."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I am at school."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go to school."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go to school."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go to school."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going to school.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "LOVE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please love."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HUNGRY",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "I am hungry and help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Help."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not love to understand."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "I am."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not understand."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "Do not understand."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "Do not understand."
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "t5_checked",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "LOVE",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I love to want."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "ME",
+    "WANT1"
+   ],
+   "intended": "I want water.",
+   "output": "I want."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "WANT1",
+    "WATER"
+   ],
+   "recognized": [
+    "WANT1",
+    "WATER"
+   ],
+   "intended": "I want water.",
+   "output": "I want water."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I need help.",
+   "output": "I love."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED"
+   ],
+   "intended": "I need help.",
+   "output": "I need."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "Help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [],
+   "intended": "I need help.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NEED",
+    "HELP"
+   ],
+   "recognized": [
+    "NEED",
+    "HELP"
+   ],
+   "intended": "I need help.",
+   "output": "I need help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "I love."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I am you."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I am you."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOT"
+   ],
+   "intended": "I love you.",
+   "output": "I do not love."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "You."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE",
+    "YOU"
+   ],
+   "intended": "I love you.",
+   "output": "I love you."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I love you.",
+   "output": "I love."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [
+    "ME",
+    "LOVE",
+    "WATER"
+   ],
+   "intended": "I love you.",
+   "output": "I love water."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "LOVE",
+    "YOU"
+   ],
+   "recognized": [],
+   "intended": "I love you.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "LOVE",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I love hungry."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME",
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am hungry.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "HUNGRY"
+   ],
+   "recognized": [],
+   "intended": "I am hungry.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME",
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "HUNGRY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am hungry."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "THIRSTY"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am thirsty."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [],
+   "intended": "I am thirsty.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "THIRSTY"
+   ],
+   "recognized": [
+    "LOVE"
+   ],
+   "intended": "I am thirsty.",
+   "output": "I love."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I love to go home."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going home.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I go home."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going home.",
+   "output": "Go."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Home."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "GO",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "Go home."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [
+    "ME",
+    "HOME"
+   ],
+   "intended": "I am going home.",
+   "output": "I am home."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "HOME"
+   ],
+   "recognized": [],
+   "intended": "I am going home.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "LOVE",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I love to go to school."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I am at school."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "I go to school."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go to school."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO",
+    "SCHOOL"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go to school."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "GO"
+   ],
+   "intended": "I am going to school.",
+   "output": "Go."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I am going to school.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "GO",
+    "SCHOOL"
+   ],
+   "recognized": [],
+   "intended": "I am going to school.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "LOVE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please love."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HUNGRY",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "I am hungry and help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE"
+   ],
+   "intended": "Please help me.",
+   "output": "Please."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "intended": "Please help me.",
+   "output": "Please help me."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "PLEASE",
+    "HELP",
+    "ME"
+   ],
+   "recognized": [
+    "HELP"
+   ],
+   "intended": "Please help me.",
+   "output": "Help."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "LOVE",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not love to understand."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME"
+   ],
+   "intended": "I don't understand.",
+   "output": "I am."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not understand."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not understand."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [
+    "NOTUNDERSTAND"
+   ],
+   "intended": "I don't understand.",
+   "output": "I do not understand."
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  },
+  {
+   "system": "hybrid",
+   "signed": [
+    "ME",
+    "NOTUNDERSTAND"
+   ],
+   "recognized": [],
+   "intended": "I don't understand.",
+   "output": ""
+  }
+ ]
+}

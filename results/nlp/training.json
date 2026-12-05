@@ -1,0 +1,48 @@
+{
+  "base": "google/flan-t5-small",
+  "pairs": 5975,
+  "validation_pairs": 300,
+  "epochs": 6,
+  "batch": 32,
+  "learning_rate": 0.0005,
+  "seed": 0,
+  "device": "cpu",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.434,
+      "validation_loss": 0.0638,
+      "minutes": 4.7
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0747,
+      "validation_loss": 0.0491,
+      "minutes": 9.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0389,
+      "validation_loss": 0.0376,
+      "minutes": 14.1
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0246,
+      "validation_loss": 0.0315,
+      "minutes": 19.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0179,
+      "validation_loss": 0.0325,
+      "minutes": 23.8
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0117,
+      "validation_loss": 0.0341,
+      "minutes": 28.6
+    }
+  ]
+}
