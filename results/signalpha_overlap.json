@@ -1,0 +1,77 @@
+{
+  "course_members": 28,
+  "byte_identical_named_matches": 28,
+  "classes": {
+    "A": {
+      "members": 10,
+      "unique": 10,
+      "additional_unique": 8
+    },
+    "B": {
+      "members": 10,
+      "unique": 10,
+      "additional_unique": 8
+    },
+    "C": {
+      "members": 10,
+      "unique": 10,
+      "additional_unique": 8
+    },
+    "D": {
+      "members": 10,
+      "unique": 10,
+      "additional_unique": 8
+    },
+    "E": {
+      "members": 10,
+      "unique": 10,
+      "additional_unique": 8
+    },
+    "F": {
+      "members": 10,
+      "unique": 10,
+      "additional_unique": 8
+    },
+    "G": {
+      "members": 10,
+      "unique": 10,
+      "additional_unique": 8
+    },
+    "H": {
+      "members": 10,
+      "unique": 9,
+      "additional_unique": 8
+    },
+    "HELLO": {
+      "members": 10,
+      "unique": 9,
+      "additional_unique": 7
+    },
+    "I": {
+      "members": 10,
+      "unique": 10,
+      "additional_unique": 8
+    },
+    "NO": {
+      "members": 5,
+      "unique": 5,
+      "additional_unique": 3
+    },
+    "SORRY": {
+      "members": 10,
+      "unique": 9,
+      "additional_unique": 7
+    },
+    "THANKYOU": {
+      "members": 10,
+      "unique": 10,
+      "additional_unique": 8
+    },
+    "YES": {
+      "members": 5,
+      "unique": 5,
+      "additional_unique": 3
+    }
+  },
+  "signer_metadata_members": []
+}

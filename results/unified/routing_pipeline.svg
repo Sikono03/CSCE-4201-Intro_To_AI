@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="302.4pt" viewBox="0 0 864 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4
+L 864 302.4
+L 864 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.24 190.512
+L 174.978 190.512
+L 174.978 112.212
+L 30.24 112.212
+z
+" clip-path="url(#pe7fdd799a5)" style="fill: #ffffff; stroke: #a9bbc2; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 195.174 190.512
+L 341.9316 190.512
+L 341.9316 112.212
+L 195.174 112.212
+z
+" clip-path="url(#pe7fdd799a5)" style="fill: #ffffff; stroke: #a9bbc2; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 362.8008 190.512
+L 510.9048 190.512
+L 510.9048 112.212
+L 362.8008 112.212
+z
+" clip-path="url(#pe7fdd799a5)" style="fill: #e8f4f0; stroke: #08786e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 531.774 190.512
+L 671.7996 190.512
+L 671.7996 112.212
+L 531.774 112.212
+z
+" clip-path="url(#pe7fdd799a5)" style="fill: #ffffff; stroke: #a9bbc2; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 692.6688 190.512
+L 838.08 190.512
+L 838.08 112.212
+L 692.6688 112.212
+z
+" clip-path="url(#pe7fdd799a5)" style="fill: #ffffff; stroke: #a9bbc2; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 174.978 151.362
+Q 185.076 151.362 193.496949 151.362
+" clip-path="url(#pe7fdd799a5)" style="fill: none; stroke: #08786e; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 187.896949 148.562
+L 193.496949 151.362
+L 187.896949 154.162
+z
+" clip-path="url(#pe7fdd799a5)" style="fill: #08786e; stroke: #08786e; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 341.9316 151.362
+Q 352.3662 151.362 361.123749 151.362
+" clip-path="url(#pe7fdd799a5)" style="fill: none; stroke: #08786e; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 355.523749 148.562
+L 361.123749 151.362
+L 355.523749 154.162
+z
+" clip-path="url(#pe7fdd799a5)" style="fill: #08786e; stroke: #08786e; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 510.9048 151.362
+Q 521.3394 151.362 530.096949 151.362
+" clip-path="url(#pe7fdd799a5)" style="fill: none; stroke: #08786e; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 524.496949 148.562
+L 530.096949 151.362
+L 524.496949 154.162
+z
+" clip-path="url(#pe7fdd799a5)" style="fill: #08786e; stroke: #08786e; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 671.7996 151.362
+Q 682.2342 151.362 690.991749 151.362
+" clip-path="url(#pe7fdd799a5)" style="fill: none; stroke: #08786e; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 685.391749 148.562
+L 690.991749 151.362
+L 685.391749 154.162
+z
+" clip-path="url(#pe7fdd799a5)" style="fill: #08786e; stroke: #08786e; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b3b" x="30.24" y="30.78" transform="rotate(-0 30.24 30.78)">Automatic routing in the desktop application</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3b" x="102.609" y="141.638188" transform="rotate(-0 102.609 141.638188)">Camera worker</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(66.05275 161.263586)">MediaPipe and</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(38.662906 173.601164)">rolling landmark windows</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3b" x="268.5528" y="141.638188" transform="rotate(-0 268.5528 141.638188)">Experts</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(233.543425 161.263586)">A–I, 17 words,</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(219.961394 173.601164)">and five word signs</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3b" x="436.8528" y="141.587406" transform="rotate(-0 436.8528 141.587406)">Routing</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(374.250456 161.263586)">Hand movement, scores,</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(391.278581 173.601164)">and disagreement</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3b" x="601.7868" y="141.638188" transform="rotate(-0 601.7868 141.638188)">Acceptance</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(555.082112 161.263586)">Stable predictions,</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(544.194612 173.601164)">pauses or confirmation</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3b" x="765.3744" y="141.638188" transform="rotate(-0 765.3744 141.638188)">Transcript</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(728.279869 161.263586)">Letters, words,</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172b3b" transform="translate(707.245494 173.601164)">and English refinement</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b3b" x="30.24" y="243.756" transform="rotate(-0 30.24 243.756)">The Qt main thread draws the latest preview and receives accepted tokens in order.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe7fdd799a5">
+   <rect x="30.24" y="15.12" width="807.84" height="263.088"/>
+  </clipPath>
+ </defs>
+</svg>

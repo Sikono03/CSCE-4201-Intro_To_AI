@@ -1,0 +1,93 @@
+{
+  "source": "CLERC \u00c9p\u00e9e v0.4 (CC BY-NC-SA 4.0)",
+  "revision": "9037c3f0278a900ac26eb4ba065a44d791d28f98",
+  "metadata_sha256": "e3d275171fd0a7e76b87a701d819ac2838e660f7086ea9add2df0476f7109255",
+  "protocol": "Uncut published keypoints; exact vocabulary coverage except pronoun I is mapped to ME",
+  "signers": 2,
+  "settings": {
+    "threshold": 0.95,
+    "agreement": 2,
+    "min_frames": 6,
+    "stride": 2
+  },
+  "summary": {
+    "streams": 4,
+    "reference_tokens": 14,
+    "exact_matches": 0,
+    "word_error_rate": 1.0,
+    "word_accuracy": 0.0,
+    "edits": {
+      "substitutions": 0,
+      "deletions": 14,
+      "insertions": 0
+    }
+  },
+  "attempts": [
+    {
+      "reference": [
+        "HUNGRY",
+        "YOU"
+      ],
+      "actual": [],
+      "source_english": "Are you hungry?",
+      "english": null,
+      "edits": {
+        "substitutions": 0,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "compute_ms": 1273.34025001619
+    },
+    {
+      "reference": [
+        "YOU",
+        "NEED",
+        "HELP"
+      ],
+      "actual": [],
+      "source_english": "Do you need to help?",
+      "english": null,
+      "edits": {
+        "substitutions": 0,
+        "deletions": 3,
+        "insertions": 0
+      },
+      "compute_ms": 1171.0609999718145
+    },
+    {
+      "reference": [
+        "YOU",
+        "HUNGRY",
+        "YOU",
+        "HUNGRY"
+      ],
+      "actual": [],
+      "source_english": "Are you hungry?",
+      "english": null,
+      "edits": {
+        "substitutions": 0,
+        "deletions": 4,
+        "insertions": 0
+      },
+      "compute_ms": 1676.1185830109753
+    },
+    {
+      "reference": [
+        "NEED",
+        "HELP",
+        "YOU",
+        "NEED",
+        "HELP"
+      ],
+      "actual": [],
+      "source_english": "Do you need to help?",
+      "english": null,
+      "edits": {
+        "substitutions": 0,
+        "deletions": 5,
+        "insertions": 0
+      },
+      "compute_ms": 1775.1255830517039
+    }
+  ]
+}

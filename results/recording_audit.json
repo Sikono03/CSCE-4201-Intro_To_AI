@@ -1,0 +1,86 @@
+{
+  "splits": {
+    "train": {
+      "X_shape": [
+        14,
+        30,
+        225
+      ],
+      "y_shape": [
+        14
+      ],
+      "class_counts": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "E": 1,
+        "F": 1,
+        "G": 1,
+        "H": 1,
+        "HELLO": 1,
+        "I": 1,
+        "NO": 1,
+        "SORRY": 1,
+        "THANKYOU": 1,
+        "YES": 1
+      },
+      "missing_classes": [],
+      "empty_sequences": 0,
+      "empty_recordings": [],
+      "invalid_labels": 0,
+      "nonfinite_values": 0,
+      "no_hand_sequences": 0,
+      "hand_frames_min": 1,
+      "hand_frames_max": 30
+    },
+    "test": {
+      "X_shape": [
+        13,
+        30,
+        225
+      ],
+      "y_shape": [
+        13
+      ],
+      "class_counts": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "E": 1,
+        "F": 1,
+        "G": 1,
+        "H": 0,
+        "HELLO": 1,
+        "I": 1,
+        "NO": 1,
+        "SORRY": 1,
+        "THANKYOU": 1,
+        "YES": 1
+      },
+      "missing_classes": [
+        "H"
+      ],
+      "empty_sequences": 0,
+      "empty_recordings": [],
+      "invalid_labels": 0,
+      "nonfinite_values": 0,
+      "no_hand_sequences": 0,
+      "hand_frames_min": 13,
+      "hand_frames_max": 30
+    }
+  },
+  "shared_recordings": {},
+  "duplicate_sequences": [],
+  "signer_ids_available": false,
+  "excluded": [
+    {
+      "recording": "H_clip2.avi",
+      "label": "H",
+      "identical_to": "H_clip1.avi",
+      "video_sha256": "9a182d546da094c36a0b4db47e136909db51f30987588b8af2376f9773d1548c"
+    }
+  ],
+  "archive_sha256": "be33651ac8dba5681a8b30420d50e5536e4ffdcfe3748957a6a48bde3c9532b4"
+}

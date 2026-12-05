@@ -1,0 +1,16 @@
+{
+  "protocol": "Frozen benchmark decisions compared after skipping ineligible expert calls",
+  "decisions_unchanged": true,
+  "inference_ms": {
+    "hybrid": {
+      "median": 91.40939600183628,
+      "p95": 121.31626422633417,
+      "windows": 50
+    },
+    "joint": {
+      "median": 31.448895490029827,
+      "p95": 34.08589828759432,
+      "windows": 50
+    }
+  }
+}

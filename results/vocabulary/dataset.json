@@ -1,0 +1,86 @@
+{
+  "source": "ASL Citizen v1.0",
+  "splits": {
+    "train": {
+      "samples": 243,
+      "signers": 24,
+      "classes": {
+        "GO": 15,
+        "HELP": 13,
+        "HOME": 14,
+        "HUNGRY": 15,
+        "LIKE": 15,
+        "LOVE": 12,
+        "ME": 13,
+        "NEED": 15,
+        "NOT": 14,
+        "NOTUNDERSTAND": 14,
+        "PLEASE": 14,
+        "SCHOOL": 16,
+        "THIRSTY": 14,
+        "UNDERSTAND": 14,
+        "WANT1": 16,
+        "WATER": 14,
+        "YOU": 15
+      }
+    },
+    "val": {
+      "samples": 67,
+      "signers": 5,
+      "classes": {
+        "GO": 3,
+        "HELP": 5,
+        "HOME": 4,
+        "HUNGRY": 4,
+        "LIKE": 3,
+        "LOVE": 5,
+        "ME": 5,
+        "NEED": 3,
+        "NOT": 4,
+        "NOTUNDERSTAND": 5,
+        "PLEASE": 4,
+        "SCHOOL": 3,
+        "THIRSTY": 3,
+        "UNDERSTAND": 4,
+        "WANT1": 4,
+        "WATER": 4,
+        "YOU": 4
+      }
+    },
+    "test": {
+      "samples": 208,
+      "signers": 11,
+      "classes": {
+        "GO": 13,
+        "HELP": 13,
+        "HOME": 13,
+        "HUNGRY": 12,
+        "LIKE": 12,
+        "LOVE": 12,
+        "ME": 13,
+        "NEED": 12,
+        "NOT": 12,
+        "NOTUNDERSTAND": 11,
+        "PLEASE": 13,
+        "SCHOOL": 11,
+        "THIRSTY": 11,
+        "UNDERSTAND": 14,
+        "WANT1": 12,
+        "WATER": 12,
+        "YOU": 12
+      }
+    }
+  },
+  "exclusions": [
+    {
+      "split": "train",
+      "label": "LOVE",
+      "reason": "unreadable_or_no_usable_hand_landmarks"
+    },
+    {
+      "split": "test",
+      "label": "THIRSTY",
+      "reason": "unreadable_or_no_usable_hand_landmarks"
+    }
+  ]
+}

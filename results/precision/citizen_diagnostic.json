@@ -1,0 +1,350 @@
+{
+  "source": "Historical signer-independent ASL Citizen test landmarks, original preparation (not webcam tracks). Excluded from all current training and routing selection.",
+  "before": {
+    "categories": {
+      "word": {
+        "total": 219,
+        "correct": 137
+      },
+      "focus": {
+        "total": 48,
+        "correct": 17
+      }
+    },
+    "per_class": {
+      "GO": {
+        "total": 13,
+        "correct": 8,
+        "GO": 8,
+        "<missed>": 5
+      },
+      "HELP": {
+        "total": 13,
+        "correct": 11,
+        "NOTUNDERSTAND": 1,
+        "HELP": 11,
+        "<missed>": 1
+      },
+      "HOME": {
+        "total": 13,
+        "correct": 11,
+        "HOME": 11,
+        "<missed>": 2
+      },
+      "HUNGRY": {
+        "total": 12,
+        "correct": 4,
+        "HUNGRY": 4,
+        "<missed>": 7,
+        "PLEASE": 1
+      },
+      "LIKE": {
+        "total": 12,
+        "correct": 6,
+        "LIKE": 6,
+        "<missed>": 3,
+        "THANKYOU": 3
+      },
+      "LOVE": {
+        "total": 12,
+        "correct": 9,
+        "<missed>": 2,
+        "LOVE": 9,
+        "HUNGRY": 1
+      },
+      "ME": {
+        "total": 13,
+        "correct": 5,
+        "SORRY": 2,
+        "ME": 5,
+        "<missed>": 5,
+        "THIRSTY": 1
+      },
+      "NEED": {
+        "total": 12,
+        "correct": 6,
+        "NEED": 6,
+        "NO": 1,
+        "<missed>": 4,
+        "YOU": 1
+      },
+      "NOT": {
+        "total": 12,
+        "correct": 4,
+        "<missed>": 3,
+        "YES": 2,
+        "NOT": 4,
+        "HELP": 2,
+        "HOME": 1
+      },
+      "NOTUNDERSTAND": {
+        "total": 11,
+        "correct": 5,
+        "NOTUNDERSTAND": 5,
+        "<missed>": 6
+      },
+      "PLEASE": {
+        "total": 13,
+        "correct": 8,
+        "<missed>": 3,
+        "THANKYOU": 1,
+        "PLEASE": 8,
+        "HUNGRY": 1
+      },
+      "SCHOOL": {
+        "total": 11,
+        "correct": 7,
+        "SCHOOL": 7,
+        "<missed>": 3,
+        "THANKYOU": 1
+      },
+      "THIRSTY": {
+        "total": 11,
+        "correct": 3,
+        "<missed>": 5,
+        "THIRSTY": 3,
+        "HUNGRY": 1,
+        "LOVE": 1,
+        "PLEASE": 1
+      },
+      "UNDERSTAND": {
+        "total": 14,
+        "correct": 9,
+        "<missed>": 2,
+        "UNDERSTAND": 9,
+        "HOME": 2,
+        "NOT": 1
+      },
+      "WANT1": {
+        "total": 12,
+        "correct": 9,
+        "<missed>": 2,
+        "WANT1": 9,
+        "THANKYOU": 1
+      },
+      "WATER": {
+        "total": 12,
+        "correct": 8,
+        "WATER": 8,
+        "HOME": 1,
+        "<missed>": 3
+      },
+      "YOU": {
+        "total": 12,
+        "correct": 5,
+        "YOU": 5,
+        "<missed>": 5,
+        "HOME": 1,
+        "THIRSTY": 1
+      },
+      "HELLO": {
+        "total": 14,
+        "correct": 13,
+        "HELLO": 13,
+        "<missed>": 1
+      },
+      "NO": {
+        "total": 11,
+        "correct": 6,
+        "<missed>": 4,
+        "NO": 6,
+        "WATER": 1
+      },
+      "SORRY": {
+        "total": 12,
+        "correct": 5,
+        "<missed>": 3,
+        "SORRY": 5,
+        "THIRSTY": 2,
+        "ME": 2
+      },
+      "THANKYOU": {
+        "total": 12,
+        "correct": 7,
+        "THANKYOU": 7,
+        "<missed>": 5
+      },
+      "YES": {
+        "total": 10,
+        "correct": 5,
+        "<missed>": 3,
+        "YES": 5,
+        "NO": 1,
+        "NOT": 1
+      }
+    }
+  },
+  "after": {
+    "categories": {
+      "word": {
+        "total": 219,
+        "correct": 133
+      },
+      "focus": {
+        "total": 48,
+        "correct": 26
+      }
+    },
+    "per_class": {
+      "GO": {
+        "total": 13,
+        "correct": 8,
+        "GO": 8,
+        "<missed>": 5
+      },
+      "HELP": {
+        "total": 13,
+        "correct": 11,
+        "NOTUNDERSTAND": 1,
+        "HELP": 11,
+        "<missed>": 1
+      },
+      "HOME": {
+        "total": 13,
+        "correct": 11,
+        "HOME": 11,
+        "<missed>": 2
+      },
+      "HUNGRY": {
+        "total": 12,
+        "correct": 6,
+        "HUNGRY": 6,
+        "<missed>": 6
+      },
+      "LIKE": {
+        "total": 12,
+        "correct": 6,
+        "LIKE": 6,
+        "<missed>": 3,
+        "THANKYOU": 3
+      },
+      "LOVE": {
+        "total": 12,
+        "correct": 8,
+        "<missed>": 2,
+        "LOVE": 8,
+        "SORRY": 1,
+        "HUNGRY": 1
+      },
+      "ME": {
+        "total": 13,
+        "correct": 5,
+        "SORRY": 2,
+        "ME": 5,
+        "<missed>": 5,
+        "HUNGRY": 1
+      },
+      "NEED": {
+        "total": 12,
+        "correct": 6,
+        "NEED": 6,
+        "NO": 1,
+        "<missed>": 4,
+        "YOU": 1
+      },
+      "NOT": {
+        "total": 12,
+        "correct": 4,
+        "<missed>": 3,
+        "YES": 2,
+        "NOT": 4,
+        "HELP": 2,
+        "HOME": 1
+      },
+      "NOTUNDERSTAND": {
+        "total": 11,
+        "correct": 5,
+        "NOTUNDERSTAND": 5,
+        "<missed>": 6
+      },
+      "PLEASE": {
+        "total": 13,
+        "correct": 8,
+        "<missed>": 3,
+        "THANKYOU": 1,
+        "PLEASE": 8,
+        "HUNGRY": 1
+      },
+      "SCHOOL": {
+        "total": 11,
+        "correct": 7,
+        "SCHOOL": 7,
+        "<missed>": 3,
+        "THANKYOU": 1
+      },
+      "THIRSTY": {
+        "total": 11,
+        "correct": 6,
+        "<missed>": 4,
+        "THIRSTY": 6,
+        "PLEASE": 1
+      },
+      "UNDERSTAND": {
+        "total": 14,
+        "correct": 8,
+        "<missed>": 2,
+        "UNDERSTAND": 8,
+        "T": 1,
+        "HOME": 2,
+        "NOT": 1
+      },
+      "WANT1": {
+        "total": 12,
+        "correct": 9,
+        "<missed>": 2,
+        "WANT1": 9,
+        "THANKYOU": 1
+      },
+      "WATER": {
+        "total": 12,
+        "correct": 8,
+        "WATER": 8,
+        "HOME": 1,
+        "<missed>": 3
+      },
+      "YOU": {
+        "total": 12,
+        "correct": 4,
+        "YOU": 4,
+        "X": 1,
+        "<missed>": 5,
+        "HOME": 1,
+        "THIRSTY": 1
+      },
+      "HELLO": {
+        "total": 14,
+        "correct": 13,
+        "HELLO": 13,
+        "<missed>": 1
+      },
+      "NO": {
+        "total": 11,
+        "correct": 5,
+        "<missed>": 4,
+        "NO": 5,
+        "WATER": 1,
+        "N": 1
+      },
+      "SORRY": {
+        "total": 12,
+        "correct": 9,
+        "<missed>": 3,
+        "SORRY": 9
+      },
+      "THANKYOU": {
+        "total": 12,
+        "correct": 7,
+        "THANKYOU": 7,
+        "<missed>": 5
+      },
+      "YES": {
+        "total": 10,
+        "correct": 5,
+        "<missed>": 3,
+        "YES": 5,
+        "NO": 1,
+        "NOT": 1
+      }
+    }
+  }
+}
