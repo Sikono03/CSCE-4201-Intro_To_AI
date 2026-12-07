@@ -86,6 +86,16 @@ python -m pytest -q tests/test_nlp_refinement.py
 
 Without the T5 checkpoint the refiner still runs and shows rule-based sentences.
 
+For an offline macOS rehearsal, launch Colton’s refiner with T5 disabled.
+
+```bash
+ASL_NLP_T5=off python app.py --refiner asl_nlp:refine
+```
+
+In a checkout with the local demo set, choose **Replay video**, open
+`data/research/nlp_demo/sequences/me-want-water.mp4`, then click **Finalize**.
+The recognizer emits `ME WANT1 WATER`, and the refiner displays “I want water.”
+
 | System | Test sentences matching a reference (169) | Unseen words (30) |
 | --- | --- | --- |
 | Rule-based converter | 151 (89.3%) | 13 |

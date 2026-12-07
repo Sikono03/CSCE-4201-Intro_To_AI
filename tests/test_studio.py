@@ -124,6 +124,26 @@ def test_studio_refines_and_copies_without_changing_raw_tokens(application):
     window.close()
 
 
+@pytest.mark.parametrize(("tokens", "english"), [
+    (("ME", "WANT1", "WATER"), "I want water."),
+    (("WATER", "ME", "WANT1"), "I want water."),
+    (("I",), "I"),
+])
+def test_studio_finalizes_with_coltons_refiner(application, monkeypatch, tokens, english):
+    monkeypatch.setenv("ASL_NLP_T5", "off")
+    window = app.Studio(refiner="asl_nlp:refine")
+    for token in tokens:
+        window.accept(0, token)
+    window.finalize.click()
+    for _ in range(70):
+        if window.refinement is None:
+            break
+        QTest.qWait(10)
+    assert window.raw.toPlainText() == " ".join(tokens)
+    assert window.english.toPlainText() == english
+    window.close()
+
+
 def test_qimage_keeps_owned_pixels_and_mirror_is_preview_only():
     array = np.zeros((2, 2, 3), dtype=np.uint8)
     array[0, 0] = [5, 20, 250]
