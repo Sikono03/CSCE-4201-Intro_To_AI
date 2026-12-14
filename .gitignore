@@ -14,3 +14,4 @@ recordings/
 .env.*
 *.keras
 !/model.keras
+data/nlp/
