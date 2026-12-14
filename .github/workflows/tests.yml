@@ -15,7 +15,7 @@ jobs:
     env:
       QT_QPA_PLATFORM: offscreen
       MPLBACKEND: Agg
-      MPLCONFIGDIR: ${{ runner.temp }}/matplotlib
+      MPLCONFIGDIR: /tmp/matplotlib
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
