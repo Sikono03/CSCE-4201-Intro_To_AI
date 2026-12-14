@@ -13,7 +13,11 @@ from landmarks import make_holistic, mp_drawing, mp_holistic, process_frame
 from paused_data import camera_input
 from paused_recognition import ADAPT, PROFILE, PausedRecognition, PausedStream, load_adaptation, open_paused
 from precision_recognition import DIRECTORY as PRECISION, load_precision
-from unified_recognition import SignStream, open_recognizer
+from predict import Predictor
+from unified_recognition import ROOT, ROUTER, SignStream, open_recognizer
+
+
+BUNDLED_SETTINGS = {"window": 30, "step": 5, "agreement": 3, "release": 8, "transitions": False}
 
 
 @dataclass(frozen=True)
@@ -56,7 +60,14 @@ def open_desktop_recognizer():
     adapted = ADAPT / "profile.json"
     if adapted.exists() and json.loads(adapted.read_text(encoding="utf-8"))["deploy"]:
         return load_adaptation()
-    return open_paused() if PROFILE.exists() else open_recognizer()
+    if PROFILE.exists():
+        return open_paused()
+    if ROUTER.exists():
+        return open_recognizer()
+    # A fresh clone includes the original 14-label checkpoint but intentionally
+    # excludes the larger research checkpoints. Keep the desktop usable in that
+    # reproducible configuration instead of failing on a missing router profile.
+    return Predictor.load(ROOT / "model.keras", ROOT / "data/labels.json"), dict(BUNDLED_SETTINGS)
 
 
 class CaptureThread(QThread):

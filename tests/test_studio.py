@@ -15,6 +15,7 @@ from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QApplication
 
 import app
+import studio_worker
 from studio_worker import Preview, image_for
 
 
@@ -151,3 +152,24 @@ def test_qimage_keeps_owned_pixels_and_mirror_is_preview_only():
     assert array[0, 0].tolist() == [5, 20, 250]
     array[:] = 0
     assert image.pixelColor(1, 0).getRgb() == (250, 20, 5, 255)
+
+
+def test_desktop_falls_back_to_the_bundled_checkpoint(tmp_path, monkeypatch):
+    monkeypatch.setattr(studio_worker, "PRECISION", tmp_path / "precision")
+    monkeypatch.setattr(studio_worker, "ADAPT", tmp_path / "adapt")
+    monkeypatch.setattr(studio_worker, "PROFILE", tmp_path / "paused.json")
+    monkeypatch.setattr(studio_worker, "ROUTER", tmp_path / "router.json")
+    loaded = object()
+    calls = []
+
+    def load(checkpoint, labels):
+        calls.append((checkpoint, labels))
+        return loaded
+
+    monkeypatch.setattr(studio_worker.Predictor, "load", staticmethod(load))
+    recognizer, settings = studio_worker.open_desktop_recognizer()
+    assert recognizer is loaded
+    assert calls == [(studio_worker.ROOT / "model.keras", studio_worker.ROOT / "data/labels.json")]
+    assert settings == studio_worker.BUNDLED_SETTINGS
+    settings["window"] = 1
+    assert studio_worker.BUNDLED_SETTINGS["window"] == 30

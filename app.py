@@ -108,8 +108,9 @@ class Studio(QMainWindow):
         self.worker = self.refinement = None
         self.generation = self.revision = 0
         self.closing = self.capture_failed = self.is_replay = False
-        self.available_labels = sorted({*load_labels(ROOT / "data/labels.json"),
-                                        *load_labels(ROOT / "research/labels_vocabulary.json")})
+        # Start with the labels guaranteed to exist in a fresh clone. The capture
+        # worker replaces this list after it selects an advanced local profile.
+        self.available_labels = load_labels(ROOT / "data/labels.json")
         self.speech = QProcess(self)
         self.speech.finished.connect(lambda *_: self.notice.setText("Speech finished."))
         self.setWindowTitle("ASL Recognition")
