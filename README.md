@@ -1,19 +1,46 @@
 # AI-Based American Sign Language Recognition
 
-A webcam and video-replay desktop application that recognizes a documented set of American Sign Language (ASL) letters, isolated word signs, and pause-separated sign sequences, then converts the recognized glosses into readable English.
+[![CI](https://github.com/Sikono03/CSCE-4201-Intro_To_AI/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sikono03/CSCE-4201-Intro_To_AI/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-orange)
+![PyTorch](https://img.shields.io/badge/PyTorch-red)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-green)
 
-This University of North Texas CSCE 4201 team project combines MediaPipe landmark extraction, LSTM/BiLSTM classifiers, confidence-aware recognition profiles, a Qt desktop interface, deterministic English rules, and an optional fine-tuned FLAN-T5 refiner with a meaning-preservation guard.
+A real-time, constrained-vocabulary American Sign Language (ASL) recognition and translation system combining computer vision, LSTM/BiLSTM neural networks, and natural language processing.
 
-![Qt dashboard showing camera, confidence, gloss, and English sentence panels](results/unified/studio.png)
+Developed as a three-person AI course project at the **University of North Texas**, the system converts webcam-based sign recognition into readable English through an interactive Qt desktop application.
 
-## Highlights
+## Performance Highlights
 
-- Runs locally with webcam input or saved-video replay; no cloud inference API is required.
-- Ships with a reproducible 14-label checkpoint so a fresh clone can launch the desktop and validate model wiring.
-- Supports advanced local research profiles for 22 word signs and 24 experimental static letters when their documented checkpoints are reproduced.
-- Preserves the raw recognized gloss sequence next to the English sentence so users can inspect recognition errors.
-- Moves camera capture, MediaPipe processing, model inference, and optional NLP refinement off the Qt UI thread.
-- Includes signer-disjoint and external-video experiments, model/checkpoint integrity checks, and automated tests for data, inference, routing, sequencing, NLP, and UI behavior.
+| Experiment | Result |
+| --- | --- |
+| 5-sign BiLSTM, held-out signers | **94.92% accuracy (56/59)** |
+| 17-sign LSTM, held-out clips | **83.17% accuracy (173/208)** |
+| Combined NLP refinement | **95.3% reference match (161/169 sentences)** |
+| GitHub Actions, December 14, 2026 | **151 passed, 2 skipped** |
+
+These results represent separate experiments and do not measure unrestricted, end-to-end ASL translation accuracy.
+
+![ASL Recognition Desktop Application](results/unified/studio.png)
+
+## Key Features
+
+- Real-time webcam recognition and recorded-video replay.
+- MediaPipe-based landmark extraction and sequence classification.
+- Confidence-aware LSTM/BiLSTM recognition.
+- Optional fine-tuned FLAN-T5 sentence refinement.
+- Background inference with a responsive Qt interface.
+- Local inference without cloud API dependencies.
+- Reproducible experiments and automated testing.
+
+## Bahar Ozer — Technical Contributions
+
+- Developed and evaluated LSTM and BiLSTM recognition experiments.
+- Implemented letter and word recognition, sequence segmentation, and model routing.
+- Built the Qt desktop workflow and integrated the NLP refinement pipeline.
+- Added integration tests, replay validation, and experimental documentation.
+
+See the Team Contributions section for the complete distribution of work.
 
 ## Architecture
 
